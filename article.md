@@ -1,0 +1,38 @@
+Firefox OS　についての主な記事リストです
+
+## 連載記事
+* Gihyo.js - [まだチャンスはあるのか？Firefox OSレビュー](http://gihyo.jp/lifestyle/serial/01/firefoxos)
+  * [第1回　ブラウザから生まれた「Firefox OS」とは何か？](http://gihyo.jp/lifestyle/serial/01/firefoxos/0001)
+  * [第2回　Firefox OSの実像に迫る](http://gihyo.jp/lifestyle/serial/01/firefoxos/0002)
+  * [第3回　Firefox OSに搭載されているWebブラウザ](http://gihyo.jp/lifestyle/serial/01/firefoxos/0003)
+
+## イベントレポート
+* さわってみよう Firefox OS
+  * MyNavi - [Firefox OSでアプリを作ってみよう！－勉強会「さわってみよう Firefox OS」](http://news.mynavi.jp/articles/2012/11/20/firefoxosstudy/index.html) [page2](http://news.mynavi.jp/articles/2012/11/20/firefoxosstudy/001.html) [page3](http://news.mynavi.jp/articles/2012/11/20/firefoxosstudy/002.html)
+  * [デザイナーズハック 004 「さわってみよう Firefox OS」 が終わりました](http://designers-hack.net/2012/11/post_004/)
+  * [Firefox OS におさわりしてきたよ #osawarifx](http://tande.jp/lab/2012/11/1929)
+
+## ニュース
+* 2012/11
+  * [テレフォニカ、シングテル、モジラらがハイブリッド・アプリ関連のベンチャーに2500万ドルの投資](http://wirelesswire.jp/Watching_World/201211291220.html)
+  * [Mozilla、モバイル関連スタートアップ企業に投資 － Firefox OS の普及を狙う](http://japan.internet.com/webtech/20121129/1.html)
+  * [モジラ、HTML5モバイルアプリ技術のEverything.meに出資](http://japan.cnet.com/news/business/35025013/)
+  * [Mozilla、モバイル関連スタートアップ企業に投資 − Firefox OS の普及を狙う](http://www.excite.co.jp/News/it_g/20121129/Jic_20121129_007.html)
+  * [NokiaがiOS地図アプリ「HERE」を近日公開、AndoridとFirefox OS向けも ](http://internet.watch.impress.co.jp/docs/news/20121114_572912.html)
+  * [Firefox OSシミュレーターのプロトタイプがアドオンで披露](http://news.mynavi.jp/news/2012/11/16/119/)
+  * [MozillaがFirefox OSのブラウザ上で動かすシミュレータをリリース](http://jp.techcrunch.com/archives/20121115mozilla-launches-browser-based-simulator-for-firefox-os/)
+* 2012/10
+  * [MozillaがモバイルWebアプリのマーケットプレースとしてFirefox Marketplaceを開設](http://jp.techcrunch.com/archives/20121018mozilla-firefox-for-android-marketplace-launch/)
+* 2012/09
+  * [モジラ、「Firefox OS」搭載のプロトタイプを披露 - 来年にはテレフォニカが製品投入へ](http://wirelesswire.jp/Watching_World/201209101102.html)
+* 2012/07
+  * [「Firefox OS」搭載端末、2013年初頭に発売へ](http://www.itmedia.co.jp/news/articles/1207/03/news038.html)
+  * [「Firefox OS」を搭載したモバイル端末が来年前半に登場](http://news.mynavi.jp/news/2012/07/03/035/index.html)
+  * [Firefox OSいよいよ完成間近か–けっこう美形なスクリーンショットを発表](http://jp.techcrunch.com/archives/20120719omg-new-firefox-os-images/)
+  * [GoogleがChrome OSならMozillaはFirefox OS: すでにSprint, Deutsche Telekom, ZTEなどが採用](http://jp.techcrunch.com/archives/20120702mozillas-boot-to-gecko-becomes-firefox-os-scores-support-from-sprint-deutsche-telekom-zte-and-more/)
+* 2012/04
+  * [MozillaがBoot To Geckoスマートフォンを無料で配布–意外なほどの完成度](http://jp.techcrunch.com/archives/20120402mozilla-showers-jsconf-attendees-with-boot-to-gecko-smartphones/)
+* 2012/02
+  * [Mozilla、オープンモバイルプラットフォーム「Open Web Device」を発表](http://www.itmedia.co.jp/news/articles/1202/28/news050.html)
+* 2011/07
+  * [Mozilla 、新OS開発プロジェクト「B2G」発表](http://news.mynavi.jp/news/2011/07/27/050/index.html)
