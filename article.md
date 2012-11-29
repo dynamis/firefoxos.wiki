@@ -7,6 +7,8 @@ Firefox OS　についての主な記事リストです
   * [第3回　Firefox OSに搭載されているWebブラウザ](http://gihyo.jp/lifestyle/serial/01/firefoxos/0003)
 
 ## イベントレポート
+* Web 先端技術味見部 #14
+  * [Web先端技術味見部#14 （今回は「Firefox OS」！）](http://togetter.com/li/407841)
 * さわってみよう Firefox OS
   * MyNavi - [Firefox OSでアプリを作ってみよう！－勉強会「さわってみよう Firefox OS」](http://news.mynavi.jp/articles/2012/11/20/firefoxosstudy/index.html) [page2](http://news.mynavi.jp/articles/2012/11/20/firefoxosstudy/001.html) [page3](http://news.mynavi.jp/articles/2012/11/20/firefoxosstudy/002.html)
   * [デザイナーズハック 004 「さわってみよう Firefox OS」 が終わりました](http://designers-hack.net/2012/11/post_004/)
@@ -14,6 +16,7 @@ Firefox OS　についての主な記事リストです
 
 ## ニュース
 * 2012/11
+  * [次世代Snapdragonは150Mbps LTEモデムやFirefox OSもサポート【石野純也氏 寄稿】](http://weekly.ascii.jp/elem/000/000/118/118692/)
   * [テレフォニカ、シングテル、モジラらがハイブリッド・アプリ関連のベンチャーに2500万ドルの投資](http://wirelesswire.jp/Watching_World/201211291220.html)
   * [Mozilla、モバイル関連スタートアップ企業に投資 － Firefox OS の普及を狙う](http://japan.internet.com/webtech/20121129/1.html)
   * [モジラ、HTML5モバイルアプリ技術のEverything.meに出資](http://japan.cnet.com/news/business/35025013/)
