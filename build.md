@@ -1,8 +1,8 @@
 主に Mac/Ubuntu でのビルドについてメモ
 
 ## ビルド準備
-https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Firefox_OS_build_prerequisites
-https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Preparing_for_your_first_B2G_build
+https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Firefox_OS_build_prerequisites  
+https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Preparing_for_your_first_B2G_build  
 
 ### XCode (Mac Only)
 * Command Line Tools をインストール
