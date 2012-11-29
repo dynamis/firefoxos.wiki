@@ -1,1 +1,21 @@
 Welcome to the firefoxos wiki!
+
+## メモ
+* [article](https://github.com/dynamis/firefoxos/wiki/article)
+* [build](https://github.com/dynamis/firefoxos/wiki/build)
+
+## リポジトリ
+* https://github.com/mozilla-b2g/B2G
+* https://github.com/mozilla-b2g/gonk-misc
+* https://github.com/mozilla-b2g/gaia
+
+## ドキュメント
+* [Firefox OS](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS)
+* [Firefox OS 概論](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Introduction) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Introduction)
+* [Firefox OS architecture](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Architecture)
+* [Debugging on Boot to Gecko](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Debugging_on_Boot_to_Gecko)
+* [Building and installing Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Building_and_installing_Firefox_OS)
+* [Porting Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Porting)
+* [Troubleshooting Boot to Gecko](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Troubleshooting)
+
+* [Gaia/Hacking](https://wiki.mozilla.org/Gaia/Hacking)
