@@ -187,3 +187,16 @@ http://code.google.com/closure/utilities/docs/linter_howto.html
 ```
 sudo easy_install http://closure-linter.googlecode.com/files/closure_linter-latest.tar.gz
 ```
+
+## see also
+* by masap
+  * [Firefox OS 開発環境構築手順](http://masap.sakura.ne.jp/firefoxos/build.html)
+* by adamrocker
+  * [FirefoxOSをビルドしてNexusSにインストールする方法](http://www.adamrocker.com/blog/333/build-and-install-firefox-os.html)
+* by mkato
+  * [How to Install B2G on Galaxy S2 (Not Docomo version)](http://wontfix.blogspot.jp/2012/03/how-to-install-b2g-on-galaxy-s2-not.html)
+* by nao
+  * [nexus s で Boot to Gecko（B2G）を動かしてみました](http://hnaokixyz.blog109.fc2.com/blog-entry-89.html)
+* by naokani2002
+  * [Galaxy S2 (SC-02C) にBoot2Gecko(B2G) を入れてみる ](http://blog.livedoor.jp/naokani2002/archives/51919241.html)
+  * [Boot2Gecko(B2G) セットアップの準備](http://blog.livedoor.jp/naokani2002/archives/51920071.html)
