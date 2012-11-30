@@ -1,8 +1,8 @@
 主に Mac/Ubuntu でのビルドについてメモ
 
 ## ビルド準備
-https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Firefox_OS_build_prerequisites  
-https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Preparing_for_your_first_B2G_build  
+* [Firefox OS ビルドの必要条件](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Firefox_OS_build_prerequisites)
+* [初回 B2G ビルドの準備](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Preparing_for_your_first_B2G_build) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Preparing_for_your_first_B2G_build)
 
 ### XCode (Mac Only)
 * Command Line Tools をインストール
@@ -52,7 +52,7 @@ Samsung Galaxy S2 への書き込みには必要。ただし最新版ではエ�
 * Ubuntu: sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev
 
 ## ビルド
-https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Building_Boot_to_Gecko
+* [Boot to Gecko のビルド](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Building_Boot_to_Gecko) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Building_Boot_to_Gecko)
 
 ```
 # すべてビルド (並列数を -j オプションで指定)
@@ -160,6 +160,8 @@ make reset-gaia
 ```
 
 ## 端末にインストール
+* [Boot to Gecko をモバイルデバイスにインストールする](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Installing_Boot_to_Gecko_on_a_mobile_device) -　[原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Installing_Boot_to_Gecko_on_a_mobile_device)
+
 ```
 # すべて書き換え
 ./flash.sh
@@ -171,6 +173,7 @@ make -C gaia install-media-samples
 ```
 
 ## Desktop Build
+* [B2G デスクトップクライアントを使用する](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Using_the_B2G_desktop_client) -　[原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Using_the_B2G_desktop_client)
 * builds: http://ftp.mozilla.org/pub/mozilla.org/b2g/nightly/
 * gaia repo: https://github.com/mozilla-b2g/gaia
 
