@@ -100,7 +100,7 @@ gcc 4.6 をインストールしてないと警告が表示される。正しく
 
 ### 'M_PI' undeclared
 
-Mac で Emulator ビルド時に次のエラーが出る。gcc が標準以外のヘッダを含んでいないからで、次のパッチで修正すればよい
+Mac で Emulator ビルド時に external/qemu/Makefile.android ファイルで次のエラーが出る。gcc が標準以外のヘッダを含んでいないからで、次のパッチで修正すればよい
 ```
 diff --git a/Makefile.android b/Makefile.android
 index 195c061..61fd889 100644
