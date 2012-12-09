@@ -7,8 +7,13 @@ Welcome to the firefoxos wiki!
 
 ## リポジトリ
 * https://github.com/mozilla-b2g/B2G
+  * B2G のメインリポジトリ
 * https://github.com/mozilla-b2g/gonk-misc
+  * Gonk のメインリポジトリ
 * https://github.com/mozilla-b2g/gaia
+  * Gaia のメインリポジトリ
+* https://github.com/mozilla-b2g/moztt
+  * フォントファイルリポジトリ
 
 ## ドキュメント
 * [Firefox OS](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS)
