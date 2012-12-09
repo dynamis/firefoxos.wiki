@@ -3,6 +3,7 @@ Welcome to the firefoxos wiki!
 ## メモ
 * [article](https://github.com/dynamis/firefoxos/wiki/article)
 * [build](https://github.com/dynamis/firefoxos/wiki/build)
+* [hacks](https://github.com/dynamis/firefoxos/wiki/hacks)
 
 ## リポジトリ
 * https://github.com/mozilla-b2g/B2G
