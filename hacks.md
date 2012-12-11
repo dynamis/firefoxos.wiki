@@ -129,3 +129,10 @@
 ### webapps.json が空になってしまった
 * 構文エラーの JSON のまま B2G を起動したりすると空の json で上書きされる残念挙動。
 * バックアップ大事。
+
+## Coding Rule
+* Gaia 本体にパッチを送る場合 JS のコードは [Closure Tools の gjslint](http://code.google.com/closure/utilities/docs/linter_howto.html) をパスする必要があるので注意  
+
+```
+sudo easy_install http://closure-linter.googlecode.com/files/closure_linter-latest.tar.gz
+```
