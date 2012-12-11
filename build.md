@@ -204,10 +204,11 @@ DEBUG=1 make profile
 ```
 
 ## Hacking Gaia
-https://wiki.mozilla.org/Gaia/Hacking
+* Hacking Gaia: https://wiki.mozilla.org/Gaia/Hacking
+* Gaia を Hack する手順については[別ページに記載](https://github.com/dynamis/firefoxos/wiki/hacks)。
 
-JS のコードは Closure Tools の gjslint をパスする必要があるので注意  
-http://code.google.com/closure/utilities/docs/linter_howto.html
+* パッチを送る場合 JS のコードは [Closure Tools の gjslint](http://code.google.com/closure/utilities/docs/linter_howto.html) をパスする必要があるので注意  
+
 ```
 sudo easy_install http://closure-linter.googlecode.com/files/closure_linter-latest.tar.gz
 ```
