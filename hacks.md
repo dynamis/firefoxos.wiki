@@ -136,3 +136,7 @@
 ```
 sudo easy_install http://closure-linter.googlecode.com/files/closure_linter-latest.tar.gz
 ```
+
+## see also
+* by masap
+  * [できる Firefox OS](http://sssslide.com/www.slideshare.net/honmamasashi1/firefox-os-customize13)
