@@ -123,3 +123,7 @@
 * webapps.json アプリケーションレジストリを壊した場合や、実機に書き込むときには webapps.json が自動生成されるが、アプリの数が以前と異なるとそれぞれの appId が変わるが permission.sqlite がそのままであり system.gaiamobile.org に適切な権限が与えられていない場合などに見られる。
 * JSConsole には "NO SETTINGS PERMISSION FOR: app://system.gaiamobile.org" などといったエラーが出力される。
 * 実機の場合は gaia リポジトリのディレクトリで make reset-gaia することでアプリとユーザデータ全部消して復旧可能。
+
+### webapps.json が空になってしまった
+* 構文エラーの JSON のまま B2G を起動したりすると空の json で上書きされる残念挙動。
+* バックアップ大事。
