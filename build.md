@@ -174,7 +174,7 @@ network={
 
 ## Galaxy S2
 
-* gaia/Makefile の修正
+* gaia のビルド前に gaia/Makefile の修正が必要。これをしないと Galaxy S2 は起動時に Gecko エンジンだけ読み込んだ黒画面で停止する。
 ```
 -GAIA_INSTALL_PARENT?=/data/local
 +GAIA_INSTALL_PARENT?=/system/b2g
@@ -194,6 +194,7 @@ make -C gaia install-media-samples
 ```
 
 ## Desktop Build
+* 最新のコードベースで開発したい場合には r2d2b2g の更新を待たずに自分でビルドしましょう。
 * [B2G デスクトップクライアントを使用する](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Using_the_B2G_desktop_client) -　[原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Using_the_B2G_desktop_client)
 * builds: http://ftp.mozilla.org/pub/mozilla.org/b2g/nightly/
 * gaia repo: https://github.com/mozilla-b2g/gaia
