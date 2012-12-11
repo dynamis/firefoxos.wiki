@@ -151,6 +151,27 @@ cd gaia
 make reset-gaia
 ```
 
+## Nexus S
+
+* WiFi の設定ができない場合は設定ファイルを直接編集する
+* /etc/wifi/wpa_supplicant.conf (/data/wifi/wpa_supplicant.conf かも？)
+* ファイルが存在しない場合に作ると root 所有で読めないことがある。その場合 adb shell で接続して chmod する。
+
+```
+update_config=1
+ctrl_interface=wlan0
+eapol_version=1
+ap_scan=1
+fast_reauth=1
+
+network={
+	ssid="<SSID>"
+	psk="<PASSWORD>"
+	key_mgmt=WPA-PSK
+	priority=1
+}
+```
+
 ## Galaxy S2
 
 * gaia/Makefile の修正
