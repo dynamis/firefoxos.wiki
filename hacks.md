@@ -1,3 +1,5 @@
+* Hacking Gaia: https://wiki.mozilla.org/Gaia/Hacking
+
 ## アプリケーション管理
 * アプリケーションは \<b2gprofile>/webapps ディレクトリの下に納められている。
 * インストールしたアプリケーションは \<b2gprofile>/webapps/webapps.json というレジストリファイルで管理されている。
