@@ -140,3 +140,7 @@ sudo easy_install http://closure-linter.googlecode.com/files/closure_linter-late
 ## see also
 * by masap
   * [できる Firefox OS](http://sssslide.com/www.slideshare.net/honmamasashi1/firefox-os-customize13)
+* by 
+  * [Firefox OSを女子化してみた（その1）](http://designers-hack.net/2012/11/feminized_firefoxos1/)
+* by dynamis
+  * [MoPad: Web 先端技術味見部 (Firefox OS)](https://dynamis.etherpad.mozilla.org/osawarifx20121115)
