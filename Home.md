@@ -1,4 +1,5 @@
-Welcome to the firefoxos wiki!
+Welcome to the firefoxos wiki!  
+dynamis がちょくちょくメモを更新していますが、間違いや新しい情報があったら皆さんどんどん書き換えてください。
 
 ## メモ
 * [article](https://github.com/dynamis/firefoxos/wiki/article)
