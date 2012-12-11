@@ -1,6 +1,7 @@
 ## アプリケーション管理
 * アプリケーションは \<b2gprofile>/webapps ディレクトリの下に納められている。
 * インストールしたアプリケーションは \<b2gprofile>/webapps/webapps.json というレジストリファイルで管理されている。
+  * いろいろいじって壊すと起動しない＆手動復旧不可能になるのでバックアップしておくことを推奨
 * アプリごとの情報が記録されているので、項目をコピーして適当に書き換えれば良い。
 
 ### Packaged アプリのレジストリ
@@ -74,7 +75,15 @@
 * wallpaper.gaiamobile.org/application/pick.html で \<div id="wallpapers"> 配下に \<img class="wallpaper" src="resources/320x480/*****.png"> を追加する
 
 ## 新規アプリの追加
-### Packaged アプリを追加
+### シミュレータで Packaged アプリを追加
+* ローカルでお茶を濁す場合の手順。
+* アプリ用ディレクトリを作って webapp.manifest と HTML/CSS/JS ファイルを用意する。
+* シミュレータの「Add Directory」で webapp.manifest を選択する。
+* \<b2gprofile>/myapp\<appId>.gaiamobile.org ディレクトリに、webapp.manifest とそれが含まれていたディレクトリ全体を zip した application.zip が含まれる形でインストールされる。
+* インストール時のファイルを zip してコピーしているので、その後読み込み元のディレクトリでファイルを書き換えても反映されないことに注意。
+
+### シミュレータで Packaged アプリを手動追加
+* シミュレータの機能を使わずにレジストリをいじって追加する場合の手順。
 * \<b2gprofile>/webapps 配下に新しいアプリディレクトリを追加する。
 * \<b2gprofile>/webapps/webapps.json ファイルにそのアプリの情報を追加する。最低限これくらいで大丈夫:
 
@@ -91,3 +100,26 @@
 
 * localId は既存のものと変えること。同じものがあるとホーム画面に出てこない(先に書いてる方が優先される？)。
 * localId を設定しなかった場合は 1000 以上の数値を自動インクリメントで付与される。
+
+### シミュレータで Hosted アプリを追加
+* 真面目に Web で公開する場合の手順。
+* 好きなドメインにアプリを公開する。webapp.manifest も含めることが望ましいが、なくともインストールしてテストは可能。
+* シミュレータの Dashboard の テキストフィールドにアプリの URL または webapp.manifest の URL を入力して「Add URL」ボタンをクリックする。
+* \<b2gprofile>/myapp\<appId>.gaiamobile.org ディレクトリに webmanifest だけがコピーされる(または自動生成される)形でインストールされる。
+
+### 実機でアプリを手動追加
+* シミュレータで手動追加するときと同様にがんばる。
+* ファイルの書き換えなどは adb pull/push コマンドですること、\<b2gprofile> ディレクトリのファイルパスが端末に依存することなどには注意が必要だが基本は一緒。
+
+## Trouble Shooting
+### File not found (app://system.gaiamobile.org/index.html)
+* B2G の自動時にいきなり File not found エラーが出てくる場合
+* アプリケーションレジストリ (webapps.json) に system.gaiamobile.org の登録情報が無い場合や、system.gaiamobile.org/application.zip を書き換えたが中身が正しくない場合に見られる。
+* webaaps.json が壊れてる場合はバックアップから復元させましょう。
+* system.gaiamobile.org/application.zip を書き換えた場合は zip のルートに index.html があるか確認してください。application ディレクトリを zip して application/index.html に入ってる状態などにしてしまうとダメです。
+
+### 起動ロゴが表示されて止まる
+* system.gaiamobile.org が読み込まれているが正常動作していない場合など
+* webapps.json アプリケーションレジストリを壊した場合や、実機に書き込むときには webapps.json が自動生成されるが、アプリの数が以前と異なるとそれぞれの appId が変わるが permission.sqlite がそのままであり system.gaiamobile.org に適切な権限が与えられていない場合などに見られる。
+* JSConsole には "NO SETTINGS PERMISSION FOR: app://system.gaiamobile.org" などといったエラーが出力される。
+* 実機の場合は gaia リポジトリのディレクトリで make reset-gaia することでアプリとユーザデータ全部消して復旧可能。
