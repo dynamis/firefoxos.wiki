@@ -1,5 +1,7 @@
 * Hacking Gaia: https://wiki.mozilla.org/Gaia/Hacking
 
+シミュレータについての説明とかは取りあえずこちら: https://dynamis.etherpad.mozilla.org/osawarifx20121115
+
 ## アプリケーション管理
 * アプリケーションは \<b2gprofile>/webapps ディレクトリの下に納められている。
 * インストールしたアプリケーションは \<b2gprofile>/webapps/webapps.json というレジストリファイルで管理されている。
