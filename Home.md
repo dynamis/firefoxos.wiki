@@ -18,11 +18,14 @@ dynamis がちょくちょくメモを更新していますが、間違いや新
 
 ## ドキュメント
 * [Firefox OS](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS)
-* [Firefox OS 概論](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Introduction) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Introduction)
-* [Firefox OS architecture](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Architecture)
-* [Debugging on Boot to Gecko](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Debugging_on_Boot_to_Gecko)
-* [Building and installing Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Building_and_installing_Firefox_OS)
-* [Porting Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Porting)
-* [Troubleshooting Boot to Gecko](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Troubleshooting)
+  * [Firefox OS 概論](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Introduction) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Introduction)
+  * [Firefox OS architecture](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Architecture)
+  * [Debugging on Boot to Gecko](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Debugging_on_Boot_to_Gecko)
+  * [Building and installing Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Building_and_installing_Firefox_OS)
+  * [Porting Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Porting)
+  * [Troubleshooting Boot to Gecko](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Troubleshooting)
 
 * [Gaia/Hacking](https://wiki.mozilla.org/Gaia/Hacking)
+
+* [Web Apps](https://developer.mozilla.org/en-US/docs/Apps)
+  * [App Manifest](https://developer.mozilla.org/en-US/docs/Apps/Manifest)
