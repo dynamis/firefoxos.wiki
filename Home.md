@@ -28,4 +28,9 @@ dynamis がちょくちょくメモを更新していますが、間違いや新
 * [Gaia/Hacking](https://wiki.mozilla.org/Gaia/Hacking)
 
 * [Web Apps](https://developer.mozilla.org/en-US/docs/Apps)
-  * [App Manifest](https://developer.mozilla.org/en-US/docs/Apps/Manifest)
+  * [**App Manifest**](https://developer.mozilla.org/en-US/docs/Apps/Manifest)
+  * [Open Web Apps for Android](https://developer.mozilla.org/en-US/docs/Apps/Apps_for_Android)
+
+* [Firefox Marketplace](http://www.mozilla.jp/apps/)
+  * [Submitting an app to the Firefox Marketplace](https://developer.mozilla.org/en-US/docs/Apps/Submitting_an_app)
+  * [**Marketplace review criteria**](https://developer.mozilla.org/en-US/docs/Apps/Marketplace_review_criteria)
