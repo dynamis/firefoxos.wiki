@@ -6,6 +6,9 @@ dynamis ([@dynamitter](https://twitter.com/dynamitter))がちょくちょくメ�
 * [build](https://github.com/dynamis/firefoxos/wiki/build)
 * [hacks](https://github.com/dynamis/firefoxos/wiki/hacks)
 
+## Google Group
+* https://groups.google.com/group/firefoxos
+
 ## リポジトリ
 * https://github.com/mozilla-b2g/B2G
   * B2G のメインリポジトリ
