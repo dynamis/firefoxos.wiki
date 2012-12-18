@@ -1,4 +1,5 @@
 * Hacking Gaia: https://wiki.mozilla.org/Gaia/Hacking
+* Hacking Firefox OS: https://hacks.mozilla.org/2012/11/hacking-firefox-os/
 
 シミュレータについての説明とかは取りあえずこちら: https://dynamis.etherpad.mozilla.org/osawarifx20121115
 
