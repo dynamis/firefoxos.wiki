@@ -16,6 +16,7 @@ Firefox OS　についての主な記事リストです
   * [Firefox OS におさわりしてきたよ #osawarifx](http://tande.jp/lab/2012/11/1929)
 
 ## ニュース
+* [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
 * 2012/12
   * [オープンソース分野は今後どうなる？--2013年の10大予想](http://japan.zdnet.com/development/sp/35025994/) - [#9 「Firefox OS」がリリースされる](http://japan.zdnet.com/development/sp/35025994/4/)
   * [FirefoxOS Simulator 1.0登場](http://news.mynavi.jp/news/2012/12/14/187/)
