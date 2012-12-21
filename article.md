@@ -16,6 +16,10 @@ Firefox OS　についての主な記事リストです
   * [Firefox OS におさわりしてきたよ #osawarifx](http://tande.jp/lab/2012/11/1929)
 
 ## ニュース
+* 2012/12
+  * [オープンソース分野は今後どうなる？--2013年の10大予想](http://japan.zdnet.com/development/sp/35025994/) - [#9 「Firefox OS」がリリースされる](http://japan.zdnet.com/development/sp/35025994/4/)
+  * [FirefoxOS Simulator 1.0登場](http://news.mynavi.jp/news/2012/12/14/187/)
+  * [Firefox OSのシミュレータがv.1.0に, Firfox 20はウィンドウ単位のプライベートブラウジングができる](http://jp.techcrunch.com/archives/20121211mozilla-launches-firefox-os-simulator-1-0-brings-per-windows-private-browsing-to-firefox-nightly/)
 * 2012/11
   * [次世代Snapdragonは150Mbps LTEモデムやFirefox OSもサポート【石野純也氏 寄稿】](http://weekly.ascii.jp/elem/000/000/118/118692/)
   * [テレフォニカ、シングテル、モジラらがハイブリッド・アプリ関連のベンチャーに2500万ドルの投資](http://wirelesswire.jp/Watching_World/201211291220.html)
