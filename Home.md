@@ -5,7 +5,7 @@ dynamis ([@dynamitter](https://twitter.com/dynamitter))がちょくちょくメ�
 * [article](https://github.com/dynamis/firefoxos/wiki/article)
 * [build](https://github.com/dynamis/firefoxos/wiki/build)
 * [hacks](https://github.com/dynamis/firefoxos/wiki/hacks)
-
+* [Raspberry Pi](https://github.com/dynamis/firefoxos/wiki/raspberrypi)
 ## Google Group
 * https://groups.google.com/group/firefoxos
 
