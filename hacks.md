@@ -1,7 +1,6 @@
-* Hacking Gaia: https://wiki.mozilla.org/Gaia/Hacking
-* Hacking Firefox OS: https://hacks.mozilla.org/2012/11/hacking-firefox-os/
-
-シミュレータについての説明とかは取りあえずこちら: https://dynamis.etherpad.mozilla.org/osawarifx20121115
+* [Firefox OS Simulator](https://github.com/dynamis/firefoxos/wiki/simulator)
+* [Hacking Gaia](https://wiki.mozilla.org/Gaia/Hacking)
+* [Hacking Firefox OS](https://hacks.mozilla.org/2012/11/hacking-firefox-os/)
 
 ## アプリケーション管理
 * アプリケーションは \<b2gprofile>/webapps ディレクトリの下に納められている。
