@@ -18,6 +18,7 @@ Firefox OS　についての主な記事リストです
 ## ニュース
 * [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
 * 2012/12
+  * [10 Upcoming Technology That May Change The World](http://www.hongkiat.com/blog/revolutionary-products/)
   * [オープンソース分野は今後どうなる？--2013年の10大予想](http://japan.zdnet.com/development/sp/35025994/) - [#9 「Firefox OS」がリリースされる](http://japan.zdnet.com/development/sp/35025994/4/)
   * [FirefoxOS Simulator 1.0登場](http://news.mynavi.jp/news/2012/12/14/187/)
   * [Firefox OSのシミュレータがv.1.0に, Firfox 20はウィンドウ単位のプライベートブラウジングができる](http://jp.techcrunch.com/archives/20121211mozilla-launches-firefox-os-simulator-1-0-brings-per-windows-private-browsing-to-firefox-nightly/)
