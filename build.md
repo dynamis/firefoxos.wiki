@@ -47,7 +47,7 @@ cd B2G
 * Ubuntu: https://help.ubuntu.com/community/Java
 
 ### Heimdall
-Samsung Galaxy S2 への書き込みには必要。ただし最新版ではエラーが出るので注意。
+Samsung Galaxy S2 への書き込みには必要。ただし最新版 (1.3.1~1.3.3) ではエラーが出るので注意。
 * Mac: https://github.com/downloads/Benjamin-Dobell/Heimdall/heimdall-suite-1.3.0-mac.dmg
 * Ubuntu: sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev
 
