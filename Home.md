@@ -1,14 +1,16 @@
-Welcome to the firefoxos wiki!  
-dynamis ([@dynamitter](https://twitter.com/dynamitter))がちょくちょくメモを更新していますが、間違いや新しい情報があったら皆さんどんどん書き換えてください(GitHub アカウントがあれば誰でも編集可能です)。
-
-## メモ
-* [article](https://github.com/dynamis/firefoxos/wiki/article)
-* [build](https://github.com/dynamis/firefoxos/wiki/build)
-* [hacks](https://github.com/dynamis/firefoxos/wiki/hacks)
-* [Raspberry Pi](https://github.com/dynamis/firefoxos/wiki/raspberrypi)
+dynamis ([@dynamitter](https://twitter.com/dynamitter)) が Firefox OS に関するメモを書き残しています。間違いや新しい情報があったら皆さんどんどん書き換えてください(GitHub アカウントがあれば誰でも編集可能です)。勝手に新しいページ作って頂いてももちろん OK です。
 
 ## Google Group
+Firefox OS に関することであれば記事やイベントの宣伝でも質問や分かったことの共有でも何でもありです。気軽にご参加ください。
+
 * https://groups.google.com/group/firefoxos
+
+## メモリスト
+* [Firefox OS のビルド](https://github.com/dynamis/firefoxos/wiki/build)
+* [Firefox OS シミュレータ](https://github.com/dynamis/firefoxos/wiki/simulator)
+* [Firefox OS のカスタマイズ](https://github.com/dynamis/firefoxos/wiki/hacks)
+* [Raspberry Pi](https://github.com/dynamis/firefoxos/wiki/raspberrypi)
+* [Firefox OS 関連記事](https://github.com/dynamis/firefoxos/wiki/article)
 
 ## リポジトリ
 * https://github.com/mozilla-b2g/B2G
@@ -20,7 +22,7 @@ dynamis ([@dynamitter](https://twitter.com/dynamitter))がちょくちょくメ�
 * https://github.com/mozilla-b2g/moztt
   * フォントファイルリポジトリ
 
-## ドキュメント
+## ドキュメントリンク
 * [Firefox OS](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS)
   * [Firefox OS 概論](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Introduction) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Introduction)
   * [Firefox OS architecture](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Architecture)
