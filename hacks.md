@@ -1,6 +1,6 @@
 * [Firefox OS Simulator](https://github.com/dynamis/firefoxos/wiki/simulator)
+* [ハッキング Firefox OS](https://dev.mozilla.jp/2012/12/hacking-firefox-os/) - 原文: [Hacking Firefox OS](https://hacks.mozilla.org/2012/11/hacking-firefox-os/)
 * [Hacking Gaia](https://wiki.mozilla.org/Gaia/Hacking)
-* [Hacking Firefox OS](https://hacks.mozilla.org/2012/11/hacking-firefox-os/)
 
 ## アプリケーション管理
 * アプリケーションは \<b2gprofile>/webapps ディレクトリの下に納められている。
