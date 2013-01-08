@@ -38,5 +38,6 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
   * [Open Web Apps for Android](https://developer.mozilla.org/en-US/docs/Apps/Apps_for_Android)
 
 * [Firefox Marketplace](http://www.mozilla.jp/apps/)
+  * [Marketplace Submission](https://marketplace.firefox.com/developers/docs/mkt_submission)
   * [Submitting an app to the Firefox Marketplace](https://developer.mozilla.org/en-US/docs/Apps/Submitting_an_app)
   * [**Marketplace review criteria**](https://developer.mozilla.org/en-US/docs/Apps/Marketplace_review_criteria)
