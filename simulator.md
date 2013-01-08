@@ -1,6 +1,8 @@
-シミュレータについての説明とかは取りあえずこちら: https://dynamis.etherpad.mozilla.org/osawarifx20121115
+シミュレータについての説明とかは取りあえずこちら(そのうちこのページに整理して書きます。誰か代わりに書いてくれる人歓迎): https://dynamis.etherpad.mozilla.org/osawarifx20121115
 
 ### Firefox OS Simulator (r2d2b2g) とは
+
+]Firefox OS のデスクトップビルド](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Using_the_B2G_desktop_client) と B2G 用のプロファイルにいくつか機能を GUI で追加して、拡張機能の形にまとめたもの。
 
 ### ハードウェアキー
 ヘルプ (resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/data/content/index.html#help) に書いてあります:
