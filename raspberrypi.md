@@ -6,4 +6,4 @@ Firefox OS は [Raspberry Pi](http://www.raspberrypi.org/) でも試せます。
 
 ## See Also...
 
-* [クリスマスだし、Raspberry Piに挑戦してみた！](http://yuriponx.com/2012/12/23/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%A0%E3%81%97%E3%80%81raspberry-pi%E3%81%AB%E6%8C%91%E6%88%A6%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F%EF%BC%81/)
+* [クリスマスだし、Raspberry Piに挑戦してみた！ - のほほん女子大生のインタラクション日記](http://yuriponx.com/2012/12/23/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%A0%E3%81%97%E3%80%81raspberry-pi%E3%81%AB%E6%8C%91%E6%88%A6%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F%EF%BC%81/)
