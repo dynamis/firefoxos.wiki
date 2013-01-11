@@ -6,6 +6,7 @@ Firefox OS　についての主な記事リストです
   * [第2回　Firefox OSの実像に迫る](http://gihyo.jp/lifestyle/serial/01/firefoxos/0002)
   * [第3回　Firefox OSに搭載されているWebブラウザ](http://gihyo.jp/lifestyle/serial/01/firefoxos/0003)
   * [第4回　Firefox OSのApp Store「Mozilla Marketplace」に迫る](http://gihyo.jp/lifestyle/serial/01/firefoxos/0004)
+  * [第5回　Firefox OSの「App permissions」とは？](http://gihyo.jp/lifestyle/serial/01/firefoxos/0005)
 
 ## イベントレポート
 * Web 先端技術味見部 #14
