@@ -45,3 +45,4 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
 * [Porting Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Porting)
   * [Firefox OS: Devices and Dark Matter](http://autonome.wordpress.com/2013/01/15/firefox-os-devices-and-dark-matter/)
   * [Pandaboard](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Pandaboard) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Pandaboard)
+  * [Make b2g work on minimal ubuntu/debian linux image](https://bugzilla.mozilla.org/show_bug.cgi?id=731498)
