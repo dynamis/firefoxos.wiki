@@ -20,6 +20,7 @@ Firefox OS　についての主な記事リストです
 * [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
 * [「Firefox OS」スマホ登場間近のMozilla、アプリ開発イベント開催へ](http://www.itmedia.co.jp/promobile/articles/1301/08/news088.html)
 * 2013/01
+  * [Mozilla reveals Firefox OS Developer Preview Phone](http://www.engadget.com/2013/01/22/firefox-os-developer-phone/)
   * [KDDI、Firefox OS搭載スマホの販売を検討--田中社長が明かす](http://japan.cnet.com/news/service/35027172/)
   * [モジラ、最新の「Firefox OS」を披露](http://japan.cnet.com/news/service/35026619/)
   * [モジラ、「Firefox OS」でアプリの扱いを変更](http://japan.cnet.com/news/service/35026658/)
