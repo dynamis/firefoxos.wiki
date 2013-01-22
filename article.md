@@ -7,6 +7,7 @@ Firefox OS　についての主な記事リストです
   * [第3回　Firefox OSに搭載されているWebブラウザ](http://gihyo.jp/lifestyle/serial/01/firefoxos/0003)
   * [第4回　Firefox OSのApp Store「Mozilla Marketplace」に迫る](http://gihyo.jp/lifestyle/serial/01/firefoxos/0004)
   * [第5回　Firefox OSの「App permissions」とは？](http://gihyo.jp/lifestyle/serial/01/firefoxos/0005)
+  * まだまだ続く！
 
 ## イベントレポート
 * Web 先端技術味見部 #14
@@ -18,20 +19,19 @@ Firefox OS　についての主な記事リストです
 
 ## ニュース
 * [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
-* [「Firefox OS」スマホ登場間近のMozilla、アプリ開発イベント開催へ](http://www.itmedia.co.jp/promobile/articles/1301/08/news088.html)
 * 2013/01
   * [Mozilla reveals Firefox OS Developer Preview Phone](http://www.engadget.com/2013/01/22/firefox-os-developer-phone/)
-  * [KDDI、Firefox OS搭載スマホの販売を検討--田中社長が明かす](http://japan.cnet.com/news/service/35027172/)
+  * [**KDDI、Firefox OS搭載スマホの販売を検討--田中社長が明かす**](http://japan.cnet.com/news/service/35027172/)
   * [モジラ、最新の「Firefox OS」を披露](http://japan.cnet.com/news/service/35026619/)
   * [モジラ、「Firefox OS」でアプリの扱いを変更](http://japan.cnet.com/news/service/35026658/)
   * [「Firefox OS」スマホ登場間近のMozilla、アプリ開発イベント開催へ](http://www.itmedia.co.jp/promobile/articles/1301/08/news088.html)
 * 2012/12
-  * [10 Upcoming Technology That May Change The World](http://www.hongkiat.com/blog/revolutionary-products/)
+  * [**10 Upcoming Technology That May Change The World**](http://www.hongkiat.com/blog/revolutionary-products/)
   * [オープンソース分野は今後どうなる？--2013年の10大予想](http://japan.zdnet.com/development/sp/35025994/) - [#9 「Firefox OS」がリリースされる](http://japan.zdnet.com/development/sp/35025994/4/)
   * [FirefoxOS Simulator 1.0登場](http://news.mynavi.jp/news/2012/12/14/187/)
   * [Firefox OSのシミュレータがv.1.0に, Firfox 20はウィンドウ単位のプライベートブラウジングができる](http://jp.techcrunch.com/archives/20121211mozilla-launches-firefox-os-simulator-1-0-brings-per-windows-private-browsing-to-firefox-nightly/)
 * 2012/11
-  * [次世代Snapdragonは150Mbps LTEモデムやFirefox OSもサポート【石野純也氏 寄稿】](http://weekly.ascii.jp/elem/000/000/118/118692/)
+  * [**次世代Snapdragonは150Mbps LTEモデムやFirefox OSもサポート【石野純也氏 寄稿】**](http://weekly.ascii.jp/elem/000/000/118/118692/)
   * [テレフォニカ、シングテル、モジラらがハイブリッド・アプリ関連のベンチャーに2500万ドルの投資](http://wirelesswire.jp/Watching_World/201211291220.html)
   * [Mozilla、モバイル関連スタートアップ企業に投資 － Firefox OS の普及を狙う](http://japan.internet.com/webtech/20121129/1.html)
   * [モジラ、HTML5モバイルアプリ技術のEverything.meに出資](http://japan.cnet.com/news/business/35025013/)
@@ -53,4 +53,4 @@ Firefox OS　についての主な記事リストです
 * 2012/02
   * [Mozilla、オープンモバイルプラットフォーム「Open Web Device」を発表](http://www.itmedia.co.jp/news/articles/1202/28/news050.html)
 * 2011/07
-  * [Mozilla 、新OS開発プロジェクト「B2G」発表](http://news.mynavi.jp/news/2011/07/27/050/index.html)
+  * [**Mozilla 、新OS開発プロジェクト「B2G」発表**](http://news.mynavi.jp/news/2011/07/27/050/index.html)
