@@ -4,13 +4,13 @@
 * [Firefox OS ビルドの必要条件](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Firefox_OS_build_prerequisites)
 * [初回 B2G ビルドの準備](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Preparing_for_your_first_B2G_build) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Preparing_for_your_first_B2G_build)
 
-### XCode (Mac Only)
+### XCode (Mac)
 * Command Line Tools をインストール
 * XCode 4.3.x の MacOSX10.7.sdk を最新の XCode 配下にコピー
 * /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.6.sdk
 * XCode 更新時に消えるので注意
 
-### MacPorts (Mac Only)
+### MacPorts (Mac)
 いろいろ苦労するので正直推奨しない。HomeBrew 推奨。
 * git
 * gpg
@@ -24,7 +24,7 @@
 	* デフォルトに戻す
 	* sudo port select --set gcc none
 
-### HomeBrew (Mac Only)
+### HomeBrew (Mac)
 一通りセットアップする[スクリプト](https://raw.github.com/mozilla-b2g/B2G/master/scripts/bootstrap-mac.sh)が用意されているのでそれを利用する:
 ```
 # http://mxcl.github.com/homebrew/
@@ -35,8 +35,10 @@ curl -fsSL https://raw.github.com/mozilla-b2g/B2G/master/scripts/bootstrap-mac.s
 brew install --HEAD yasm
 ```
 
-### 依存ライブラリ (Linux) 
-次のコマンドでインストール。より詳しくは [MDN のドキュメント](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites) を参照してください
+### 依存ライブラリ (Linux)
+Linux は 64bit 版 Ubuntu 12.04 を推奨。Ubuntu 12.10 以降の gcc 4.7 などだとビルドできません。クリーンな Ubuntu 12.04 以外で頑張りたい人は [MDN のドキュメント](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites) を参照して頑張ってください。
+
+次のコマンドでインストール。
 ```
 sudo apt-get install autoconf2.13 bison bzip2 ccache curl flex gawk gcc g++ g++-multilib git ia32-libs lib32ncurses5-dev lib32z1-dev libgl1-mesa-dev libx11-dev make
 ```
