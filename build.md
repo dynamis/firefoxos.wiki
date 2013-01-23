@@ -48,9 +48,11 @@ sudo apt-get install autoconf2.13 bison bzip2 ccache curl flex gawk gcc g++ g++-
 * Ubuntu: https://help.ubuntu.com/community/Java
 
 ### Heimdall
-Samsung Galaxy S2 への書き込みには必要。ただし最新版 (1.3.1~1.3.3) ではエラーが出るので注意。
+Samsung Galaxy S2 への書き込みには必要。
 * Mac: https://github.com/downloads/Benjamin-Dobell/Heimdall/heimdall-suite-1.3.0-mac.dmg
+  * 最新版 (1.3.1~1.3.3) ではエラーが出るので 1.3.0 をインストールすること
 * Ubuntu: sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev
+  * 最新ビルドでうまくいかない場合は [こちらの説明](http://masap.sakura.ne.jp/firefoxos/build.html) に書いてあるとおり特定リビジョンのものをビルドして使う
 
 ## ビルド
 * [Boot to Gecko のビルド](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Building_Boot_to_Gecko) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Building_Boot_to_Gecko)
