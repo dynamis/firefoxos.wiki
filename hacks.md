@@ -140,6 +140,8 @@ sudo easy_install http://closure-linter.googlecode.com/files/closure_linter-late
 ```
 
 ## see also
+* by 大津谷亮祐
+  * [Firefox OS入門メモ](http://r.otsuya.co/post/37796099156/firefoxos)
 * by masap
   * [できる Firefox OS](http://sssslide.com/www.slideshare.net/honmamasashi1/firefox-os-customize13)
 * by tommmmy
