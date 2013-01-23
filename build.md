@@ -162,7 +162,12 @@ The correct version is: Java SE 1.6.
 
 ### ./repo sync できない
 
-パッチをあてて書き換えているファイルがあると git pull できずに ./repo sync の途中で停止する。書き換えてるファイルを戻してから sync し再度パッチをあてること。
+パッチをあてて書き換えているファイルがあると git pull できずに ./repo sync の途中で次のようにエラーを吐いて停止する。
+```
+error: gaia/: gaia.git checkout 5cb6a64dbf643e2c8774f4aadedd57a6e0d6dafb 
+error: gonk-misc/: gonk-misc checkout 2f8c7d3546bda16b02a61b422786919875c19f15 
+```
+書き換えてるファイルを戻してから sync し再度パッチをあてること。
 
 ### Heimdall flashing failed
 
