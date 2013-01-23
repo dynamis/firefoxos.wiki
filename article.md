@@ -21,6 +21,7 @@ Firefox OS　についての主な記事リストです
 * [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
 
 * 2013/01
+  * [モジラ「Firefox OS」搭載スマートフォンの開発者向けプレビュー版公開 - テレフォニカが後押し](http://wirelesswire.jp/Watching_World/201301231322.html)
   * [モジラ、Firefox OS搭載スマートフォンの開発者向けプレビュー・モデルを発表](http://www.computerworld.jp/topics/573/206190)
   * [モジラ、「Firefox OS」搭載端末「Keon」と「Peak」を発表--開発者向けプレビューモデルとして](http://japan.cnet.com/news/service/35027222/)
   * [Mozilla、開発者向けFirefox OS搭載端末2モデルを発表](http://www.itmedia.co.jp/news/articles/1301/22/news151.html)
