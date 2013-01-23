@@ -34,12 +34,11 @@ curl -fsSL https://raw.github.com/mozilla-b2g/B2G/master/scripts/bootstrap-mac.s
 # install yasm from github when the server is down:
 brew install --HEAD yasm
 ```
-環境ができたら B2G のリポジトリを Clone してビルド対象を設定
+
+### 依存ライブラリ (Linux) 
+次のコマンドでインストール。より詳しくは [MDN のドキュメント](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites) を参照してください
 ```
-git clone git://github.com/mozilla-b2g/B2G.git
-cd B2G
-./config.sh
-./config.sh emulator
+sudo apt-get install autoconf2.13 bison bzip2 ccache curl flex gawk gcc g++ g++-multilib git ia32-libs lib32ncurses5-dev lib32z1-dev libgl1-mesa-dev libx11-dev make
 ```
 
 ### Java
@@ -54,6 +53,18 @@ Samsung Galaxy S2 への書き込みには必要。ただし最新版 (1.3.1~1.3
 ## ビルド
 * [Boot to Gecko のビルド](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Building_Boot_to_Gecko) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Building_Boot_to_Gecko)
 
+環境ができたら B2G のリポジトリを Clone してビルド対象を設定
+```
+git clone git://github.com/mozilla-b2g/B2G.git
+cd B2G
+# デバイス名のリストを出力
+./config.sh
+# デバイス名を指定して設定 (エミュレータ向けの場合)
+./config.sh emulator
+```
+
+それではビルドスタート！上手くいくようにお祈り。
+
 ```
 # すべてビルド (並列数を -j オプションで指定)
 ./build.sh -j2
@@ -67,6 +78,23 @@ BUILD_APP_NAME=calendar ./build.sh gaia
 
 out/target/product/galaxys2 に *.img ファイル群が生成される。
 
+## ソースを最新にしてビルド
+最新のソースコードを repo スクリプトで取得
+
+```
+./repo sync
+```
+
+リポジトリ管理スクリプト repo 自体が更新された場合は次のようなメッセージが出るので言われたとおり repo スクリプトを更新する:
+
+```
+... A new repo command ( 1.19) is available.
+... You should upgrade soon:
+
+    cp /Users/dynamis/build/B2G-unagi/.repo/repo/repo /Users/dynamis/build/B2G-unagi/repo
+```
+
+無事リポジトリの更新ができたら ./build.sh でビルドする。
 
 ## Trouble Shooting
 
