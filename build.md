@@ -4,6 +4,8 @@
 * [Firefox OS ビルドの必要条件](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Firefox_OS_build_prerequisites)
 * [初回 B2G ビルドの準備](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Preparing_for_your_first_B2G_build) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Preparing_for_your_first_B2G_build)
 
+* [ビルド解説記事リスト](https://github.com/dynamis/firefoxos/wiki/article#wiki-build)
+
 ### XCode (Mac)
 * Command Line Tools をインストール
 * XCode 4.3.x の MacOSX10.7.sdk を最新の XCode 配下にコピー
@@ -243,16 +245,3 @@ DEBUG=1 make profile
 
 ## Hacking Gaia
 * Gaia を Hack する手順については[別ページに記載](https://github.com/dynamis/firefoxos/wiki/hacks)。
-
-## see also
-* by masap
-  * [Firefox OS 開発環境構築手順](http://masap.sakura.ne.jp/firefoxos/build.html)
-* by adamrocker
-  * [FirefoxOSをビルドしてNexusSにインストールする方法](http://www.adamrocker.com/blog/333/build-and-install-firefox-os.html)
-* by mkato
-  * [How to Install B2G on Galaxy S2 (Not Docomo version)](http://wontfix.blogspot.jp/2012/03/how-to-install-b2g-on-galaxy-s2-not.html)
-* by nao
-  * [nexus s で Boot to Gecko（B2G）を動かしてみました](http://hnaokixyz.blog109.fc2.com/blog-entry-89.html)
-* by naokani2002
-  * [Galaxy S2 (SC-02C) にBoot2Gecko(B2G) を入れてみる ](http://blog.livedoor.jp/naokani2002/archives/51919241.html)
-  * [Boot2Gecko(B2G) セットアップの準備](http://blog.livedoor.jp/naokani2002/archives/51920071.html)
