@@ -3,6 +3,7 @@
 * [Hacking Gaia](https://wiki.mozilla.org/Gaia/Hacking)
 * [Foundations of an HTML5 Web app](https://marketplace.firefox.com/developers/docs/)
 
+* [イントロ・チュートリアル解説記事リスト](https://github.com/dynamis/firefoxos/wiki/article#wiki-intro)
 * [カスタマイズ解説記事リスト](https://github.com/dynamis/firefoxos/wiki/article#wiki-hacks)
 
 ## アプリケーション管理
