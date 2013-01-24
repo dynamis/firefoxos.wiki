@@ -17,6 +17,29 @@ Firefox OS　についての主な記事リストです
   * [デザイナーズハック 004 「さわってみよう Firefox OS」 が終わりました](http://designers-hack.net/2012/11/post_004/)
   * [Firefox OS におさわりしてきたよ #osawarifx](http://tande.jp/lab/2012/11/1929)
 
+## 解説記事
+### <a id="intro" href="#intro">イントロ・チュートリアル</a>
+* 
+* 
+
+### <a id="customize" href="#customize">カスタマイズ</a>
+* 
+* 
+
+### <a id="build" href="#build">ビルド</a>
+* by masap
+  * [Firefox OS 開発環境構築手順](http://masap.sakura.ne.jp/firefoxos/build.html)
+* by adamrocker
+  * [FirefoxOSをビルドしてNexusSにインストールする方法](http://www.adamrocker.com/blog/333/build-and-install-firefox-os.html)
+* by mkato
+  * [How to Install B2G on Galaxy S2 (Not Docomo version)](http://wontfix.blogspot.jp/2012/03/how-to-install-b2g-on-galaxy-s2-not.html)
+* by nao
+  * [nexus s で Boot to Gecko（B2G）を動かしてみました](http://hnaokixyz.blog109.fc2.com/blog-entry-89.html)
+* by naokani2002
+  * [Galaxy S2 (SC-02C) にBoot2Gecko(B2G) を入れてみる ](http://blog.livedoor.jp/naokani2002/archives/51919241.html)
+  * [Boot2Gecko(B2G) セットアップの準備](http://blog.livedoor.jp/naokani2002/archives/51920071.html)
+
+
 ## ニュース
 * [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
 
