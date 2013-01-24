@@ -6,6 +6,7 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
 * https://groups.google.com/group/firefoxos
 
 ## メモリスト
+* [はじめての Firefox OS](https://github.com/dynamis/firefoxos/wiki/Intro)
 * [Firefox OS のビルド](https://github.com/dynamis/firefoxos/wiki/build)
 * [Firefox OS シミュレータ](https://github.com/dynamis/firefoxos/wiki/simulator)
 * [Firefox OS のカスタマイズ](https://github.com/dynamis/firefoxos/wiki/hacks)
