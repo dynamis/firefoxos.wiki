@@ -35,6 +35,8 @@ Firefox OS　についての主な記事リストです
   * [MoPad: Web 先端技術味見部 (Firefox OS)](https://dynamis.etherpad.mozilla.org/osawarifx20121115)
 
 ### <a id="build" href="#build">ビルド</a>
+* by youten
+  * [Firefox OSをNexus Sに入れてみる](http://greety.sakura.ne.jp/redo/2013/01/firefox-osnexus-s.html)
 * by masap
   * [Firefox OS 開発環境構築手順](http://masap.sakura.ne.jp/firefoxos/build.html)
 * by adamrocker
