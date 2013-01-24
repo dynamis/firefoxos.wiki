@@ -3,7 +3,7 @@
 * [Hacking Gaia](https://wiki.mozilla.org/Gaia/Hacking)
 * [Foundations of an HTML5 Web app](https://marketplace.firefox.com/developers/docs/)
 
-* [カスタマイズ解説記事リスト](https://github.com/dynamis/firefoxos/wiki/hacks#wiki-hacks)
+* [カスタマイズ解説記事リスト](https://github.com/dynamis/firefoxos/wiki/article#wiki-hacks)
 
 ## アプリケーション管理
 * アプリケーションは \<b2gprofile>/webapps ディレクトリの下に納められている。
