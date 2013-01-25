@@ -199,8 +199,9 @@ Restart your system if you've just installed heimdall.
 
 ### 起動ロゴ画面で止まる
 
-* Gecko は起動しているが homescreen が正しく読み込めてない状態
-* Galaxy S2 の場合は GAIA_INSTALL_PARENT の変更が必要。
+* mozilla のロゴとか Firefox OS のロゴとかだけがでて止まる場合、Gecko は起動しているが homescreen が正しく読み込めてない状態。gaia のインストールパスが間違っているとか、homescreen アプリが壊れてるとか、パーミッション管理の sqlite が壊れてるといった状況。
+* Galaxy S2 の場合は GAIA_INSTALL_PARENT (gaia のインストールパス)の変更が必要。
+  * GAIA_INSTALL_PARENT?=/system/b2g
 * flash.sh gaia して起動しなくなった場合、gaia のリセットも必要なことがある。
 ```
 cd gaia
