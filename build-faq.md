@@ -2,7 +2,7 @@
 
 ### サポートされている機種は？
 * MDN の公式ドキュメントを参照: [Firefox OS ビルドの必要条件](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Firefox_OS_build_prerequisites)
-* そのほかにも Bugzilla にいろんな端末のパッチが提供されていますが、それは適当に探して頑張ってください。
+* そのほかにも Bugzilla や B2Gの ML を漁るといろんな端末のパッチが見つかりますので、適当に探して頑張ってください。ただし、ハードウェアホームキーのない端末の場合、アプリからホーム画面に戻れない悲しい環境になります。そういう場合はボリュームキーとかをホームキーに割り当てると比較的幸せになれるようです。
   * Nexus 7 - [Bug 784415 - Add b2g manifest for nexus-7 JB](https://bugzilla.mozilla.org/show_bug.cgi?id=784415)
 
 ### ビルド環境は？
