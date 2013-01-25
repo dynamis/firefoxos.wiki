@@ -56,7 +56,7 @@ Samsung Galaxy S2 への書き込みには必要。
 * Ubuntu: sudo apt-get install libusb-1.0-0 libusb-1.0-0-dev
   * 最新ビルドでうまくいかない場合は [こちらの説明](http://masap.sakura.ne.jp/firefoxos/build.html) に書いてあるとおり特定リビジョンのものをビルドして使う
 
-## ビルド
+## ビルド (初回ビルド)
 * [Boot to Gecko のビルド](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Building_Boot_to_Gecko) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Building_Boot_to_Gecko)
 
 環境ができたら B2G のリポジトリを Clone してビルド対象を設定
@@ -84,7 +84,7 @@ BUILD_APP_NAME=calendar ./build.sh gaia
 
 out/target/product/galaxys2 に *.img ファイル群が生成される。
 
-## ソースを最新にしてビルド
+## ソースを最新にしてビルド (2 回目以降)
 最新のソースコードを repo スクリプトで取得
 
 ```
@@ -101,6 +101,23 @@ out/target/product/galaxys2 に *.img ファイル群が生成される。
 ```
 
 無事リポジトリの更新ができたら ./build.sh でビルドする。
+
+## 端末にインストール
+* [Boot to Gecko をモバイルデバイスにインストールする](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Installing_Boot_to_Gecko_on_a_mobile_device) -　[原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Installing_Boot_to_Gecko_on_a_mobile_device)
+
+ビルドが無事完了したら ./build.sh の最後に ./flash.sh しろという指示が出るはず。そしたら次の通り gonk/gecko と gaia を順に書き込む。
+
+```
+# gonk/gecko を書き込み
+./flash.sh
+# gaia を書き込み
+./flash.sh gaia
+## 以下のコマンドでもよいか？
+#make -C gaia install-gaia
+#make -C gaia install-media-samples
+```
+
+無事書き込まれると Firefox OS が起動するハズです。(・・).
 
 ## Trouble Shooting
 
@@ -217,19 +234,6 @@ network={
 ```
 -GAIA_INSTALL_PARENT?=/data/local
 +GAIA_INSTALL_PARENT?=/system/b2g
-```
-
-## 端末にインストール
-* [Boot to Gecko をモバイルデバイスにインストールする](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Installing_Boot_to_Gecko_on_a_mobile_device) -　[原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Installing_Boot_to_Gecko_on_a_mobile_device)
-
-```
-# すべて書き換え
-./flash.sh
-# gaia だけを書き換え
-./flash.sh gaia
-# 以下のコマンドでもよいか？
-make -C gaia install-gaia
-make -C gaia install-media-samples
 ```
 
 ## Desktop Build
