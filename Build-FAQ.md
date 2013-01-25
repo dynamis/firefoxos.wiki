@@ -9,7 +9,7 @@
 Mac か Linux (Ubuntu 推奨). Windows ユーザは Ubuntu 入れてください。
 
 
-## Trouble Shooting
+## <a id="troubleshooting" href="#troubleshooting">Trouble Shooting</a>
 
 ### ビルド中にクラッシュする
 
