@@ -1,12 +1,12 @@
 ## FAQ
 
+### ビルド環境は？
+Mac か Linux (Ubuntu 推奨). Windows ユーザは素直に Ubuntu 入れるのがよいです。
+
 ### サポートされている機種は？
 * MDN の公式ドキュメントを参照: [Firefox OS ビルドの必要条件](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Firefox_OS_build_prerequisites)
 * そのほかにも Bugzilla や B2Gの ML を漁るといろんな端末のパッチが見つかりますので、適当に探して頑張ってください。ただし、ハードウェアホームキーのない端末の場合、アプリからホーム画面に戻れない悲しい環境になります。そういう場合はボリュームキーとかをホームキーに割り当てると比較的幸せになれるようです。
   * Nexus 7 - [Bug 784415 - Add b2g manifest for nexus-7 JB](https://bugzilla.mozilla.org/show_bug.cgi?id=784415)
-
-### ビルド環境は？
-Mac か Linux (Ubuntu 推奨). Windows ユーザは Ubuntu 入れてください。
 
 
 ## <a id="troubleshooting" href="#troubleshooting">Trouble Shooting</a>
@@ -90,8 +90,6 @@ Restart your system if you've just installed heimdall.
 ### 起動ロゴ画面で止まる
 
 * mozilla のロゴとか Firefox OS のロゴとかだけがでて止まる場合、Gecko は起動しているが homescreen が正しく読み込めてない状態。gaia のインストールパスが間違っているとか、homescreen アプリが壊れてるとか、パーミッション管理の sqlite が壊れてるといった状況。
-* Galaxy S2 の場合は GAIA_INSTALL_PARENT (gaia のインストールパス)の変更が必要。
-  * GAIA_INSTALL_PARENT?=/system/b2g
 * flash.sh gaia して起動しなくなった場合、gaia のリセットも必要なことがある。
 ```
 cd gaia
@@ -118,3 +116,7 @@ network={
 	priority=1
 }
 ```
+
+## Galaxy S2
+* Galaxy S2 の場合は GAIA_INSTALL_PARENT (gaia のインストールパス)の変更が必要。
+* GAIA_INSTALL_PARENT?=/system/b2g
