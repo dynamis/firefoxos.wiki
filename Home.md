@@ -7,9 +7,10 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
 
 ## メモリスト
 * [はじめての Firefox OS](https://github.com/dynamis/firefoxos/wiki/Intro)
-* [Firefox OS のビルド](https://github.com/dynamis/firefoxos/wiki/build)
 * [Firefox OS シミュレータ](https://github.com/dynamis/firefoxos/wiki/simulator)
 * [Firefox OS のカスタマイズ](https://github.com/dynamis/firefoxos/wiki/hacks)
+* [Firefox OS のビルド](https://github.com/dynamis/firefoxos/wiki/build)
+  * [ビルド関連での FAQ](https://github.com/dynamis/firefoxos/wiki/build-faq)
 * [Raspberry Pi](https://github.com/dynamis/firefoxos/wiki/raspberrypi)
 * [Firefox OS 関連記事](https://github.com/dynamis/firefoxos/wiki/article)
 
