@@ -17,9 +17,9 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
   * [連載記事](article#wiki-series)
   * [イベントレポート](article#wiki-event)
   * 解説記事
-    * [イントロ・チュートリアル](article#wiki-intro)
-    * [カスタマイズ](article#wiki-hacks)
-    * [ビルド](article#wiki-build)
+     * [イントロ・チュートリアル](article#wiki-intro)
+     * [カスタマイズ](article#wiki-hacks)
+     * [ビルド](article#wiki-build)
   * [ニュース](article#wiki-news)
 
 ## リポジトリ
