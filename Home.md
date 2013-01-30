@@ -6,21 +6,21 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
 * https://groups.google.com/group/firefoxos
 
 ## メモリスト
-* [はじめての Firefox OS](intro)
-* [Firefox OS シミュレータ](simulator)
-* [Firefox OS のカスタマイズ](hacks)
-* [Firefox OS のビルド](build)
-  * [ビルド関連での FAQ](build-faq)
-* [Raspberry Pi](raspberrypi)
-* [ドキュメントリンク集](docs)
-* [関連記事リンク集](article)
-  * [連載記事](article#wiki-series)
-  * [イベントレポート](article#wiki-event)
+* [はじめての Firefox OS](https://github.com/dynamis/firefoxos/wiki/intro)
+* [Firefox OS シミュレータ](https://github.com/dynamis/firefoxos/wiki/simulator)
+* [Firefox OS のカスタマイズ](https://github.com/dynamis/firefoxos/wiki/hacks)
+* [Firefox OS のビルド](https://github.com/dynamis/firefoxos/wiki/build)
+  * [ビルド関連での FAQ](https://github.com/dynamis/firefoxos/wiki/build-faq)
+* [Raspberry Pi](https://github.com/dynamis/firefoxos/wiki/raspberrypi)
+* [ドキュメントリンク集](https://github.com/dynamis/firefoxos/wiki/docs)
+* [関連記事リンク集](https://github.com/dynamis/firefoxos/wiki/article)
+  * [連載記事](https://github.com/dynamis/firefoxos/wiki/article#wiki-series)
+  * [イベントレポート](https://github.com/dynamis/firefoxos/wiki/article#wiki-event)
   * 解説記事
-     * [イントロ・チュートリアル](article#wiki-intro)
-     * [カスタマイズ](article#wiki-hacks)
-     * [ビルド](article#wiki-build)
-  * [ニュース](article#wiki-news)
+     * [イントロ・チュートリアル](https://github.com/dynamis/firefoxos/wiki/article#wiki-intro)
+     * [カスタマイズ](https://github.com/dynamis/firefoxos/wiki/article#wiki-hacks)
+     * [ビルド](https://github.com/dynamis/firefoxos/wiki/article#wiki-build)
+  * [ニュース](https://github.com/dynamis/firefoxos/wiki/article#wiki-news)
 
 ## リポジトリ
 * https://github.com/mozilla-b2g/B2G
