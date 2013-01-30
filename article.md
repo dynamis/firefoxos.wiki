@@ -35,6 +35,13 @@ Firefox OS　についての主な記事リストです
   * [MoPad: Web 先端技術味見部 (Firefox OS)](https://dynamis.etherpad.mozilla.org/osawarifx20121115)
 
 ### <a id="build" href="#build">ビルド</a>
+* by sola
+  * [Firefox OS 関連記事リスト](http://blog.sola-dolphin-1.net/archives/cat_148062.html)
+  * [FirefoxOS の日本語フォントを変更する](http://blog.sola-dolphin-1.net/archives/4389315.html)
+  * [FirefoxOS の日本語化](http://blog.sola-dolphin-1.net/archives/4389313.html)
+  * [FirefoxOS のスクリーンキャプチャを修正する](http://blog.sola-dolphin-1.net/archives/4387012.html)
+  * [official と unofficial](http://blog.sola-dolphin-1.net/archives/4386970.html)
+  * [FirefoxOS を GalaxyNexus で動かしてみた +α](http://blog.sola-dolphin-1.net/archives/4386949.html)
 * by masap
   * [Firefox OS 開発環境構築手順](http://masap.sakura.ne.jp/firefoxos/build.html)
 * by adamrocker
