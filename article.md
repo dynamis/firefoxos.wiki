@@ -1,6 +1,6 @@
 Firefox OS　についての主な記事リストです
 
-## 連載記事
+## <a id="series" href="#series">連載記事
 * Gihyo.js - [まだチャンスはあるのか？Firefox OSレビュー](http://gihyo.jp/lifestyle/serial/01/firefoxos)
   * [第1回　ブラウザから生まれた「Firefox OS」とは何か？](http://gihyo.jp/lifestyle/serial/01/firefoxos/0001)
   * [第2回　Firefox OSの実像に迫る](http://gihyo.jp/lifestyle/serial/01/firefoxos/0002)
@@ -9,7 +9,7 @@ Firefox OS　についての主な記事リストです
   * [第5回　Firefox OSの「App permissions」とは？](http://gihyo.jp/lifestyle/serial/01/firefoxos/0005)
   * まだまだ続く！
 
-## イベントレポート
+## <a id="event" href="#event">イベントレポート
 * Web 先端技術味見部 #14
   * [Web先端技術味見部#14 （今回は「Firefox OS」！）](http://togetter.com/li/407841)
 * さわってみよう Firefox OS
@@ -48,7 +48,7 @@ Firefox OS　についての主な記事リストです
   * [Boot2Gecko(B2G) セットアップの準備](http://blog.livedoor.jp/naokani2002/archives/51920071.html)
 
 
-## ニュース
+## <a id="news" href="#news">ニュース</a>
 * [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
 
 * 2013/01
