@@ -2,7 +2,7 @@ Firefox OS 関連のドキュメントリンク集です。
 
 メディアやブログでの掲載記事については別途 [article ページ](article) にまとめています
 
-## Firefox OS
+## <a id="firefoxos" href="#firefoxos">Firefox OS</a>
 * [Firefox OS](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS)
   * [Firefox OS 概論](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Introduction) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Introduction)
   * [Firefox OS architecture](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Architecture)
@@ -12,34 +12,43 @@ Firefox OS 関連のドキュメントリンク集です。
   * [Troubleshooting Boot to Gecko](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Troubleshooting)
 * [Gaia/Hacking](https://wiki.mozilla.org/Gaia/Hacking)
 
-## Apps Development
+## <a id="apps" href="#apps">アプリケーション開発</a>
 * [Foundations of an HTML5 Web app](https://marketplace.firefox.com/developers/docs/)
   * [Firefox OS](https://marketplace.firefox.com/developers/docs/firefox_os)
   * [Using Firefox OS Simulator](https://marketplace.firefox.com/developers/docs/using_firefox_os_simulator)
   * [Manifest](https://marketplace.firefox.com/developers/docs/manifests)
      * [Manifest FAQ](https://marketplace.firefox.com/developers/docs/manifest_faq)
      * [validator](https://marketplace.firefox.com/developers/validator)
-  * [App Templates](https://marketplace.firefox.com/developers/docs/templates)
-  * [App Generator](https://marketplace.firefox.com/developers/docs/app_generator)
 * [Web Apps](https://developer.mozilla.org/en-US/docs/Apps)
   * [**App Manifest**](https://developer.mozilla.org/en-US/docs/Apps/Manifest)
   * [Open Web Apps for Android](https://developer.mozilla.org/en-US/docs/Apps/Apps_for_Android)
-* [Reusable UI Components for Firefox OS](http://buildingfirefoxos.com/)
+* アプリケーションのテンプレート
+  * [https://hacks.mozilla.org/2013/01/introducing-the-firefox-os-boilerplate-app/](https://hacks.mozilla.org/2013/01/introducing-the-firefox-os-boilerplate-app/)
+  * [App Templates](https://marketplace.firefox.com/developers/docs/templates)
+  * [App Generator](https://marketplace.firefox.com/developers/docs/app_generator)
+* 標準アプリのデザインテンプレート
+  * [Reusable UI Components for Firefox OS](http://buildingfirefoxos.com/)
   * [Building Blocks](http://mozilla-b2g.github.com/Gaia-UI-Building-Blocks/)
   * [Design Pattern](https://wiki.mozilla.org/Gaia/Design/Patterns)
-* Application Type and Permissions
+* アプリケーションの種類と権限管理
   * [**Apps - Security**](https://wiki.mozilla.org/Apps/Security) - セキュリティモデル、アプリの種類などの定義
      * [Hosted App](https://wiki.mozilla.org/Apps/Security#Hosted_apps) / [Packaged App](https://wiki.mozilla.org/Apps/Security#Packaged_apps)
      * [Web Content](https://wiki.mozilla.org/Apps/Security#Normal_web_content) / [Installed Web App](https://wiki.mozilla.org/Apps/Security#Installed_privileged_application) / [Privileged App](https://wiki.mozilla.org/Apps/Security#Installed_privileged_application) / [Certified App](https://wiki.mozilla.org/Apps/Security#Certified_application)
   * [Permission Matrix](https://docs.google.com/spreadsheet/ccc?key=0Akyz_Bqjgf5pdENVekxYRjBTX0dCXzItMnRyUU1RQ0E#gid=0) - どの API がどの Type のアプリに許可されているか
   * [PermissionsTable.jsm](http://mxr.mozilla.org/mozilla-central/source/dom/apps/src/PermissionsTable.jsm#36) - 各 API の Type 別制限定義
 
-## Web API
+## <a id="series" href="#series">Web API</a>
 * [Web API](https://wiki.mozilla.org/WebAPI)
   * [Documentation status](https://developer.mozilla.org/en-US/docs/WebAPI/Doc_status)
   * [System level APIs in W3C WGs](https://docs.google.com/spreadsheet/ccc?key=0AumnENZtWRzYdG0tcmh4S1pfNUM1OXZVUW1WWDVLYlE) - API と標準化している WG の対応表
+* アプリ間連携 (Web Activities, Android で言えば Intent)
+  * [Introducing Web Activities](https://hacks.mozilla.org/2013/01/introducing-web-activities/)
 
-## Firefox Marketplace
+## <a id="debug" href="#debug">デバッグ</a>
+* リモートデバッグ
+  * [Remote Debugging Firefox OS with Weinre](https://hacks.mozilla.org/2013/01/remote-debugging-firefox-os-with-weinre/) - Chrome でリモートデバッグ
+
+## <a id="marketplace" href="#marketplace">Firefox Marketplace</a>
 * [Firefox Marketplace](http://www.mozilla.jp/apps/)
   * [Marketplace Submission](https://marketplace.firefox.com/developers/docs/mkt_submission)
   * [Submitting an app to the Firefox Marketplace](https://developer.mozilla.org/en-US/docs/Apps/Submitting_an_app)
