@@ -27,15 +27,20 @@ Firefox OS 関連のドキュメントリンク集です。
   * [App Templates](https://marketplace.firefox.com/developers/docs/templates)
   * [App Generator](https://marketplace.firefox.com/developers/docs/app_generator)
 * 標準アプリのデザインテンプレート
-  * [Reusable UI Components for Firefox OS](http://buildingfirefoxos.com/)
+  * [**Reusable UI Components for Firefox OS**](http://buildingfirefoxos.com/)
   * [Building Blocks](http://mozilla-b2g.github.com/Gaia-UI-Building-Blocks/)
   * [Design Pattern](https://wiki.mozilla.org/Gaia/Design/Patterns)
 * アプリケーションの種類と権限管理
   * [**Apps - Security**](https://wiki.mozilla.org/Apps/Security) - セキュリティモデル、アプリの種類などの定義
      * [Hosted App](https://wiki.mozilla.org/Apps/Security#Hosted_apps) / [Packaged App](https://wiki.mozilla.org/Apps/Security#Packaged_apps)
+        * Packaged App では [CSP](https://developer.mozilla.org/ja/docs/Security/CSP_%28Content_Security_Policy%29) が有効になることに注意！
      * [Web Content](https://wiki.mozilla.org/Apps/Security#Normal_web_content) / [Installed Web App](https://wiki.mozilla.org/Apps/Security#Installed_privileged_application) / [Privileged App](https://wiki.mozilla.org/Apps/Security#Installed_privileged_application) / [Certified App](https://wiki.mozilla.org/Apps/Security#Certified_application)
   * [Permission Matrix](https://docs.google.com/spreadsheet/ccc?key=0Akyz_Bqjgf5pdENVekxYRjBTX0dCXzItMnRyUU1RQ0E#gid=0) - どの API がどの Type のアプリに許可されているか
   * [PermissionsTable.jsm](http://mxr.mozilla.org/mozilla-central/source/dom/apps/src/PermissionsTable.jsm#36) - 各 API の Type 別制限定義
+* CSP (Content Security Policy)
+  * インラインスクリプトや eval, 文字列引数の Function/setTimeout/setInterval などが使えない
+  * [MDN - CSP (Content Security Policy)](https://developer.mozilla.org/ja/docs/Security/CSP_%28Content_Security_Policy%29)
+  * [Firefox Security Features - CSP](http://www.slideshare.net/dynamis/firefox-security-features/22)
 
 ## <a id="series" href="#series">Web API</a>
 * [Web API](https://wiki.mozilla.org/WebAPI)
