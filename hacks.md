@@ -1,8 +1,9 @@
+Firefox OS 本体を書き換えたい人向けの情報集めます
+
 * [Firefox OS Simulator](https://github.com/dynamis/firefoxos/wiki/simulator)
 * [ハッキング Firefox OS](https://dev.mozilla.jp/2012/12/hacking-firefox-os/) - 原文: [Hacking Firefox OS](https://hacks.mozilla.org/2012/11/hacking-firefox-os/)
 * [Hacking Gaia](https://wiki.mozilla.org/Gaia/Hacking)
 * [Foundations of an HTML5 Web app](https://marketplace.firefox.com/developers/docs/)
-
 * [イントロ・チュートリアル解説記事リスト](https://github.com/dynamis/firefoxos/wiki/article#wiki-intro)
 * [カスタマイズ解説記事リスト](https://github.com/dynamis/firefoxos/wiki/article#wiki-hacks)
 
