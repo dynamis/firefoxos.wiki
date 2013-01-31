@@ -10,9 +10,12 @@ Firefox OS　についての主な記事リストです
   * まだまだ続く！
 
 ## <a id="event" href="#event">イベントレポート</a>
+* [みんなでおさわりFirefox OS！すぺしゃるワークショップ](http://m2.cap-ut.co.jp/event/semi07.html)
+  * [Relaxation Music Player](http://imaimamu.wordpress.com/2013/01/28/relaxation-music-player/) - [詳細](http://imaimamu.wordpress.com/applications/relaxation-music-player/)
+  * [「みんなでおさわりFirefox OS!すぺしゃるワークショップ」に参加してきました](http://blog.craftgear.net/5103d325a7f71ae219000003/title/%E3%80%8C%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7%E3%81%8A%E3%81%95%E3%82%8F%E3%82%8AFirefox%20OS!%E3%81%99%E3%81%BA%E3%81%97%E3%82%83%E3%82%8B%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E3%80%8D%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F)
 * Web 先端技術味見部 #14
   * [Web先端技術味見部#14 （今回は「Firefox OS」！）](http://togetter.com/li/407841)
-* さわってみよう Firefox OS
+* [さわってみよう Firefox OS](http://designers-hack.net/event/004firefoxos/)
   * MyNavi - [Firefox OSでアプリを作ってみよう！－勉強会「さわってみよう Firefox OS」](http://news.mynavi.jp/articles/2012/11/20/firefoxosstudy/index.html) [page2](http://news.mynavi.jp/articles/2012/11/20/firefoxosstudy/001.html) [page3](http://news.mynavi.jp/articles/2012/11/20/firefoxosstudy/002.html)
   * [デザイナーズハック 004 「さわってみよう Firefox OS」 が終わりました](http://designers-hack.net/2012/11/post_004/)
   * [Firefox OS におさわりしてきたよ #osawarifx](http://tande.jp/lab/2012/11/1929)
