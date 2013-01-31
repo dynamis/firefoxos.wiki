@@ -11,6 +11,7 @@ Firefox OS 関連のドキュメントリンク集です。
   * [Porting Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Porting)
   * [Troubleshooting Boot to Gecko](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Troubleshooting)
 * [Gaia/Hacking](https://wiki.mozilla.org/Gaia/Hacking)
+  * [**Gaia Technical Walkthrough**](https://docs.google.com/presentation/d/1TLGwqBJs3Tb1ZcEhL7xURcImqqAebYxz4EM2GzmOl_U/edit)
 
 ## <a id="apps" href="#apps">アプリケーション開発</a>
 * [Foundations of an HTML5 Web app](https://marketplace.firefox.com/developers/docs/)
