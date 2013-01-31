@@ -7,7 +7,8 @@ Firefox OS 関連のドキュメントリンク集です。
   * [Firefox OS 概論](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Introduction) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Introduction)
   * [Firefox OS architecture](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Architecture)
   * [Debugging on Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Debugging)
-     * [Setting up to debug on Firefox OS using Firefox developer tools](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Debugging/Setting_up) - 2013/01 現在リモートデバッグは無効化されている
+     * [Setting up to debug on Firefox OS using Firefox developer tools](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Debugging/Setting_up)
+     * 2013/01 現在リモートデバッグは無効化されている
   * [Building and installing Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Building_and_installing_Firefox_OS)
   * [Porting Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Porting)
   * [Troubleshooting Boot to Gecko](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Troubleshooting)
