@@ -118,8 +118,13 @@ Firefox OS 本体を書き換えたい場合のメモです
 * \<b2gprofile>/myapp\<appId>.gaiamobile.org ディレクトリに webmanifest だけがコピーされる(または自動生成される)形でインストールされる。
 
 ### 実機でアプリを手動追加
-* シミュレータで手動追加するときと同様にがんばる。
+* 既存アプリやデータをそのまま追加したい場合、シミュレータで手動追加するときと同様にがんばる。
 * ファイルの書き換えなどは adb pull/push コマンドですること、\<b2gprofile> ディレクトリのファイルパスが端末に依存することなどには注意が必要だが基本は一緒。
+
+### 実機でプリインストールアプリを追加
+* 既存アプリやデータを消してもよい場合は gaia の標準アプリ一覧に追加して reset-gaia すればよい
+* Gaia のデフォルトアプリは [gaia/apps ディレクトリ](https://github.com/mozilla-b2g/gaia/tree/master/apps) に入っているため、自分で作ったアプリのディレクトリを追加する。ディレクトリ名は小文字だけにすること。
+* 端末を USB 接続して gaia ディレクトリで `make reset-gaia` することで gaia/apps ディレクトリのアプリをパッケージ化、レジストリの作成、既存データを削除して入れ直しが行われる
 
 ## Trouble Shooting
 ### File not found (app://system.gaiamobile.org/index.html)
