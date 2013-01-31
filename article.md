@@ -67,6 +67,7 @@ Firefox OS　についての主な記事リストです
   * [モジラ、「Firefox OS」搭載端末「Keon」と「Peak」を発表--開発者向けプレビューモデルとして](http://japan.cnet.com/news/service/35027222/)
   * [Mozilla、開発者向けFirefox OS搭載端末2モデルを発表](http://www.itmedia.co.jp/news/articles/1301/22/news151.html)
   * [Mozilla reveals Firefox OS Developer Preview Phone](http://www.engadget.com/2013/01/22/firefox-os-developer-phone/)
+  * [Firefox OSのα版をNexus Sで動かしてみた（動画あり）](http://weekly.ascii.jp/elem/000/000/125/125962/)
   * [**KDDI、Firefox OS搭載スマホの販売を検討--田中社長が明かす**](http://japan.cnet.com/news/service/35027172/)
   * [モジラ、最新の「Firefox OS」を披露](http://japan.cnet.com/news/service/35026619/)
   * [モジラ、「Firefox OS」でアプリの扱いを変更](http://japan.cnet.com/news/service/35026658/)
