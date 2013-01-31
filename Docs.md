@@ -2,6 +2,7 @@ Firefox OS 関連の公式ドキュメントリンク集です。
 
 メディアやブログでの掲載記事については別途 [article ページ](article) にまとめています
 
+## Firefox OS
 * [Firefox OS](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS)
   * [Firefox OS 概論](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Introduction) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Introduction)
   * [Firefox OS architecture](https://developer.mozilla.org/ja/docs/Mozilla/Firefox_OS/Architecture)
@@ -10,9 +11,16 @@ Firefox OS 関連の公式ドキュメントリンク集です。
   * [Porting Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Porting)
   * [Troubleshooting Boot to Gecko](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Troubleshooting)
 * [Gaia/Hacking](https://wiki.mozilla.org/Gaia/Hacking)
+
+## Apps
 * [Web Apps](https://developer.mozilla.org/en-US/docs/Apps)
   * [**App Manifest**](https://developer.mozilla.org/en-US/docs/Apps/Manifest)
   * [Open Web Apps for Android](https://developer.mozilla.org/en-US/docs/Apps/Apps_for_Android)
+* [Reusable UI Components for Firefox OS](http://buildingfirefoxos.com/)
+  * [Building Blocks](http://mozilla-b2g.github.com/Gaia-UI-Building-Blocks/)
+  * [Design Pattern](https://wiki.mozilla.org/Gaia/Design/Patterns)
+
+## Firefox Marketplace
 * [Firefox Marketplace](http://www.mozilla.jp/apps/)
   * [Marketplace Submission](https://marketplace.firefox.com/developers/docs/mkt_submission)
   * [Submitting an app to the Firefox Marketplace](https://developer.mozilla.org/en-US/docs/Apps/Submitting_an_app)
