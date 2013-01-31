@@ -1,4 +1,4 @@
-Firefox OS 本体を書き換えたい人向けの情報集めます
+Firefox OS 本体を書き換えたい場合のメモです
 
 * [Firefox OS Simulator](https://github.com/dynamis/firefoxos/wiki/simulator)
 * [ハッキング Firefox OS](https://dev.mozilla.jp/2012/12/hacking-firefox-os/) - 原文: [Hacking Firefox OS](https://hacks.mozilla.org/2012/11/hacking-firefox-os/)
@@ -32,6 +32,7 @@ Firefox OS 本体を書き換えたい人向けの情報集めます
   },
 ```
 * Packaged App は CSP が必須となっているが、制限を緩めたい場合は csp で設定する。ただし CSP 仕様をフルサポートしておらず解除できない制限もあるので素直に CSP 有効で動作するアプリを書くのが望ましい。
+  * eval 禁止を解除する unsafe-eval はサポートしていないしサポート予定もない。Packaged App では eval() や Function/setTimeout などにコードを文字列で渡す処理はできない。ライブラリ中で eval 使ってるものがあるので注意
 * manifestURL で指定したファイルが一つでも存在しないと B2G は起動画面で停止する
 * manifest.webapp は \<b2gprofile>/webapps/<アプリディレクトリ>/manifest.webapp を読み込むようで、ファイルが無いと B2G が起動しない。しかし application.zip は \<bathPath>/<アプリディレクトリ>/application.zip を読み込んでくれるので、bathPath を application.zip は自由なところにおける。r2d2b2g をアンインストールしても削除されず、開発しやすいディレクトリに奥野もアリ。
 * localId で指定した \<appId> はアプリの権限管理をしているデータベース \<b2gprofile>/permissions.sqlite などでも使われるため、Gaia アプリはインストール後に \<appId> を変えてしまうと起動しなくなる。実機に書き込む際にアプリを追加すると reset-gaia しなければ起動しなくなるのはアプリ追加でそれぞれの ID が変わってしまうが permissions.sqlite 側が古いままになっているため。
