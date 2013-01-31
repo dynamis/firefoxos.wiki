@@ -12,6 +12,8 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
 * [Firefox OS のビルド](https://github.com/dynamis/firefoxos/wiki/build)
   * [ビルド関連での FAQ](https://github.com/dynamis/firefoxos/wiki/build-faq)
 * [Raspberry Pi](https://github.com/dynamis/firefoxos/wiki/raspberrypi)
+
+## リンク集
 * [ドキュメントリンク集](https://github.com/dynamis/firefoxos/wiki/docs)
   * [Firefox OS](https://github.com/dynamis/firefoxos/wiki/docs#wiki-firefoxos)
   * [アプリケーション開発](https://github.com/dynamis/firefoxos/wiki/docs#wiki-apps)
