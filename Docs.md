@@ -1,4 +1,4 @@
-Firefox OS 関連の公式ドキュメントリンク集です。
+Firefox OS 関連のドキュメントリンク集です。
 
 メディアやブログでの掲載記事については別途 [article ページ](article) にまとめています
 
@@ -12,7 +12,15 @@ Firefox OS 関連の公式ドキュメントリンク集です。
   * [Troubleshooting Boot to Gecko](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Troubleshooting)
 * [Gaia/Hacking](https://wiki.mozilla.org/Gaia/Hacking)
 
-## Apps
+## Apps Development
+* [Foundations of an HTML5 Web app](https://marketplace.firefox.com/developers/docs/)
+  * [Firefox OS](https://marketplace.firefox.com/developers/docs/firefox_os)
+  * [Using Firefox OS Simulator](https://marketplace.firefox.com/developers/docs/using_firefox_os_simulator)
+  * [Manifest](https://marketplace.firefox.com/developers/docs/manifests)
+     * [Manifest FAQ](https://marketplace.firefox.com/developers/docs/manifest_faq)
+     * [validator](https://marketplace.firefox.com/developers/validator)
+  * [App Templates](https://marketplace.firefox.com/developers/docs/templates)
+  * [App Generator](https://marketplace.firefox.com/developers/docs/app_generator)
 * [Web Apps](https://developer.mozilla.org/en-US/docs/Apps)
   * [**App Manifest**](https://developer.mozilla.org/en-US/docs/Apps/Manifest)
   * [Open Web Apps for Android](https://developer.mozilla.org/en-US/docs/Apps/Apps_for_Android)
