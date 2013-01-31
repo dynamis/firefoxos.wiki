@@ -27,6 +27,17 @@ Firefox OS 関連のドキュメントリンク集です。
 * [Reusable UI Components for Firefox OS](http://buildingfirefoxos.com/)
   * [Building Blocks](http://mozilla-b2g.github.com/Gaia-UI-Building-Blocks/)
   * [Design Pattern](https://wiki.mozilla.org/Gaia/Design/Patterns)
+* Application Type and Permissions
+  * [**Apps - Security**](https://wiki.mozilla.org/Apps/Security) - セキュリティモデル、アプリの種類などの定義
+     * [Hosted App](https://wiki.mozilla.org/Apps/Security#Hosted_apps) / [Packaged App](https://wiki.mozilla.org/Apps/Security#Packaged_apps)
+     * [Web Content](https://wiki.mozilla.org/Apps/Security#Normal_web_content) / [Installed Web App](https://wiki.mozilla.org/Apps/Security#Installed_privileged_application) / [Privileged App](https://wiki.mozilla.org/Apps/Security#Installed_privileged_application) / [Certified App](https://wiki.mozilla.org/Apps/Security#Certified_application)
+  * [Permission Matrix](https://docs.google.com/spreadsheet/ccc?key=0Akyz_Bqjgf5pdENVekxYRjBTX0dCXzItMnRyUU1RQ0E#gid=0) - どの API がどの Type のアプリに許可されているか
+  * [PermissionsTable.jsm](http://mxr.mozilla.org/mozilla-central/source/dom/apps/src/PermissionsTable.jsm#36) - 各 API の Type 別制限定義
+
+## Web API
+* [Web API](https://wiki.mozilla.org/WebAPI)
+  * [Documentation status](https://developer.mozilla.org/en-US/docs/WebAPI/Doc_status)
+  * [System level APIs in W3C WGs](https://docs.google.com/spreadsheet/ccc?key=0AumnENZtWRzYdG0tcmh4S1pfNUM1OXZVUW1WWDVLYlE) - API と標準化している WG の対応表
 
 ## Firefox Marketplace
 * [Firefox Marketplace](http://www.mozilla.jp/apps/)
