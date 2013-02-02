@@ -58,6 +58,10 @@ Firefox OS　についての主な記事リストです
   * [Galaxy S2 (SC-02C) にBoot2Gecko(B2G) を入れてみる ](http://blog.livedoor.jp/naokani2002/archives/51919241.html)
   * [Boot2Gecko(B2G) セットアップの準備](http://blog.livedoor.jp/naokani2002/archives/51920071.html)
 
+### <a id="porting" href="#porting">ポーティング</a>
+* Huawei
+  * [Firefox OS is ported to the Huawei Ascend G300](http://www.trickslab.com/firefox-os-is-ported-to-the-huawei-ascend-g300/)
+
 
 ## <a id="news" href="#news">ニュース</a>
 * [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
