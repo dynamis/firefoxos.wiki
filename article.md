@@ -66,6 +66,8 @@ Firefox OS　についての主な記事リストです
 ## <a id="news" href="#news">ニュース</a>
 * [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
 
+* 2013/02
+  * [話題のFirefox OSをひと足先に楽しもう〜意外に簡単なダウンロードの方法](http://www.lifehacker.jp/2013/02/130204firefox-os.html)
 * 2013/01
   * [モジラ「Firefox OS」搭載スマートフォンの開発者向けプレビュー版公開 - テレフォニカが後押し](http://wirelesswire.jp/Watching_World/201301231322.html)
   * [モジラ、Firefox OS搭載スマートフォンの開発者向けプレビュー・モデルを発表](http://www.computerworld.jp/topics/573/206190)
