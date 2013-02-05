@@ -25,7 +25,7 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
   * [イベントレポート](https://github.com/dynamis/firefoxos/wiki/article#wiki-event)
   * 解説記事
      * [**イントロ・チュートリアル**](https://github.com/dynamis/firefoxos/wiki/article#wiki-intro)
-     * [アプリ開発](https://github.com/dynamis/firefoxos/wiki/article#wiki-appdev)
+     * [**アプリ開発**](https://github.com/dynamis/firefoxos/wiki/article#wiki-appdev)
      * [カスタマイズ](https://github.com/dynamis/firefoxos/wiki/article#wiki-hacks)
      * [ビルド](https://github.com/dynamis/firefoxos/wiki/article#wiki-build)
   * [ニュース](https://github.com/dynamis/firefoxos/wiki/article#wiki-news)
