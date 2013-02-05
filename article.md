@@ -35,15 +35,15 @@ Firefox OS　についての主な記事リストです
 * by masap
   * [できる Firefox OS](http://sssslide.com/www.slideshare.net/honmamasashi1/firefox-os-customize13)
 
+### <a id="appdev" href="#appdev">アプリ開発</a>
+* by saneyuki
+  * [**Firefox OS (b2g) のデバッガの現在**](http://saneyukis.hatenablog.com/entry/2013/01/28/171314)
+
 ### <a id="hacks" href="#hacks">カスタマイズ</a>
 * by tommmmy
   * [Firefox OSを女子化してみた（その1）](http://designers-hack.net/2012/11/feminized_firefoxos1/)
 * by dynamis
   * [MoPad: Web 先端技術味見部 (Firefox OS)](https://dynamis.etherpad.mozilla.org/osawarifx20121115)
-
-### <a id="appdev" href="#appdev">アプリ開発</a>
-* by saneyuki
-  * [**Firefox OS (b2g) のデバッガの現在**](http://saneyukis.hatenablog.com/entry/2013/01/28/171314)
 
 ### <a id="build" href="#build">ビルド</a>
 * by sola - [記事リスト](http://blog.sola-dolphin-1.net/archives/cat_148062.html)
