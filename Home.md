@@ -28,6 +28,9 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
      * [カスタマイズ](https://github.com/dynamis/firefoxos/wiki/article#wiki-hacks)
      * [ビルド](https://github.com/dynamis/firefoxos/wiki/article#wiki-build)
   * [ニュース](https://github.com/dynamis/firefoxos/wiki/article#wiki-news)
+* Facebook
+  * [Firefox OS](https://www.facebook.com/FirefoxOS)
+  * [Firefox OS Fans](https://www.facebook.com/firefoxosfans)
 
 ## リポジトリ
 * https://github.com/mozilla-b2g/B2G
