@@ -1,5 +1,7 @@
 Firefox OS　についての主な記事リストです
 
+公式ドキュメントなどは別途 [docs ページ](https://github.com/dynamis/firefoxos/wiki/Docs) にまとめています
+
 ## <a id="series" href="#series">連載記事</a>
 * Gihyo.js - [まだチャンスはあるのか？Firefox OSレビュー](http://gihyo.jp/lifestyle/serial/01/firefoxos)
   * [第1回　ブラウザから生まれた「Firefox OS」とは何か？](http://gihyo.jp/lifestyle/serial/01/firefoxos/0001)
