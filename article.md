@@ -40,6 +40,8 @@ Firefox OS　についての主な記事リストです
 ### <a id="appdev" href="#appdev">アプリ開発</a>
 * by saneyuki
   * [**Firefox OS (b2g) のデバッガの現在**](http://saneyukis.hatenablog.com/entry/2013/01/28/171314)
+* by Margaret Leibovic
+  * [Hacking Firefox OS Apps with Github Pages](http://blog.margaretleibovic.com/post/42380607377/hacking-firefox-os-apps-with-github-pages) - GitHub Pages 使って簡単なアプリを作成公開する例
 
 ### <a id="hacks" href="#hacks">カスタマイズ</a>
 * by tommmmy
