@@ -9,11 +9,12 @@ Firefox OS 関連のドキュメントリンク集です。
   * [Debugging on Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Debugging)
      * [Setting up to debug on Firefox OS using Firefox developer tools](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Debugging/Setting_up)
      * 2013/01 現在リモートデバッグは無効化されている
-  * [Building and installing Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Building_and_installing_Firefox_OS)
-  * [Porting Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Porting)
   * [Troubleshooting Boot to Gecko](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Troubleshooting)
 * [Gaia/Hacking](https://wiki.mozilla.org/Gaia/Hacking)
   * [**Gaia Technical Walkthrough**](https://docs.google.com/presentation/d/1TLGwqBJs3Tb1ZcEhL7xURcImqqAebYxz4EM2GzmOl_U/edit)
+* 開発者向け端末
+  * [Keon/Peak by Geeksphone](http://www.geeksphone.com/)
+
 
 ## <a id="apps" href="#apps">アプリケーション開発</a>
 * [Foundations of an HTML5 Web app](https://marketplace.firefox.com/developers/docs/)
@@ -61,10 +62,12 @@ Firefox OS 関連のドキュメントリンク集です。
   * [Marketplace Submission](https://marketplace.firefox.com/developers/docs/mkt_submission)
   * [Submitting an app to the Firefox Marketplace](https://developer.mozilla.org/en-US/docs/Apps/Submitting_an_app)
   * [**Marketplace review criteria**](https://developer.mozilla.org/en-US/docs/Apps/Marketplace_review_criteria)
+
+## <a id="build" href="#build">ビルドとポーティング</a>
+* [Building and installing Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Building_and_installing_Firefox_OS)
 * [Porting Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Porting)
   * [Firefox OS: Devices and Dark Matter](http://autonome.wordpress.com/2013/01/15/firefox-os-devices-and-dark-matter/)
   * [Pandaboard](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Pandaboard) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Pandaboard)
   * [Make b2g work on minimal ubuntu/debian linux image](https://bugzilla.mozilla.org/show_bug.cgi?id=731498)
 * Developer Preview Phone
   * [Announcing the Firefox OS Developer Preview Phone!](https://hacks.mozilla.org/2013/01/announcing-the-firefox-os-developer-preview-phone/)
-  * [Geeksphone](http://www.geeksphone.com/)
