@@ -20,6 +20,7 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
   * [Web API](https://github.com/dynamis/firefoxos/wiki/docs#wiki-series)
   * [デバッグ](https://github.com/dynamis/firefoxos/wiki/docs#wiki-debug)
   * [Firefox Marketplace](https://github.com/dynamis/firefoxos/wiki/docs#wiki-marketplace)
+  * [ビルドとポーティング](https://github.com/dynamis/firefoxos/wiki/docs#wiki-build)
 * [関連記事リンク集](https://github.com/dynamis/firefoxos/wiki/article)
   * [連載記事](https://github.com/dynamis/firefoxos/wiki/article#wiki-series)
   * [イベントレポート](https://github.com/dynamis/firefoxos/wiki/article#wiki-event)
