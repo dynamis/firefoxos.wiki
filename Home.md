@@ -3,11 +3,11 @@ dynamis ([@dynamitter](https://twitter.com/dynamitter)) が Firefox OS に関す
 はじめに: [Firefox OS の概要説明講演スライド](http://www.slideshare.net/dynamis/firefox-os-html5j)
 
 ## Google Group
-Firefox OS に関することであれば記事やイベントの宣伝でも質問や分かったことの共有でも何でもありです。気軽にご参加ください。
-
+Firefox OS に関することであれば記事やイベントの宣伝でも質問や分かったことの共有でも何でもありです。気軽にどうぞ。
 * https://groups.google.com/group/firefoxos
 
 ## メモ
+この Wiki 独自のドキュメントです:
 * [はじめての Firefox OS](https://github.com/dynamis/firefoxos/wiki/intro)
 * [Firefox OS シミュレータ](https://github.com/dynamis/firefoxos/wiki/simulator)
 * [Firefox OS のカスタマイズ](https://github.com/dynamis/firefoxos/wiki/hacks)
@@ -16,6 +16,7 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
 * [Raspberry Pi](https://github.com/dynamis/firefoxos/wiki/raspberrypi)
 
 ## リンク集
+公式ドキュメントサイトやブログやニュース記事などをまとめています:
 * [ドキュメントリンク集](https://github.com/dynamis/firefoxos/wiki/docs)
   * [Firefox OS](https://github.com/dynamis/firefoxos/wiki/docs#wiki-firefoxos)
   * [アプリケーション開発](https://github.com/dynamis/firefoxos/wiki/docs#wiki-apps)
@@ -37,6 +38,7 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
   * [Firefox OS Fans](https://www.facebook.com/firefoxosfans)
 
 ## リポジトリ
+主なリポジトリはこちらです:
 * https://github.com/mozilla-b2g/B2G
   * B2G のメインリポジトリ
 * https://github.com/mozilla-b2g/gonk-misc
