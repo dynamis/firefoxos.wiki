@@ -14,7 +14,7 @@ Firefox OS　についての主な記事リストです
 
 ## <a id="presen" href="#presen">プレゼンテーション</a>
 * [dynamis - SlideShare](http://www.slideshare.net/dynamis)
-  * [**Firefox OS**](http://www.slideshare.net/dynamis/firefox-os-html5j)
+  * [**Firefox OS**](http://www.slideshare.net/dynamis/firefox-os-html5j) - Firefox OS 概要紹介
   * [Pure Web Apps](http://www.slideshare.net/dynamis/pure-web-apps)
   * [HTML5 OS](http://www.slideshare.net/dynamis/html5-os)
   * [HTML Web Platform](http://www.slideshare.net/dynamis/html-web-platform)
