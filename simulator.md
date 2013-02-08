@@ -25,7 +25,7 @@
 新しいアプリを作ってテストする場合は「Add Directory」ボタンで manifest.webapp ファイルを選択してシミュレータにインストールさせてください。標準で入っているアプリを書き換えたい場合は \<webapps>/******.gaiamobile.org/application.zip を展開し、中身を書き換え、再び zip してください。
 
 ----------------------------------------
-### ディレクトリ構成
+### ディレクトリパス
 #### Firefox のプロファイルディレクトリ
 [Firefox のプロファイルディレクトリ](https://support.mozilla.org/ja/kb/profiles-where-firefox-stores-user-data) は「ヘルプ」→「トラブルシューティング」メニューで開く about:support ページ の「アプリケーション基本情報」にある「フォルダを開く (Macでは Finder で表示)」ボタンをクリックすれば開けます。
 
