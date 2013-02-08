@@ -15,7 +15,9 @@
   * [シミュレータのプロトタイプ公開アナウンス記事](https://hacks.mozilla.org/2012/11/announcing-the-prototype-firefox-os-simulator/)
 
 ### 使い方
-シミュレータをインストールすると Firefox ボタン (ツールバー表示時や Mac ではツールメニュー) 下のWeb 開発メニューに "Firefox OS Simulator" が追加され、そのメニューを開くとシミュレータの起動・管理画面が表示されます。
+シミュレータをインストールすると Firefox ボタン (ツールバー表示時や Mac ではツールメニュー) 下のWeb 開発メニューに "Firefox OS Simulator" が追加され、そのメニューを開くとシミュレータのダッシュボード (起動・管理) 画面が表示されます。
+
+ダッシュボード左側の「Stopped」と書かれているボタンを押すとシミュレータ (デスクトップビルド) が別プロセス別ウィンドウで起動します。console と書かれているチェックボックスをオンにしていると同時にエラーコンソールも表示されます。
 
 * ハードウェアキーの割り当てについてはヘルプ (resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/data/content/index.html#help) に書いてあります:
   * Home key (Fn + LeftArrow on Mac): Home Button
@@ -66,6 +68,9 @@ Firefox OS でインストールしたアプリは B2G プロファイル配下�
 
 ----------------------------------------
 ### Trouble Shooting
+
+#### Add Directory でインストールできない
+manifest.webapp が正しく書かれているか確認してください。必須の項目が含まれているか、文字コードが UTF-8 であるか、JSON フォーマットとして Valid であるか。何らかの問題がある場合はエラーコンソールに JSON Parse エラーとか項目がないとかメッセージが表示されます。エラーコンソールを確認してみてください。
 
 #### Mac の Finder で Firefox のプロファイルが見つからない
 OS X 10.7 以降はデフォルトでは ~/Library が Finder で表示されません。option キーまたは alt キーを押しながら「ライブラリ」を選択してください。あるいはターミナルで `cd ~/Library/Application support/Firefox/Profiles/` のように下っていったり `open ~/Library/` のようにして Finder で隠しディレクトリを直接開いてください。
