@@ -22,7 +22,7 @@ Firefox OS　についての主な記事リストです
   * [Toward Firefox OS](http://www.slideshare.net/dynamis/toward-firefox-os)
   * [Web is the Platform](http://www.slideshare.net/dynamis/web-is-the-platform)
 * [Honma Masashi - SlideShare](http://www.slideshare.net/honmamasashi1)
-  * [**できる Firefox OS in 大阪**](http://www.slideshare.net/honmamasashi1/firefox-os-customize14)
+  * [**できる Firefox OS in 大阪**](http://www.slideshare.net/honmamasashi1/firefox-os-customize14) - Firefox OS カスタマイズの第一歩
   * [Firefox OS 2012 年のまとめ](http://www.slideshare.net/honmamasashi1/firefox-os-2012last-15653537)
   * [できる Firefox OS in 福岡](http://www.slideshare.net/honmamasashi1/firefox-os-customize13)
   * [Firefox OS の WiFi 機能改善](http://www.slideshare.net/honmamasashi1/firefox-os-development10)
