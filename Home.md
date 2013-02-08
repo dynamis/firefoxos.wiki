@@ -8,12 +8,13 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
 
 ## メモ
 この Wiki 独自のドキュメントです:
-* [はじめての Firefox OS](https://github.com/dynamis/firefoxos/wiki/intro)
-* [Firefox OS シミュレータ](https://github.com/dynamis/firefoxos/wiki/simulator)
-* [Firefox OS のカスタマイズ](https://github.com/dynamis/firefoxos/wiki/hacks)
-* [Firefox OS のビルド](https://github.com/dynamis/firefoxos/wiki/build)
+* [はじめての Firefox OS](https://github.com/dynamis/firefoxos/wiki/intro) - とりあえず。
+* [Firefox OS シミュレータ](https://github.com/dynamis/firefoxos/wiki/simulator) - クリック1つでインストールして使えます
+* [Firefox OS アプリ開発](https://github.com/dynamis/firefoxos/wiki/apps) - アプリ作成手順
+* [Firefox OS のカスタマイズ](https://github.com/dynamis/firefoxos/wiki/hacks) - 標準アプリの書き換えなど
+* [Firefox OS のビルド](https://github.com/dynamis/firefoxos/wiki/build) - 自分でビルドしたい人はこちら
   * [ビルド関連での FAQ](https://github.com/dynamis/firefoxos/wiki/build-faq)
-* [Raspberry Pi](https://github.com/dynamis/firefoxos/wiki/raspberrypi)
+* [Raspberry Pi](https://github.com/dynamis/firefoxos/wiki/raspberrypi) - ラズベリーパイで遊びたい人へ
 
 ## リンク集
 公式ドキュメントサイトやブログやニュース記事などをまとめています:
