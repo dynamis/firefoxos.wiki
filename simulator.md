@@ -2,7 +2,9 @@
 
 ### ダウンロード
 * リリース版: https://addons.mozilla.org/ja/firefox/addon/firefox-os-simulator/
-* 最新開発版: https://ftp.mozilla.org/pub/mozilla.org/labs/r2d2b2g/
+* 最新開発版: http://people.mozilla.com/~myk/r2d2b2g/
+* FTP: https://ftp.mozilla.org/pub/mozilla.org/labs/r2d2b2g/
+  * 環境によってはリリース版や最新版が正常動作しないことがあります。その場合は FTP から別のバージョンを DL して試してください。
 
 ### Firefox OS Simulator (r2d2b2g) とは
 
