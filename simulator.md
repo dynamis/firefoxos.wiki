@@ -76,3 +76,9 @@ OS X 10.7 以降はデフォルトでは ~/Library が Finder で表示されま
 環境によっては表示されないディレクトリがあるようです。Web 開発者なら .htaccess とかも見えるようにしたいでしょうし [TinkerTools](http://www.bresink.com/osx/TinkerTool.html) とか使って見えるようにしてしまうのが良いかもしれません。
 
 * TinkerTool -> Finder -> Finder 設定 -> 隠されたファイルおよびシステムファイルを表示する
+
+#### application.zip 書き換えて再起動したら動かない
+application.zip を展開、編集してから再圧縮するときには manifest.webapp などのファイルが zip 内のルートにある形で圧縮しなければなりません。application ディレクトリを選択して zip を作るのではなく、その中の全てのファイルを選択して zip を作ってください。
+
+#### オススメの zip 圧縮ツールは？
+Mac では [Clean Archiver](http://www.sopht.jp/cleanarchiver/downloads.html) なら .DS_Store とかゴミファイルが入りませんのでオススメです。Windows/Linux は適当に。
