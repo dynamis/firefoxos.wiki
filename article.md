@@ -13,14 +13,20 @@ Firefox OS　についての主な記事リストです
   * まだまだ続く！
 
 ## <a id="presen" href="#presen">プレゼンテーション</a>
-* by dynamis
+* [dynamis - SlideShare](http://www.slideshare.net/dynamis)
   * [**Firefox OS**](http://www.slideshare.net/dynamis/firefox-os-html5j)
-* by masap
+  * [Pure Web Apps](http://www.slideshare.net/dynamis/pure-web-apps)
+  * [HTML5 OS](http://www.slideshare.net/dynamis/html5-os)
+  * [HTML Web Platform](http://www.slideshare.net/dynamis/html-web-platform)
+  * [HTML5 + Firefox OS](http://www.slideshare.net/dynamis/html5-firefox-os)
+  * [Toward Firefox OS](http://www.slideshare.net/dynamis/toward-firefox-os)
+  * [Web is the Platform](http://www.slideshare.net/dynamis/web-is-the-platform)
+* [Honma Masashi - SlideShare](http://www.slideshare.net/honmamasashi1)
   * [**できる Firefox OS in 大阪**](http://www.slideshare.net/honmamasashi1/firefox-os-customize14)
   * [Firefox OS 2012 年のまとめ](http://www.slideshare.net/honmamasashi1/firefox-os-2012last-15653537)
   * [できる Firefox OS in 福岡](http://www.slideshare.net/honmamasashi1/firefox-os-customize13)
-  * [デザイナー目線で Firefox OS を変えよう](http://www.slideshare.net/honmamasashi1/firefox-os-customize12)
   * [Firefox OS の WiFi 機能改善](http://www.slideshare.net/honmamasashi1/firefox-os-development10)
+  * [デザイナー目線で Firefox OS を変えよう](http://www.slideshare.net/honmamasashi1/firefox-os-customize12)
   * [Firefox OS カスタムロムの作成](http://www.slideshare.net/honmamasashi1/firefox-os-customize-14141118)
 
 ## <a id="event" href="#event">イベントレポート</a>
