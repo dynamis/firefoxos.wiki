@@ -12,6 +12,17 @@ Firefox OS　についての主な記事リストです
   * [第6回　Firefox OSハッカソン「さわってみようFirefox OS in 大阪」レポート](http://gihyo.jp/lifestyle/serial/01/firefoxos/0006)
   * まだまだ続く！
 
+## <a id="presen" href="#presen">プレゼンテーション</a>
+* by dynamis
+  * [**Firefox OS**](http://www.slideshare.net/dynamis/firefox-os-html5j)
+* by masap
+  * [**できる Firefox OS in 大阪**](http://www.slideshare.net/honmamasashi1/firefox-os-customize14)
+  * [Firefox OS 2012 年のまとめ](http://www.slideshare.net/honmamasashi1/firefox-os-2012last-15653537)
+  * [できる Firefox OS in 福岡](http://www.slideshare.net/honmamasashi1/firefox-os-customize13)
+  * [デザイナー目線で Firefox OS を変えよう](http://www.slideshare.net/honmamasashi1/firefox-os-customize12)
+  * [Firefox OS の WiFi 機能改善](http://www.slideshare.net/honmamasashi1/firefox-os-development10)
+  * [Firefox OS カスタムロムの作成](http://www.slideshare.net/honmamasashi1/firefox-os-customize-14141118)
+
 ## <a id="event" href="#event">イベントレポート</a>
 * [みんなでおさわりFirefox OS！すぺしゃるワークショップ](http://m2.cap-ut.co.jp/event/semi07.html)
   * [Firefox OSハッカソン「さわってみようFirefox OS in 大阪」レポート](http://gihyo.jp/lifestyle/serial/01/firefoxos/0006)
@@ -34,8 +45,6 @@ Firefox OS　についての主な記事リストです
   * [Web技術者に朗報！Firefox OSアプリ開発、触ってみたら簡単だった！](http://openweb.co.jp/2013/01/23/web%E6%8A%80%E8%A1%93%E8%80%85%E3%81%AB%E6%9C%97%E5%A0%B1%EF%BC%81firefox-os%E3%82%A2%E3%83%97%E3%83%AA%E9%96%8B%E7%99%BA%E3%80%81%E8%A7%A6%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F%E3%82%89%E7%B0%A1/)
 * by 大津谷亮祐
   * [Firefox OS入門メモ](http://r.otsuya.co/post/37796099156/firefoxos)
-* by masap
-  * [できる Firefox OS](http://sssslide.com/www.slideshare.net/honmamasashi1/firefox-os-customize13)
 
 ### <a id="appdev" href="#appdev">アプリ開発</a>
 * by saneyuki
