@@ -1,4 +1,4 @@
-主に Mac/Ubuntu でのビルドについてメモ
+主に Mac/Ubuntu でのビルドについてメモです。あまり綺麗にまとまってない＆更新が遅れる時があるので [MDN のドキュメント]((https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites) に目を通してビルドされることを推奨します。このページは補足、参考としてご利用ください。
 
 ## ビルド準備
 * [Firefox OS ビルドの必要条件](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Firefox_OS_build_prerequisites)
