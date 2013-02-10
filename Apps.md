@@ -54,7 +54,7 @@ TypeError: webapp.icons is not an object
 シュミレータで Add Directory した manifest.webapp の文字エンコーディングが UTF-8 となっていない場合、文字化けして正しく登録できません。アプリを削除、manifest.webapp ファイルを UTF-8 に変換、再度登録してください。
 
 #### mozilla と書かれた画面で止まって起動しない
-シュミレータのエンジンは起動できているがホーム画面を正しく読み込みできない場合に黒画面の右下に mozilla のワードマークが表示されている状態で停止します。
+B2G のエンジンは起動できているがホーム画面を正しく読み込みできない場合に黒画面の右下に mozilla のワードマークが表示されている状態で停止します。
 
 エラーログに `manifest is null` というエラーが resource://gre/modules/Webapps.jsm や app://system.gaiamobile.org/shared/js/manifest_helper.js で出力されている場合、｀DOMApplicationRegistry: Could not parse JSON: ... /manifest.webapps ...` というエラーが resource://gre/modules/Webapps.jsm で出力されている場合などは、インストールされているアプリの manifest.webapp ファイルに何らかの問題があります。manifest ファイルが UTF-8 で書かれており、JSON 構文が間違っていないか (キー名を引用符でくくっているか、カンマを忘れていないかなど) 確認してください。
 
