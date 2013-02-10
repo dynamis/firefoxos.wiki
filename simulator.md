@@ -67,10 +67,42 @@ Firefox OS でインストールしたアプリは B2G プロファイル配下�
 * \<webapps> := \<b2gprofile>/webapps
 
 ----------------------------------------
-### Trouble Shooting
+### <a href="#troubleshooting">Trouble Shooting</a>
 
-#### Add Directory でインストールできない
-manifest.webapp が正しく書かれているか確認してください。必須の項目が含まれているか、文字コードが UTF-8 であるか、JSON フォーマットとして Valid であるか。何らかの問題がある場合はエラーコンソールに JSON Parse エラーとか項目がないとかメッセージが表示されます。エラーコンソールを確認してみてください。
+#### Add Directory しても何も起きない
+manifest.webapp が正しくない場合や、必要な項目が含まれていない場合には何も起きないことがあります。シミュレータの Add Directory の処理中にエラーが発生してしており、(Firefox OS シミュレータでなく) Firefox のエラーコンソールを開けばシミュレータ (r2d2b2g) のエラーメッセージが残されているはずです。
+
+例えば、manifest ファイルの仕様上は本来必須じゃないはずですが、一部のバージョンのシミュレータでは icons が不足している場合次のようなエラーログが残ります:
+```
+r2d2b2g: An exception occurred.
+Traceback (most recent call last):
+  File "resource://r2d2b2g-at-mozilla-dot-org/addon-sdk/lib/sdk/timers.js", line 31, in notify
+    callback.apply(null, args);
+  File "resource://r2d2b2g-at-mozilla-dot-org/addon-sdk/lib/sdk/content/worker.js", line 109, in onContentEvent/<
+    self._emit.apply(self, JSON.parse(args));
+  File "resource://r2d2b2g-at-mozilla-dot-org/addon-sdk/lib/sdk/deprecated/events.js", line 123, in _emit
+    return this._emitOnObject.apply(this, args);
+  File "resource://r2d2b2g-at-mozilla-dot-org/addon-sdk/lib/sdk/deprecated/events.js", line 153, in _emitOnObject
+    listener.apply(targetObj, params);
+  File "resource://r2d2b2g-at-mozilla-dot-org/addon-sdk/lib/sdk/content/worker.js", line 221, in postMessage
+    self._addonWorker._emit('message', data);
+  File "resource://r2d2b2g-at-mozilla-dot-org/addon-sdk/lib/sdk/deprecated/events.js", line 123, in _emit
+    return this._emitOnObject.apply(this, args);
+  File "resource://r2d2b2g-at-mozilla-dot-org/addon-sdk/lib/sdk/deprecated/events.js", line 153, in _emitOnObject
+    listener.apply(targetObj, params);
+  File "resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/lib/main.js", line 634, in onMessage
+    this.kill(function() {
+  File "resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/lib/main.js", line 544, in simulator.kill
+    onKilled();
+  File "resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/lib/main.js", line 635, in onMessage/<
+    simulator.addAppByDirectory();
+  File "resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/lib/main.js", line 102, in simulator.addAppByDirectory
+    let size = Object.keys(webapp.icons).sort(function(a, b) b - a)[0] || null;
+TypeError: webapp.icons is not an object
+```
+
+#### シミュレータでアプリ名が文字化けしている
+シュミレータで Add Directory した manifest.webapp の文字エンコーディングが UTF-8 となっていない場合、文字化けして正しく登録できません。アプリを削除、manifest.webapp ファイルを UTF-8 に変換、再度登録してください。
 
 #### Mac の Finder で Firefox のプロファイルが見つからない
 OS X 10.7 以降はデフォルトでは ~/Library が Finder で表示されません。option キーまたは alt キーを押しながら「ライブラリ」を選択してください。あるいはターミナルで `cd ~/Library/Application support/Firefox/Profiles/` のように下っていったり `open ~/Library/` のようにして Finder で隠しディレクトリを直接開いてください。
