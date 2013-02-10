@@ -65,6 +65,7 @@ Firefox OS 関連のドキュメントリンク集です。
 
 ## <a id="build" href="#build">ビルドとポーティング</a>
 * [Building and installing Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Building_and_installing_Firefox_OS)
+  * [Customization with the .userconfig file](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Customization_with_the_.userconfig_file) - ビルド設定のカスタマイズファイル
 * [Porting Firefox OS](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Porting)
   * [Firefox OS: Devices and Dark Matter](http://autonome.wordpress.com/2013/01/15/firefox-os-devices-and-dark-matter/)
   * [Pandaboard](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Pandaboard) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Pandaboard)
