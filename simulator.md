@@ -67,7 +67,7 @@ Firefox OS でインストールしたアプリは B2G プロファイル配下�
 * \<webapps> := \<b2gprofile>/webapps
 
 ----------------------------------------
-### <a href="#troubleshooting">Trouble Shooting</a>
+### <a id="troubleshooting" href="#troubleshooting">Trouble Shooting</a>
 
 #### Add Directory しても何も起きない
 manifest.webapp が正しくない場合や、必要な項目が含まれていない場合には何も起きないことがあります。シミュレータの Add Directory の処理中にエラーが発生してしており、(Firefox OS シミュレータでなく) Firefox のエラーコンソールを開けばシミュレータ (r2d2b2g) のエラーメッセージが残されているはずです。
@@ -103,6 +103,9 @@ TypeError: webapp.icons is not an object
 
 #### シミュレータでアプリ名が文字化けしている
 シュミレータで Add Directory した manifest.webapp の文字エンコーディングが UTF-8 となっていない場合、文字化けして正しく登録できません。アプリを削除、manifest.webapp ファイルを UTF-8 に変換、再度登録してください。
+
+#### mozilla と書かれた画面で止まって起動しない
+[アプリ開発のトラブルシューティング](https://github.com/dynamis/firefoxos/wiki/simulator#wiki-troubleshooting) もご覧ください。
 
 #### Mac の Finder で Firefox のプロファイルが見つからない
 OS X 10.7 以降はデフォルトでは ~/Library が Finder で表示されません。option キーまたは alt キーを押しながら「ライブラリ」を選択してください。あるいはターミナルで `cd ~/Library/Application support/Firefox/Profiles/` のように下っていったり `open ~/Library/` のようにして Finder で隠しディレクトリを直接開いてください。
