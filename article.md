@@ -2,7 +2,7 @@ Firefox OS　についての主な記事リストです
 
 公式ドキュメントなどは別途 [docs ページ](https://github.com/dynamis/firefoxos/wiki/Docs) にまとめています
 
-## <a id="series" href="#series">連載記事</a>
+## <a id="series" href="#series">連載・特集</a>
 * Gihyo.js - [まだチャンスはあるのか？Firefox OSレビュー](http://gihyo.jp/lifestyle/serial/01/firefoxos)
   * [第1回　ブラウザから生まれた「Firefox OS」とは何か？](http://gihyo.jp/lifestyle/serial/01/firefoxos/0001)
   * [第2回　Firefox OSの実像に迫る](http://gihyo.jp/lifestyle/serial/01/firefoxos/0002)
@@ -11,6 +11,10 @@ Firefox OS　についての主な記事リストです
   * [第5回　Firefox OSの「App permissions」とは？](http://gihyo.jp/lifestyle/serial/01/firefoxos/0005)
   * [第6回　Firefox OSハッカソン「さわってみようFirefox OS in 大阪」レポート](http://gihyo.jp/lifestyle/serial/01/firefoxos/0006)
   * まだまだ続く！
+
+* KDDI Online Magazine - 次世代 Web プラットフォーム「HTML5」が変える未来
+  * [PART1: HTML5が秘める3つの「可能性」](http://time-space.kddi.com/20130203/features/)
+  * PART2“「HTML5」が生み出す新世代Webアプリ”につづく
 
 ## <a id="presen" href="#presen">プレゼンテーション</a>
 * [dynamis - SlideShare](http://www.slideshare.net/dynamis)
