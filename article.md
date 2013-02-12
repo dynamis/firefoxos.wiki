@@ -11,7 +11,6 @@ Firefox OS　についての主な記事リストです
   * [第5回　Firefox OSの「App permissions」とは？](http://gihyo.jp/lifestyle/serial/01/firefoxos/0005)
   * [第6回　Firefox OSハッカソン「さわってみようFirefox OS in 大阪」レポート](http://gihyo.jp/lifestyle/serial/01/firefoxos/0006)
   * まだまだ続く！
-
 * KDDI Online Magazine - 次世代 Web プラットフォーム「HTML5」が変える未来
   * [PART1: HTML5が秘める3つの「可能性」](http://time-space.kddi.com/20130203/features/)
   * PART2“「HTML5」が生み出す新世代Webアプリ”につづく
