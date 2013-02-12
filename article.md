@@ -43,6 +43,8 @@ Firefox OS　についての主な記事リストです
 
 ## 解説記事
 ### <a id="intro" href="#intro">イントロ・チュートリアル</a>
+* by 大和 哲
+  * [ケータイ用語の基礎知識 第600回：Firefox OS とは](http://k-tai.impress.co.jp/docs/column/keyword/20130212_587308.html)
 * by 古籏一浩
   * [Firefox OS 使い方辞典](http://www.openspc2.org/reibun/Firefox_OS/B2G/)
 * by naoya
