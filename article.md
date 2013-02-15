@@ -45,6 +45,11 @@ Firefox OS　についての主な記事リストです
   * [Firefox OS におさわりしてきたよ #osawarifx](http://tande.jp/lab/2012/11/1929)
 
 ## 解説記事
+### <a id="hacks" href="#hacks">Hacks Blog</a>
+* [Mozilla Hacks Blog](https://hacks.mozilla.org/)
+  * [Hacks Blog - Firefox OS](https://hacks.mozilla.org/category/firefox-os/)
+  * [Hacks Blog - Boot to Gecko](https://hacks.mozilla.org/category/boottogecko/)
+
 ### <a id="intro" href="#intro">イントロ・チュートリアル</a>
 * by 大和 哲
   * [ケータイ用語の基礎知識 第600回：Firefox OS とは](http://k-tai.impress.co.jp/docs/column/keyword/20130212_587308.html)
