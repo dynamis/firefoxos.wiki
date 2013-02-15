@@ -23,9 +23,9 @@ Firefox OS 関連のドキュメントリンク集です。
   * [Manifest](https://marketplace.firefox.com/developers/docs/manifests)
      * [Manifest FAQ](https://marketplace.firefox.com/developers/docs/manifest_faq)
      * [validator](https://marketplace.firefox.com/developers/validator)
-* [Web Apps](https://developer.mozilla.org/en-US/docs/Apps)
-  * [**App Manifest**](https://developer.mozilla.org/en-US/docs/Apps/Manifest)
-  * [Open Web Apps for Android](https://developer.mozilla.org/en-US/docs/Apps/Apps_for_Android)
+* [Web Apps](https://developer.mozilla.org/ja/docs/Apps) - [原文](https://developer.mozilla.org/en-US/docs/Apps)
+  * [**App Manifest**](https://developer.mozilla.org/ja/docs/Apps/Manifest) - [原文](https://developer.mozilla.org/en-US/docs/Apps/Manifest)
+  * [Open Web Apps for Android](https://developer.mozilla.org/ja/docs/Apps/Apps_for_Android) - [原文](https://developer.mozilla.org/en-US/docs/Apps/Apps_for_Android)
 * アプリケーションのテンプレート
   * [https://hacks.mozilla.org/2013/01/introducing-the-firefox-os-boilerplate-app/](https://hacks.mozilla.org/2013/01/introducing-the-firefox-os-boilerplate-app/)
   * [App Templates](https://marketplace.firefox.com/developers/docs/templates)
