@@ -63,6 +63,8 @@ Firefox OS　についての主な記事リストです
   * [Firefox OS入門メモ](http://r.otsuya.co/post/37796099156/firefoxos)
 
 ### <a id="appdev" href="#appdev">アプリ開発</a>
+* Hacks Blog
+  * [Remote Debugging Firefox OS with Weinre](https://hacks.mozilla.org/2013/01/remote-debugging-firefox-os-with-weinre/) - Chrome の DevTools でリモートデバッグする方法
 * by saneyuki
   * [**Firefox OS (b2g) のデバッガの現在**](http://saneyukis.hatenablog.com/entry/2013/01/28/171314)
 * by Margaret Leibovic
