@@ -51,6 +51,9 @@ Firefox OS　についての主な記事リストです
   * [Hacks Blog - Boot to Gecko](https://hacks.mozilla.org/category/boottogecko/)
 
 ### <a id="intro" href="#intro">イントロ・チュートリアル</a>
+* by 大津谷亮祐
+  * [Firefox OS の Packaged Apps を作ってみた](http://r.otsuya.co/post/43398644424/firefox-os-packaged-apps)
+  * [Firefox OS入門メモ](http://r.otsuya.co/post/37796099156/firefoxos)
 * by 大和 哲
   * [ケータイ用語の基礎知識 第600回：Firefox OS とは](http://k-tai.impress.co.jp/docs/column/keyword/20130212_587308.html)
 * by 古籏一浩
@@ -59,8 +62,6 @@ Firefox OS　についての主な記事リストです
   * [**Firefox OS**](http://d.hatena.ne.jp/naoya/20130124/1359018983)
 * by Shumpei
   * [Web技術者に朗報！Firefox OSアプリ開発、触ってみたら簡単だった！](http://openweb.co.jp/2013/01/23/web%E6%8A%80%E8%A1%93%E8%80%85%E3%81%AB%E6%9C%97%E5%A0%B1%EF%BC%81firefox-os%E3%82%A2%E3%83%97%E3%83%AA%E9%96%8B%E7%99%BA%E3%80%81%E8%A7%A6%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F%E3%82%89%E7%B0%A1/)
-* by 大津谷亮祐
-  * [Firefox OS入門メモ](http://r.otsuya.co/post/37796099156/firefoxos)
 
 ### <a id="appdev" href="#appdev">アプリ開発</a>
 * Hacks Blog
