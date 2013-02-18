@@ -85,6 +85,7 @@ Firefox OS　についての主な記事リストです
   * [official と unofficial](http://blog.sola-dolphin-1.net/archives/4386970.html)
   * [FirefoxOS を GalaxyNexus で動かしてみた +α](http://blog.sola-dolphin-1.net/archives/4386949.html)
 * by lumidina
+  * [Firefox OS関連](http://www8.plala.or.jp/lumidina/firefoxos.htm)
   * [Firefox OSを試した！](http://blog.goo.ne.jp/sanktakato/e/006b4f10cb4513c31e5b2f8e06aa48df)
 * by masap
   * [**Firefox OS 開発環境構築手順**](http://masap.sakura.ne.jp/firefoxos/build.html)
