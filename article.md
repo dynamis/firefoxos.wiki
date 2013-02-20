@@ -31,6 +31,8 @@ Firefox OS　についての主な記事リストです
   * [Firefox OS の WiFi 機能改善](http://www.slideshare.net/honmamasashi1/firefox-os-development10)
   * [デザイナー目線で Firefox OS を変えよう](http://www.slideshare.net/honmamasashi1/firefox-os-customize12)
   * [Firefox OS カスタムロムの作成](http://www.slideshare.net/honmamasashi1/firefox-os-customize-14141118)
+* [Naruto TAKAHASHI - SlideShare](http://www.slideshare.net/TNaruto)
+  * [Tizen web app を FireFox OS へ移植する方法を考えた](http://www.slideshare.net/TNaruto/tizen-web-app-firefox-os)
 
 ## <a id="event" href="#event">イベントレポート</a>
 * [みんなでおさわりFirefox OS！すぺしゃるワークショップ](http://m2.cap-ut.co.jp/event/semi07.html)
