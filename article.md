@@ -158,7 +158,7 @@ Firefox OS　についての主な記事リストです
   * [MozillaがBoot To Geckoスマートフォンを無料で配布–意外なほどの完成度](http://jp.techcrunch.com/archives/20120402mozilla-showers-jsconf-attendees-with-boot-to-gecko-smartphones/)
 * 2012/02
   * [Mozilla、オープンモバイルプラットフォーム「Open Web Device」を発表](http://www.itmedia.co.jp/news/articles/1202/28/news050.html)
-  * [http://blog.digital.telefonica.com/?press-release=telefonica-and-mozilla-pioneer-first-open-web-devices](http://blog.digital.telefonica.com/?press-release=telefonica-and-mozilla-pioneer-first-open-web-devices)
+  * [Telefónica and Mozilla pioneer first Open Web Devices](http://blog.digital.telefonica.com/?press-release=telefonica-and-mozilla-pioneer-first-open-web-devices)
   * [**Mozilla in Mobile – the Web is the Platform**](https://blog.mozilla.org/blog/2012/02/27/mozilla-in-mobile-the-web-is-the-platform/) - Telefónica が Mozilla の Boot to Gecko を利用して製品化計画を発表
 * 2011/07
   * [Mozilla 、新OS開発プロジェクト「B2G」発表](http://news.mynavi.jp/news/2011/07/27/050/index.html)
