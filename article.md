@@ -58,6 +58,8 @@ Firefox OS　についての主な記事リストです
 * by 大津谷亮祐
   * [**Firefox OS の Packaged Apps を作ってみた**](http://r.otsuya.co/post/43398644424/firefox-os-packaged-apps)
   * [**Firefox OS入門メモ**](http://r.otsuya.co/post/37796099156/firefoxos)
+* by id:bathtimefish
+  * [B2G Desktop を起動してみる](http://bathtimefish.hatenablog.com/entry/2013/02/22/010330)
 * by 大和 哲
   * [ケータイ用語の基礎知識 第600回：Firefox OS とは](http://k-tai.impress.co.jp/docs/column/keyword/20130212_587308.html)
 * by 古籏一浩
