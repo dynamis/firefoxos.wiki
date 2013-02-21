@@ -152,11 +152,13 @@ Firefox OS　についての主な記事リストです
   * [「Firefox OS」を搭載したモバイル端末が来年前半に登場](http://news.mynavi.jp/news/2012/07/03/035/index.html)
   * [Firefox OSいよいよ完成間近か–けっこう美形なスクリーンショットを発表](http://jp.techcrunch.com/archives/20120719omg-new-firefox-os-images/)
   * [GoogleがChrome OSならMozillaはFirefox OS: すでにSprint, Deutsche Telekom, ZTEなどが採用](http://jp.techcrunch.com/archives/20120702mozillas-boot-to-gecko-becomes-firefox-os-scores-support-from-sprint-deutsche-telekom-zte-and-more/)
+  * [Mozilla gains global support for a Firefox Mobile OS](http://pressoffice.telefonica.com/jsp/base.jsp?contenido=/jsp/notasdeprensa/notadetalle.jsp&selectNumReg=5&pagina=11&id=66&origen=notapres&idm=eng&pais=1&elem=18394)
   * [**Mozilla、Firefox モバイル OS への世界的な支持を獲得**](http://www.mozilla.jp/blog/entry/9603/) - [原文](https://blog.mozilla.org/blog/2012/07/02/firefox-mobile-os/) - パートナーシップ発表
 * 2012/04
   * [MozillaがBoot To Geckoスマートフォンを無料で配布–意外なほどの完成度](http://jp.techcrunch.com/archives/20120402mozilla-showers-jsconf-attendees-with-boot-to-gecko-smartphones/)
 * 2012/02
   * [Mozilla、オープンモバイルプラットフォーム「Open Web Device」を発表](http://www.itmedia.co.jp/news/articles/1202/28/news050.html)
+  * [http://blog.digital.telefonica.com/?press-release=telefonica-and-mozilla-pioneer-first-open-web-devices](http://blog.digital.telefonica.com/?press-release=telefonica-and-mozilla-pioneer-first-open-web-devices)
   * [**Mozilla in Mobile – the Web is the Platform**](https://blog.mozilla.org/blog/2012/02/27/mozilla-in-mobile-the-web-is-the-platform/) - Telefónica が Mozilla の Boot to Gecko を利用して製品化計画を発表
 * 2011/07
   * [Mozilla 、新OS開発プロジェクト「B2G」発表](http://news.mynavi.jp/news/2011/07/27/050/index.html)
