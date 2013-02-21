@@ -152,10 +152,12 @@ Firefox OS　についての主な記事リストです
   * [「Firefox OS」を搭載したモバイル端末が来年前半に登場](http://news.mynavi.jp/news/2012/07/03/035/index.html)
   * [Firefox OSいよいよ完成間近か–けっこう美形なスクリーンショットを発表](http://jp.techcrunch.com/archives/20120719omg-new-firefox-os-images/)
   * [GoogleがChrome OSならMozillaはFirefox OS: すでにSprint, Deutsche Telekom, ZTEなどが採用](http://jp.techcrunch.com/archives/20120702mozillas-boot-to-gecko-becomes-firefox-os-scores-support-from-sprint-deutsche-telekom-zte-and-more/)
-  * [**Mozilla、Firefox モバイル OS への世界的な支持を獲得**](http://www.mozilla.jp/blog/entry/9603/) - [原文](https://blog.mozilla.org/blog/2012/07/02/firefox-mobile-os/)
+  * [**Mozilla、Firefox モバイル OS への世界的な支持を獲得**](http://www.mozilla.jp/blog/entry/9603/) - [原文](https://blog.mozilla.org/blog/2012/07/02/firefox-mobile-os/) - パートナーシップ発表
 * 2012/04
   * [MozillaがBoot To Geckoスマートフォンを無料で配布–意外なほどの完成度](http://jp.techcrunch.com/archives/20120402mozilla-showers-jsconf-attendees-with-boot-to-gecko-smartphones/)
 * 2012/02
   * [Mozilla、オープンモバイルプラットフォーム「Open Web Device」を発表](http://www.itmedia.co.jp/news/articles/1202/28/news050.html)
+  * [**Mozilla in Mobile – the Web is the Platform**](https://blog.mozilla.org/blog/2012/02/27/mozilla-in-mobile-the-web-is-the-platform/) - Telefónica が Mozilla の Boot to Gecko を利用して製品化計画を発表
 * 2011/07
-  * [**Mozilla 、新OS開発プロジェクト「B2G」発表**](http://news.mynavi.jp/news/2011/07/27/050/index.html)
+  * [Mozilla 、新OS開発プロジェクト「B2G」発表](http://news.mynavi.jp/news/2011/07/27/050/index.html)
+  * [**Booting to the Web**](https://wiki.mozilla.org/Booting_to_the_Web) - 開発者 ML でプロジェクト立ち上げを[アナウンス](https://groups.google.com/forum/#!topic/mozilla.dev.platform/dmip1GpD5II)
