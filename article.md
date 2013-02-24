@@ -118,6 +118,7 @@ Firefox OS　についての主な記事リストです
   * 
   * 
 * 2013/02
+  * [「第３のＯＳ」巡り白熱　バルセロナでスマホ競演 25日にＭＷＣ2013開幕](http://www.nikkei.com/article/DGXNASFK2201I_S3A220C1000000/)
   * [相次ぐ低価格スマートフォン登場で激化する市場](http://sangyo.kkc.or.jp/idp/topics_print.aspx?xid=E4E2A2B7-8EEA-4467-A709-755ADCC5A5D9-%2300)
   * [【Firefox OS】KDDIから発売か？　Web技術ベースの新モバイル用OS](http://pc.nikkeibp.co.jp/article/trend/20130215/1079902/)
   * [モジラ、「Firefox OS」をMobile World Congressで発表か](http://japan.cnet.com/news/service/35027790/)
