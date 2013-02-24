@@ -113,10 +113,12 @@ Firefox OS　についての主な記事リストです
 ## <a id="news" href="#news">ニュース</a>
 * [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
 
-* 2013/02 (MWC)
+* 2013/02 (MWC Release)
   * 
   * 
   * 
+  * 
+  * [Firefox OS、KDDIを含む携帯キャリア17社がパートナーに](http://news.mynavi.jp/news/2013/02/25/009/)
 * 2013/02
   * [スマホＯＳに第３勢力　ＫＤＤＩ、ドコモが13年度にも ](http://www.nikkei.com/article/DGXNASDD220C1_U3A220C1TJC000/)
   * [【MWC 2013】世界最大の携帯見本市が2月25日に開催](http://androwire.jp/articles/2013/02/24/03/index.html)
