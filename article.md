@@ -115,10 +115,14 @@ Firefox OS　についての主な記事リストです
 
 * 2013/02 (MWC Release)
   * 
-  * 
-  * 
-  * 
-  * [Firefox OS、KDDIを含む携帯キャリア17社がパートナーに](http://news.mynavi.jp/news/2013/02/25/009/)
+  * []()
+  * []()
+  * [ＫＤＤＩが新ＯＳスマホ、安価で多様なサービス](http://www.yomiuri.co.jp/atmoney/news/20130225-OYT1T00035.htm)
+  * [HTML5で作られた「Firefox OS」搭載スマホの発売が決定、実機の最新デモはこんな感じ](http://gigazine.net/news/20130224-firefox-os/)
+  * [KDDIも参加：Mozilla、「Firefox OS」のパートナーを拡大　LG電子とHuaweiも端末製造](http://www.itmedia.co.jp/news/articles/1302/25/news032.html)
+  * [Mozilla Firefox OS は世界18キャリアで展開、日本はKDDI から](http://japanese.engadget.com/2013/02/24/mozilla-firefox-os-18-kddi/)
+  * [KDDIとMozilla、Firefox OS搭載端末の日本市場導入に向けて協力を表明](http://wirelesswire.jp/special/201302/01/report/2.html)
+  * [Firefox OS、KDDIを含む携帯キャリア18社がパートナーに](http://news.mynavi.jp/news/2013/02/25/009/)
 * 2013/02
   * [スマホＯＳに第３勢力　ＫＤＤＩ、ドコモが13年度にも ](http://www.nikkei.com/article/DGXNASDD220C1_U3A220C1TJC000/)
   * [【MWC 2013】世界最大の携帯見本市が2月25日に開催](http://androwire.jp/articles/2013/02/24/03/index.html)
