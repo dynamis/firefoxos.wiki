@@ -126,6 +126,8 @@ Firefox OS　についての主な記事リストです
   * [**「Firefox OS」搭載端末の導入に向けた取り組みについて～HTML5時代到来に向け、両社のノウハウを生かす協力関係を構築～**](http://www.kddi.com/corporate/news_release/2013/0225/)
   * []()
   * []()
+  * []()
+  * [スマホOSの覇者はどれだ？　スマホ向けOSの新勢力としてFirefox OSが登場](http://news.livedoor.com/article/detail/7443384/)
   * [KDDI、Firefox OS搭載スマホを国内導入](http://www.phileweb.com/news/d-av/201302/25/32545.html)
   * [［MWC2013］世界の大手キャリアがサポート表明、Firefox OSがスマホ第3勢力形成へ ](http://itpro.nikkeibp.co.jp/article/NEWS/20130225/458583/)
   * [モジラ、多数のFirefox OSパートナーを発表――日本ではKDDIが参加](http://www.computerworld.jp/topics/573/206518)
