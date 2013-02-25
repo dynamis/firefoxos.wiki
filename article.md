@@ -117,7 +117,7 @@ Firefox OS　についての主な記事リストです
   * 
   * []()
   * []()
-  * []()
+  * [KDDI、「Firefox OS」搭載スマートフォンを販売へ](http://japan.cnet.com/mobile/35028677/)
   * [**「Firefox OS」搭載端末の導入に向けた取り組みについて～HTML5時代到来に向け、両社のノウハウを生かす協力関係を構築～**](http://www.kddi.com/corporate/news_release/2013/0225/)
   * [「ファイアフォックス携帯」7月発売へ、アップルとグーグルに挑戦](http://jp.reuters.com/article/jpchina/idJPTYE91O00U20130225)
   * [個性がないのが個性!? MozillaがFirefox OSの世界戦略を発表：MWC2013](http://weekly.ascii.jp/elem/000/000/129/129766/)
