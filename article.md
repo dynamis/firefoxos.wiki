@@ -110,10 +110,12 @@ Firefox OS　についての主な記事リストです
   * [Firefox OS is ported to the Huawei Ascend G300](http://www.trickslab.com/firefox-os-is-ported-to-the-huawei-ascend-g300/)
 
 
-## <a id="manga" href="#manga">漫画</a>
+## <a id="manga" href="#manga">漫画・イラスト</a>
 * 4 コマ漫画
   * [マシケくん第83話「第三のOS」](http://simeji.me/blog/2013/02/25/204/)
   * [【Firefox OS】KDDIから発売か？　Web技術ベースの新モバイル用OS](http://pc.nikkeibp.co.jp/article/trend/20130215/1079902/)
+* イラスト
+  * [FirefoxOSのスマホが出るんだからこういうFirefoxモチーフのスマホケースがあってもいいと思う](http://p.twipple.jp/q4Eo0)
 
 
 ## <a id="news" href="#news">ニュース</a>
@@ -126,7 +128,7 @@ Firefox OS　についての主な記事リストです
   * [**「Firefox OS」搭載端末の導入に向けた取り組みについて～HTML5時代到来に向け、両社のノウハウを生かす協力関係を構築～**](http://www.kddi.com/corporate/news_release/2013/0225/)
   * []()
   * []()
-  * []()
+  * [［MWC2013］制限がなく何か面白いから---KDDIがFirefox OSに取り組む理由 ](http://itpro.nikkeibp.co.jp/article/NEWS/20130225/458594/)
   * [【MWC 2013】「Firefox OS」の今後と搭載端末を公開!! 米Mozillaがプレスイベント開催](http://androwire.jp/articles/2013/02/25/05/)
   * [Firefox OS、KDDIを含む携帯キャリア18社がパートナーに](http://androwire.jp/articles/2013/02/25/07/)
   * [KDDI、Firefox OS搭載端末の導入検討、Mozilla社との開発協力を発表](http://www.rbbtoday.com/article/2013/02/25/103561.html)
