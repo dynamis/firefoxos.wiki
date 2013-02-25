@@ -113,12 +113,14 @@ Firefox OS　についての主な記事リストです
 ## <a id="news" href="#news">ニュース</a>
 * [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
 
-* 2013/02 (MWC Release)
-  * 
+* 2013/02 (MWC 2013 Release)
+  * [**Mozilla、Firefox OS のグローバル市場への拡大を発表**](http://www.mozilla.jp/blog/entry/10269/) - [英文プレスリリース](https://blog.mozilla.org/press/2013/02/firefox-os-expansion/)
+  * [**Firefox OS がアプリをダウンロードせず使える機能を提供、 Firefox Marketplace はスマートフォンで Web アプリの力を解放 **](http://www.mozilla.jp/blog/entry/10270/) - [英文プレスリリース](https://blog.mozilla.org/press/2013/02/Firefox-Marketplac/)
+  * [**「Firefox OS」搭載端末の導入に向けた取り組みについて～HTML5時代到来に向け、両社のノウハウを生かす協力関係を構築～**](http://www.kddi.com/corporate/news_release/2013/0225/)
+  * []()
   * []()
   * []()
   * [KDDI、「Firefox OS」搭載スマートフォンを販売へ](http://japan.cnet.com/mobile/35028677/)
-  * [**「Firefox OS」搭載端末の導入に向けた取り組みについて～HTML5時代到来に向け、両社のノウハウを生かす協力関係を構築～**](http://www.kddi.com/corporate/news_release/2013/0225/)
   * [「ファイアフォックス携帯」7月発売へ、アップルとグーグルに挑戦](http://jp.reuters.com/article/jpchina/idJPTYE91O00U20130225)
   * [個性がないのが個性!? MozillaがFirefox OSの世界戦略を発表：MWC2013](http://weekly.ascii.jp/elem/000/000/129/129766/)
   * [ＫＤＤＩが新ＯＳスマホ、安価で多様なサービス](http://www.yomiuri.co.jp/atmoney/news/20130225-OYT1T00035.htm)
