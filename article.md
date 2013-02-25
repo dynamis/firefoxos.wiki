@@ -115,7 +115,7 @@ Firefox OS　についての主な記事リストです
 
 * 2013/02 (MWC 2013 Release)
   * [**Mozilla、Firefox OS のグローバル市場への拡大を発表**](http://www.mozilla.jp/blog/entry/10269/) - [英文プレスリリース](https://blog.mozilla.org/press/2013/02/firefox-os-expansion/)
-  * [**Firefox OS がアプリをダウンロードせず使える機能を提供、 Firefox Marketplace はスマートフォンで Web アプリの力を解放 **](http://www.mozilla.jp/blog/entry/10270/) - [英文プレスリリース](https://blog.mozilla.org/press/2013/02/Firefox-Marketplac/)
+  * [**Firefox OS がアプリをダウンロードせず使える機能を提供、Firefox Marketplace はスマートフォンで Web アプリの力を解放**](http://www.mozilla.jp/blog/entry/10270/) - [英文プレスリリース](https://blog.mozilla.org/press/2013/02/Firefox-Marketplac/)
   * [**「Firefox OS」搭載端末の導入に向けた取り組みについて～HTML5時代到来に向け、両社のノウハウを生かす協力関係を構築～**](http://www.kddi.com/corporate/news_release/2013/0225/)
   * []()
   * []()
