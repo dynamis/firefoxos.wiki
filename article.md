@@ -116,6 +116,10 @@ Firefox OS　についての主な記事リストです
 * 2013/02 (MWC Release)
   * 
   * []()
+  * []()
+  * []()
+  * []()
+  * [「ファイアフォックス携帯」7月発売へ、アップルとグーグルに挑戦](http://jp.reuters.com/article/jpchina/idJPTYE91O00U20130225)
   * [個性がないのが個性!? MozillaがFirefox OSの世界戦略を発表：MWC2013](http://weekly.ascii.jp/elem/000/000/129/129766/)
   * [ＫＤＤＩが新ＯＳスマホ、安価で多様なサービス](http://www.yomiuri.co.jp/atmoney/news/20130225-OYT1T00035.htm)
   * [HTML5で作られた「Firefox OS」搭載スマホの発売が決定、実機の最新デモはこんな感じ](http://gigazine.net/news/20130224-firefox-os/)
