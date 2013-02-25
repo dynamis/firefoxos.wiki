@@ -111,8 +111,9 @@ Firefox OS　についての主な記事リストです
 
 
 ## <a id="manga" href="#manga">漫画</a>
-* [マシケくん第83話「第三のOS」](http://simeji.me/blog/2013/02/25/204/)
-* [【Firefox OS】KDDIから発売か？　Web技術ベースの新モバイル用OS](http://pc.nikkeibp.co.jp/article/trend/20130215/1079902/)
+* 4 コマ漫画
+  * [マシケくん第83話「第三のOS」](http://simeji.me/blog/2013/02/25/204/)
+  * [【Firefox OS】KDDIから発売か？　Web技術ベースの新モバイル用OS](http://pc.nikkeibp.co.jp/article/trend/20130215/1079902/)
 
 
 ## <a id="news" href="#news">ニュース</a>
@@ -124,6 +125,10 @@ Firefox OS　についての主な記事リストです
   * [**「Firefox OS」搭載端末の導入に向けた取り組みについて～HTML5時代到来に向け、両社のノウハウを生かす協力関係を構築～**](http://www.kddi.com/corporate/news_release/2013/0225/)
   * []()
   * []()
+  * []()
+  * [「Firefox OS」搭載スマートフォン「ZTE Open」と「Peak」を写真でチェック](http://japan.cnet.com/news/service/35028681/)
+  * [「Firefox OS」、モバイル市場での足がかり築く--登場予定や各国企業との提携など発表](http://japan.cnet.com/news/service/35028685/)
+  * [KDDI、Firefox OS搭載端末を日本発売へ　Mozillaと協力](http://www.itmedia.co.jp/news/articles/1302/25/news058.html)
   * [［MWC2013］Mozilla、「Firefox OS」デバイス第1弾をブラジルなどで今年半ばにリリース ](http://itpro.nikkeibp.co.jp/article/NEWS/20130225/458505/)
   * [中国勢が「第３のＯＳ」積極採用、中南米で低価格スマホ Ｆｉｒｅｆｏｘ ＯＳ搭載の実機登場](http://www.nikkei.com/article/DGXNASFK2500H_V20C13A2000000/)
   * [Firefox OSスマホをLG、ZTE、Alcatelが開発中と発表(詳細アリ)：MWC2013](http://weekly.ascii.jp/elem/000/000/129/129775/)
