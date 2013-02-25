@@ -126,6 +126,7 @@ Firefox OS　についての主な記事リストです
   * []()
   * []()
   * []()
+  * [KDDIに聞くFirefox OS導入の狙い ](http://k-tai.impress.co.jp/docs/event/mwc2013/20130225_589198.html)
   * [「Firefox OS」搭載スマートフォン「ZTE Open」と「Peak」を写真でチェック](http://japan.cnet.com/news/service/35028681/)
   * [「Firefox OS」、モバイル市場での足がかり築く--登場予定や各国企業との提携など発表](http://japan.cnet.com/news/service/35028685/)
   * [KDDI、Firefox OS搭載端末を日本発売へ　Mozillaと協力](http://www.itmedia.co.jp/news/articles/1302/25/news058.html)
