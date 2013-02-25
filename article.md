@@ -121,7 +121,7 @@ Firefox OS　についての主な記事リストです
 ## <a id="news" href="#news">ニュース</a>
 * [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
 
-* 2013/02 (MWC 2013 Release)
+* <a id="mwc2013" href="#mwc2013">2013/02 (MWC 2013 Release)</a>
   * [Ericsson, Mozilla and AT&T demonstrate WebRTC solution to illustrate seamless web and mobile integration](http://www.ericsson.com/news/1680640)
   * [**Mozilla、Firefox OS のグローバル市場への拡大を発表**](http://www.mozilla.jp/blog/entry/10269/) - [英文プレスリリース](https://blog.mozilla.org/press/2013/02/firefox-os-expansion/)
   * [**Firefox OS がアプリをダウンロードせず使える機能を提供、Firefox Marketplace はスマートフォンで Web アプリの力を解放**](http://www.mozilla.jp/blog/entry/10270/) - [英文プレスリリース](https://blog.mozilla.org/press/2013/02/Firefox-Marketplac/)
