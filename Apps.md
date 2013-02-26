@@ -1,18 +1,54 @@
 todo: [過去のメモ](https://dynamis.etherpad.mozilla.org/osawarifx20121115) とか最近試した結果をまとめる形でFirefox OS のアプリ開発手順を書く。
 
+### manifest.webapp の作成
+[アプリマニフェスト](https://developer.mozilla.org/ja/docs/Apps/Manifest)を参照されたし
+
+これは最低限のもの
+```
+{
+  "name": "My App",
+  "description": "My elevator pitch goes here",
+  "launch_path": "/",
+  "icons": {
+    "128": "/img/icon-128.png"
+  },
+  "developer": {
+    "name": "Your name or organization",
+    "url": "http://your-homepage-here.org"
+  },
+  "default_locale": "en"
+}
+```
+`"launch_path"` は絶対パス(ルートパス)
+
+CSS は相対パスでも平気。JavaScript はjQuery が使用できる。
+### デザインテンプレートの使用
+[ mozilla-b2g / Gaia-UI-Building-Blocks ](https://github.com/mozilla-b2g/Gaia-UI-Building-Blocks) を git clone か zip でダウンロード。
+
+[Building Blocks](http://buildingfirefoxos.com/) にあるものから必要なものを自分のアプリのディレクトリへコピー。
 
 ----------------------------------------
 ### シミュレータでのアプリ開発
-
-
+Simulator Dashboard - Firefox OS resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/data/content/index.html 
+ でアプリの追加や更新を行う。
 ### シミュレータでのデバッグ
-
+Console にチェックを入れておきましょう。
 
 ----------------------------------------
 ### 実機でのアプリ開発
-
-
+実際にインストールするためには ` navigator.mozApps.install("http://path.to/my/example.webapp"); ` で
+アプリをインストール
 ### 実機でのデバッグ
+`adb logcat` でログを見ましょう。
+
+----------------------------------------
+### Marketplace に登録
+サインインして [Submit an App](https://marketplace.firefox.com/developers/submit/app/manifest) にアクセス。
+
+#### Hosted App の場合
+Device Type を選択し、マニフェストファイルの URL (e.g. http://path.to/my/example.webapp)を入力し`Validate`
+
+
 
 
 ----------------------------------------
