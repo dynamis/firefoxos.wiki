@@ -30,7 +30,7 @@ CSS は相対パスでも平気。JavaScript はjQuery が使用できる。
 ----------------------------------------
 ### シミュレータでのアプリ開発
 Simulator Dashboard - Firefox OS resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/data/content/index.html 
- でアプリの追加や更新を行う。
+ でアプリの追加や更新を行う。詳しくは[こちら](https://github.com/dynamis/firefoxos/wiki/simulator)
 ### シミュレータでのデバッグ
 Console にチェックを入れます。
 
