@@ -1,7 +1,7 @@
 todo: [過去のメモ](https://dynamis.etherpad.mozilla.org/osawarifx20121115) とか最近試した結果をまとめる形でFirefox OS のアプリ開発手順を書く。
 
 ### manifest.webapp の作成
-[アプリマニフェスト](https://developer.mozilla.org/ja/docs/Apps/Manifest)を参照されたし
+詳しいものは[アプリマニフェスト](https://developer.mozilla.org/ja/docs/Apps/Manifest)を参照されたし
 
 これは最低限のもの
 ```
@@ -32,24 +32,32 @@ CSS は相対パスでも平気。JavaScript はjQuery が使用できる。
 Simulator Dashboard - Firefox OS resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/data/content/index.html 
  でアプリの追加や更新を行う。
 ### シミュレータでのデバッグ
-Console にチェックを入れておきましょう。
+Console にチェックを入れます。
 
 ----------------------------------------
 ### 実機でのアプリ開発
 実際にインストールするためには ` navigator.mozApps.install("http://path.to/my/example.webapp"); ` で
-アプリをインストール
+アプリをインストールします。
 ### 実機でのデバッグ
-`adb logcat` でログを見ましょう。
+`adb logcat` でデバッグログを見ることが可能。
 
 ----------------------------------------
 ### Marketplace に登録
-サインインして [Submit an App](https://marketplace.firefox.com/developers/submit/app/manifest) にアクセス。
+サインインして [Submit an App](https://marketplace.firefox.com/developers/submit/app/manifest) にアクセスしてください。
 
 #### Hosted App の場合
-Device Type を選択し、マニフェストファイルの URL (e.g. http://path.to/my/example.webapp)を入力し`Validate`
+Device Type を選択し、マニフェストファイルの URL (e.g. http://path.to/my/example.webapp) を入力し Validate します。
 
+誤ったパスなどを入力しますと、error が返されます。エラー部分を修正して、Validate してください。
 
+##### ContentType ？
+github pages として公開している場合は自動でマニフェストファイルの ContentType を設定してくれます。
 
+自分のサーバーなどで公開する場合は、ContentType を設定してください。
+
+例えば、apache の場合は、.hraccess に`AddType application/x-web-app-manifest+json .webapp` を追加します。
+
+See also [マニフェストの提供](https://developer.mozilla.org/ja/docs/Apps/Manifest#Serving_manifests)
 
 ----------------------------------------
 ### <a id="troubleshooting" href="#troubleshooting">トラブルシューティング</a>
