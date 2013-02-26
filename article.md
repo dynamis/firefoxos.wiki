@@ -128,6 +128,7 @@ Firefox OS　についての主な記事リストです
   * [**「Firefox OS」搭載端末の導入に向けた取り組みについて～HTML5時代到来に向け、両社のノウハウを生かす協力関係を構築～**](http://www.kddi.com/corporate/news_release/2013/0225/)
   * [Ericsson, Mozilla and AT&T demonstrate WebRTC solution to illustrate seamless web and mobile integration](http://www.ericsson.com/news/1680640)
   * [WebRTC – Ringing A Mobile Phone Near You](https://blog.mozilla.org/blog/2013/02/24/webrtc-ringing-a-mobile-phone-near-you/)
+  * [Twitter for Firefox OS](http://blog.twitter.com/2013/02/twitter-for-firefox-os.html)
   * インタビュー記事:
   * [Firefox OSが生み出す“面白さ”で「選べる自由」を拡げる——KDDI石川取締役](http://time-space.kddi.com/events/20130225/index.html?aid=co-pr-wwn-0004)
   * [KDDIに聞くFirefox OS導入の狙い](http://k-tai.impress.co.jp/docs/event/mwc2013/20130225_589198.html)
