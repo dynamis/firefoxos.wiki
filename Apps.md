@@ -43,6 +43,7 @@ Console にチェックを入れます。
 
 ----------------------------------------
 See also [アプリを公開する](https://github.com/dynamis/firefoxos/wiki/Publishing)
+
 ----------------------------------------
 
 ### <a id="troubleshooting" href="#troubleshooting">トラブルシューティング</a>
