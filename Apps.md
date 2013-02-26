@@ -40,6 +40,10 @@ Console にチェックを入れます。
 アプリをインストールします。
 ### 実機でのデバッグ
 `adb logcat` でデバッグログを見ることが可能。
+```
+adb logcat
+adb logcat | grep GeckoConsole
+```
 
 ----------------------------------------
 See also [アプリを公開する](https://github.com/dynamis/firefoxos/wiki/Publishing)
