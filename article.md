@@ -122,15 +122,54 @@ Firefox OS　についての主な記事リストです
 * [Google News の検索結果を Twitter に流してログをとったもの](http://twilog.org/tweets.cgi?id=dynareader&word=firefox+os)
 
 * <a id="mwc2013" href="#mwc2013">2013/02 (MWC 2013 Release)</a>
+  * プレスリリース系:
   * [Ericsson, Mozilla and AT&T demonstrate WebRTC solution to illustrate seamless web and mobile integration](http://www.ericsson.com/news/1680640)
   * [**Mozilla、Firefox OS のグローバル市場への拡大を発表**](http://www.mozilla.jp/blog/entry/10269/) - [英文プレスリリース](https://blog.mozilla.org/press/2013/02/firefox-os-expansion/)
   * [**Firefox OS がアプリをダウンロードせず使える機能を提供、Firefox Marketplace はスマートフォンで Web アプリの力を解放**](http://www.mozilla.jp/blog/entry/10270/) - [英文プレスリリース](https://blog.mozilla.org/press/2013/02/Firefox-Marketplac/)
   * [**「Firefox OS」搭載端末の導入に向けた取り組みについて～HTML5時代到来に向け、両社のノウハウを生かす協力関係を構築～**](http://www.kddi.com/corporate/news_release/2013/0225/)
-  * []()
-  * []()
-  * []()
-  * [AppleとGoogleに支配されているモバイル業界を解放する!? Mozilla「Firefox OS」今夏に端末登場！　KDDIも来年に](http://ascii.jp/elem/000/000/767/767533/)
+  * インタビュー記事:
+  * [Firefox OSが生み出す“面白さ”で「選べる自由」を拡げる——KDDI石川取締役](http://time-space.kddi.com/events/20130225/index.html?aid=co-pr-wwn-0004)
+     * Firefox OSはオープンなプラットフォームで、本当にほとんど制限がないと感じています
+     * モバイルOSには確実にFirefox OSのような形があり得ると考えています
+     * KDDIの知見をFirefox OSに盛り込むことで、Firefox OSの進化にも積極的に貢献するつもりです
+     * Firefox OSではビジネスモデルや料金設定についてもオープンに考え直すことができるでしょう
+  * [KDDIに聞くFirefox OS導入の狙い](http://k-tai.impress.co.jp/docs/event/mwc2013/20130225_589198.html)
+     * 今回のFirefox OSはすごく楽しそうで、面白いものじゃないかと感じています。次にお客様がほしいものが、これで実現できるかもしれない
+     * 今まで（のスマートフォンOS）はどちらかと言うと、出されたものを素直に受け取っていましたが、今回はコントリビューション（貢献）することもできます
+     * 我々のアイディアやコードを実際に提供して、それをOS本体に取り込んでもらいます。その分、開発期間が短くなったり、メンテナンスの面倒を見なくてよくなったりといったメリットがあり、コストも抑えられます
+     * バーチャルマシンは1つも入っていないので、その分、省電力にもできますし、他のデバイスとの連携もしやすくなります。ビジネスモデルにも制限がありませんからね
   * [［MWC2013］制限がなく何か面白いから---KDDIがFirefox OSに取り組む理由 ](http://itpro.nikkeibp.co.jp/article/NEWS/20130225/458594/)
+     * 課金が自由にできることや、バックグラウンドの通信の発生を抑えるといった新たな仕組みがFirefox OSにはある
+     * ユーザーがこれまで以上に広がると、これまでのスマホでは対応できない要素が提供料金を含めて必要になると考えている
+     * TizenのアーキテクチャはAndroidに似ており、またメーカーが開発を主導しているため、垂直統合になりやすい要素がある。その点、Firefox OSのほうがオープンであり、自由度がある。アーキテクチャの面では、VM（Virtual Machine）を使わないので省電力などの面でメリットがあると考えている。
+     * セキュリティ面では、auスマートパスなどでノウハウをためたスクリーニングの仕組み、ペアレンタルロックの取り組み。一方、ネットワーク面では、ネットワークに対するインパクトをいかに効率的にOSレベルで抑えるのかといった点で、貢献していきたいと考えている
+  * 一般記事:
+  * []()
+  * []()
+  * []()
+  * []()
+  * [スペインの通信キャリア大手、Firefox OS搭載端末開発でソニーモバイルと提携](http://www.mdn.co.jp/di/newstopics/28324/)
+  * [［MWC2013］ZTEがFirefox OSやSnapdragon 800搭載機、トップ3入り目指す](http://itpro.nikkeibp.co.jp/article/NEWS/20130226/458801/)
+  * [モバイルキャリアやベンダーが Firefox OS を選択するのはなぜか？](http://japan.internet.com/allnet/20130226/2.html)
+  * [華為と中興（ＺＴＥ）がFirefoxモバイル開発](http://www.chinapress.jp/mobile/35213/)
+  * [ソニーモバイルも「Firefox OS」に参入　2014年に端末発売へ](http://www.itmedia.co.jp/enterprise/articles/1302/26/news035.html)
+  * [米Mozilla、「Firefox OS」「Firefox Marketplace」を正式発表](http://news.mynavi.jp/news/2013/02/25/175/)
+  * [［MWC2013］ZTEがFirefox OSやSnapdragon 800搭載機、トップ3入り目指す](http://itpro.nikkeibp.co.jp/article/NEWS/20130226/458801/)
+  * [［MWC2013］テレフォニカ、ソニーモバイルとFirefox OS搭載デバイスの開発を検討](http://itpro.nikkeibp.co.jp/article/NEWS/20130226/458783/)
+  * [「ファイアフォックス携帯」7月発売へ、アップルとグーグルに挑戦](http://jp.ibtimes.com/articles/41047/20130225/1361755597.htm)
+  * [【MWC 2013】Firefox OS搭載のスマホが登場](http://response.jp/article/2013/02/26/192147.html)
+  * [【MWC 2013】遂に登場「Firefox OS」搭載スマートフォン、すべてはウェブに・・・KDDIも参入表明](http://www.inside-games.jp/article/2013/02/26/64203.html)
+  * [【MWC 2013 Vol.13】ZTEのFirefox OSスマホ「Open」、ヨーロッパ及びラテンアメリカで今夏発売](http://www.rbbtoday.com/article/2013/02/26/103607.html)
+  * [［MWC2013］Mozilla、「Firefox OS」デバイス第1弾をブラジルなどで今年半ばにリリース](http://trendy.nikkeibp.co.jp/article/news/20130225/1047698/)
+  * [KDDI、Firefox OS 搭載スマートフォン開発に寄与](http://japan.internet.com/allnet/20130225/4.html)
+  * [動画：ZTE 初の Firefox OS 端末は『OPEN』](http://japanese.engadget.com/2013/02/25/zte-firefox-os-open/)
+  * [auが発売する「Firefox OS」スマホってなに？](http://news.livedoor.com/article/detail/7443762/)
+  * [米モジラ、モバイル機器用の新OS「Firefox OS」を披露 中国ZTEなど複数のメーカーが対応スマートフォンを開発](http://pc.nikkeibp.co.jp/article/news/20130225/1081045/)
+  * [Mozilla、モバイル向け「Firefox OS」搭載端末について発表！ 日本ではKDDIがパートナーに](http://www.mdn.co.jp/di/newstopics/28299/)
+  * [【MWC】Mozillaが「Firefox OS」を搭載した実機をデモ、2013年半ばに中南米を中心に搭載製品が登場](http://techon.nikkeibp.co.jp/article/EVENT/20130225/267757/)
+  * [［MWC2013］世界の大手キャリアがサポート表明、Firefox OSがスマホ第3勢力形成へ ](http://itpro.nikkeibp.co.jp/article/NEWS/20130225/458583/)
+  * [「Firefox OS」「Firefox Marketplace」が正式発表 - 米Mozilla](http://androwire.jp/news/2013/02/25/193/)
+  * [AppleとGoogleに支配されているモバイル業界を解放する!? Mozilla「Firefox OS」今夏に端末登場！　KDDIも来年に](http://ascii.jp/elem/000/000/767/767533/)
   * [【MWC 2013】「Firefox OS」の今後と搭載端末を公開!! 米Mozillaがプレスイベント開催](http://androwire.jp/articles/2013/02/25/05/)
   * [Firefox OS、KDDIを含む携帯キャリア18社がパートナーに](http://androwire.jp/articles/2013/02/25/07/)
   * [KDDI、Firefox OS搭載端末の導入検討、Mozilla社との開発協力を発表](http://www.rbbtoday.com/article/2013/02/25/103561.html)
@@ -151,7 +190,6 @@ Firefox OS　についての主な記事リストです
   * [「Firefox OS」、世界主要通信会社17社で拡販　日本ではKDDIが提供](http://www.sbbit.jp/article/cont1/25996)
   * [「Firefox OS」、モバイル市場での足がかり築く--登場予定や各国企業との提携など発表](http://japan.cnet.com/news/service/35028685/)
 http://japan.cnet.com/news/service/35028685/]()
-  * [KDDIに聞くFirefox OS導入の狙い](http://k-tai.impress.co.jp/docs/event/mwc2013/20130225_589198.html)
   * [Mozilla、「Firefox OS」展開でKDDIを含む世界17社と提携](http://internet.watch.impress.co.jp/docs/news/20130225_589195.html)
   * [KDDI、Firefox OS搭載スマートフォンの日本導入を検討](http://www.itmedia.co.jp/mobile/articles/1302/25/news062.html)
   * [「Firefox OS」搭載スマートフォン「ZTE Open」と「Peak」を写真でチェック](http://japan.cnet.com/news/service/35028681/)
