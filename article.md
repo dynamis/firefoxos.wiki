@@ -132,7 +132,7 @@ Firefox OS　についての主な記事リストです
   * [WebRTC – Ringing A Mobile Phone Near You](https://blog.mozilla.org/blog/2013/02/24/webrtc-ringing-a-mobile-phone-near-you/)
   * [Twitter for Firefox OS](http://blog.twitter.com/2013/02/twitter-for-firefox-os.html)
   * [**Sony Mobile and Telefónica reinforce partnership with multi-year commercial and technical collaboration**](http://pressoffice.telefonica.com/jsp/base.jsp?contenido=/jsp/notasdeprensa/notadetalle.jsp&selectNumReg=5&pagina=1&id=66&origen=notapres&idm=eng&pais=1&elem=19462)
-  * [Experimental Firefox OS software for Xperia™ E available for developers \[ROM\]](http://developer.sonymobile.com/2013/02/27/experimental-firefox-os-software-for-xperia-e-available-for-developers-rom/)
+  * [Experimental Firefox OS software for Xperia™ E available for developers [ROM]](http://developer.sonymobile.com/2013/02/27/experimental-firefox-os-software-for-xperia-e-available-for-developers-rom/)
   * インタビュー記事:
   * [Firefox OSが生み出す“面白さ”で「選べる自由」を拡げる——KDDI石川取締役](http://time-space.kddi.com/events/20130225/index.html?aid=co-pr-wwn-0004)
   * [KDDIに聞くFirefox OS導入の狙い](http://k-tai.impress.co.jp/docs/event/mwc2013/20130225_589198.html)
