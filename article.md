@@ -104,6 +104,8 @@ Firefox OS　についての主な記事リストです
 * by naokani2002
   * [Galaxy S2 (SC-02C) にBoot2Gecko(B2G) を入れてみる ](http://blog.livedoor.jp/naokani2002/archives/51919241.html)
   * [Boot2Gecko(B2G) セットアップの準備](http://blog.livedoor.jp/naokani2002/archives/51920071.html)
+* by iizukak
+  * [Firefox OS の Mac OS X 10.8 Mountain Lion でのビルド作業メモ](http://iizukak.github.com/2013/02/26/test.html)
 
 ### <a id="porting" href="#porting">ポーティング</a>
 * Huawei
