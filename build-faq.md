@@ -5,6 +5,7 @@ Mac か Linux (Ubuntu 推奨). Windows ユーザは素直に Ubuntu 入れるの
 
 ### サポートされている機種は？
 * [開発プレビュー端末 Keon & Peak by Geeksphone](http://www.geeksphone.com/)
+* Xperia E - [Experimental Firefox OS software for Xperia™ E available for developers [ROM]](http://developer.sonymobile.com/2013/02/27/experimental-firefox-os-software-for-xperia-e-available-for-developers-rom/)
 * MDN の公式ドキュメントを参照: [Firefox OS ビルドの必要条件](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites) - [原文](https://developer.mozilla.org/en-US/docs/Mozilla/Boot_to_Gecko/Firefox_OS_build_prerequisites)
   * Tier 1: Unagi, Otoro, Pandaboard
   * Tier 2: Samsung Nexus S, Samsung Nexus S 4G
@@ -12,8 +13,6 @@ Mac か Linux (Ubuntu 推奨). Windows ユーザは素直に Ubuntu 入れるの
   * Android 4.0 の動作するデバイスには比較的容易にポート可能
 * そのほかにも Bugzilla や B2G の ML を漁るといろんな端末のパッチが見つかりますので、適当に探して頑張ってください。ただし、ハードウェアホームキーのない端末の場合、アプリからホーム画面に戻れない悲しい環境になります。そういう場合はボリュームキーとかをホームキーに割り当てると比較的幸せになれるようです。
   * Nexus 7 - [Bug 784415 - Add b2g manifest for nexus-7 JB](https://bugzilla.mozilla.org/show_bug.cgi?id=784415)
-  * Xperia E - [Experimental Firefox OS software for Xperia™ E available for developers [ROM]](http://developer.sonymobile.com/2013/02/27/experimental-firefox-os-software-for-xperia-e-available-for-developers-rom/)
-
 
 ## <a id="troubleshooting" href="#troubleshooting">Trouble Shooting</a>
 
