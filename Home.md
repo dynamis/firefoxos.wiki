@@ -1,5 +1,6 @@
 dynamis ([@dynamitter](https://twitter.com/dynamitter)) が Firefox OS に関するメモを書き残しています。間違いや新しい情報があったら皆さんどんどん書き換えてください(GitHub アカウントがあれば誰でも編集可能です)。勝手に新しいページ作って頂いてももちろん OK です。
 
+* MWC 2013: [パートナー紹介など特設ページ](http://www.mozilla.org/ja/firefox/partners/)
 * はじめに: [Firefox OS の概要説明講演スライド](http://www.slideshare.net/dynamis/firefox-os-html5j)
 * 開発プレビュー端末: [Keon/Peak by Geeksphone](http://www.geeksphone.com/)
 
@@ -26,6 +27,7 @@ Firefox OS に関することであれば記事やイベントの宣伝でも質
   * [デバッグ](https://github.com/dynamis/firefoxos/wiki/docs#wiki-debug)
   * [Firefox Marketplace](https://github.com/dynamis/firefoxos/wiki/docs#wiki-marketplace)
   * [ビルドとポーティング](https://github.com/dynamis/firefoxos/wiki/docs#wiki-build)
+  * [公開 ROM](https://github.com/dynamis/firefoxos/wiki/Docs#wiki-rom)
 * [関連記事リンク集](https://github.com/dynamis/firefoxos/wiki/article)
   * [連載記事](https://github.com/dynamis/firefoxos/wiki/article#wiki-series)
   * [イベントレポート](https://github.com/dynamis/firefoxos/wiki/article#wiki-event)
