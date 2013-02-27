@@ -72,3 +72,7 @@ Firefox OS 関連のドキュメントリンク集です。
   * [Make b2g work on minimal ubuntu/debian linux image](https://bugzilla.mozilla.org/show_bug.cgi?id=731498)
 * Developer Preview Phone
   * [Announcing the Firefox OS Developer Preview Phone!](https://hacks.mozilla.org/2013/01/announcing-the-firefox-os-developer-preview-phone/)
+
+## <a id="rom" href="#rom">公開 ROM</a>
+* SONY Xperia E
+  * [Experimental Firefox OS software for Xperia™ E available for developers [ROM]](http://developer.sonymobile.com/2013/02/27/experimental-firefox-os-software-for-xperia-e-available-for-developers-rom/)
