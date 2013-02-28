@@ -35,6 +35,8 @@ Firefox OS　についての主な記事リストです
   * [ARIA と Gaia](http://www.slideshare.net/takenspc/aria-gaia)
 * [Naruto TAKAHASHI - SlideShare](http://www.slideshare.net/TNaruto)
   * [Tizen web app を FireFox OS へ移植する方法を考えた](http://www.slideshare.net/TNaruto/tizen-web-app-firefox-os)
+* [Hideki Akiba - SlideShare](http://www.slideshare.net/Hidetaro7)
+  * [HTML5 APIを使ったデモとソースの解説](http://www.slideshare.net/Hidetaro7/html5-api)
 
 ## <a id="event" href="#event">イベントレポート</a>
 * [みんなでおさわりFirefox OS！すぺしゃるワークショップ](http://m2.cap-ut.co.jp/event/semi07.html)
