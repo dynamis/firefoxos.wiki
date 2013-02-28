@@ -8,6 +8,12 @@ dynamis ([@dynamitter](https://twitter.com/dynamitter)) が Firefox OS に関す
 Firefox OS に関することであれば記事やイベントの宣伝でも質問や分かったことの共有でも何でもありです。気軽にどうぞ。
 * https://groups.google.com/group/firefoxos
 
+## イベント
+Firefox OS に関する勉強会・セミナー・ハッカソンなどは開催が決まり次第 [Google Group](https://groups.google.com/group/firefoxos) や [Mozilla Developer Street](http://dev.mozilla.jp/) でご案内しています。
+
+イベントで扱う内容、開催日、時間帯、地域などについてアンケートを実施しています。回答にご協力ください:  
+http://r.dynamis.jp/fxoseventsurvey
+
 ## メモ
 この Wiki 独自のドキュメントです:
 * [はじめての Firefox OS](https://github.com/dynamis/firefoxos/wiki/intro) - とりあえず。
