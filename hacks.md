@@ -128,6 +128,14 @@ Firefox OS 本体を書き換えたい場合のメモです
 * Gaia のデフォルトアプリは [gaia/apps ディレクトリ](https://github.com/mozilla-b2g/gaia/tree/master/apps) に入っているため、自分で作ったアプリのディレクトリを追加する。ディレクトリ名は小文字だけにすること。
 * 端末を USB 接続して gaia ディレクトリで `make reset-gaia` することで gaia/apps ディレクトリのアプリをパッケージ化、レジストリの作成、既存データを削除して入れ直しが行われる
 
+### 実機でユーザ設定ファイルを書き込み
+```
+cd gaia
+adb shell "stop b2g"
+adb push profile/user.js /data/local/
+adb reboot
+```
+
 ## Trouble Shooting
 ### File not found (app://system.gaiamobile.org/index.html)
 * B2G の自動時にいきなり File not found エラーが出てくる場合
