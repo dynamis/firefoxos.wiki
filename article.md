@@ -147,6 +147,7 @@ Firefox OS　についての主な記事リストです
   * [「何か面白い世界できる」　ＫＤＤＩ、第３のＯＳへの期待](http://www.nikkei.com/article/DGXNASFK2602B_W3A220C1000000/)
   * [MWC 2013 - au版Firefox OSスマホは高機能端末に!? - KDDI担当者に聞いてみた](http://news.mynavi.jp/articles/2013/02/26/mwc04/)
   * [ソニーモバイルCVP田嶋知一氏インタビュー ～HTML5に積極的に取り組み、アプリケーションとサービスの垣根を無くす](http://pc.watch.impress.co.jp/docs/column/ubiq/20130228_589797.html)
+  * [［MWC2013］ソニーモバイル幹部に聞くXperiaのこれから、Firefox OS検討の真意 ソニーモバイルコミュニケーションズ コーポレートバイスプレジデント UXデザイン・企画部門 部門長 田嶋知一氏](http://itpro.nikkeibp.co.jp/article/NEWS/20130304/460564/)
   * 一般記事:
   * [webOS，Tizen，Bada，Firefox OS - モバイルプラットフォームの最新ニュース](http://www.infoq.com/jp/news/2013/03/webOS-Tizen-Bada-Firefox-OS)
   * [勝者は？MWCで見えた「第3のモバイルOS」の行方](http://trendy.nikkeibp.co.jp/article/pickup/20130228/1047764/)
