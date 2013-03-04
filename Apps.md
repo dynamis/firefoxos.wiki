@@ -27,6 +27,10 @@ CSS は相対パスでも平気。JavaScript はjQuery が使用できる。
 
 [Building Blocks](http://buildingfirefoxos.com/) にあるものから必要なものを自分のアプリのディレクトリへコピー。
 
+### 使用可能なAPI
+[WebAPI](https://wiki.mozilla.org/WebAPI#APIs)で確認することが可能。ものによってはデスクトップ版でも使用可能。
+
+
 ----------------------------------------
 ### シミュレータでのアプリ開発
 Simulator Dashboard - Firefox OS resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/data/content/index.html 
