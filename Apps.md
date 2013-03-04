@@ -40,6 +40,11 @@ Console にチェックを入れます。
 アプリをインストールします。
 ### 実機でのデバッグ
 `adb logcat` でデバッグログを見ることが可能。
+#### How to install ADB
+[Get the Android SDK](http://developer.android.com/sdk/index.html) より Android SDK をダウンロードし、解凍。
+
+C ドライブのルートディレクトリに 置くのがよいかと。環境変数に `C:\android-sdk\sdk\platform-tools` を追加して、コマンドプロンプトで`adb`を実行すると、コマンド一覧が出力されます。 
+
 ```
 adb logcat
 adb logcat | grep GeckoConsole
