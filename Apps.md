@@ -32,7 +32,7 @@ CSS は相対パスでも平気。JavaScript はjQuery が使用できる。
 Simulator Dashboard - Firefox OS resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/data/content/index.html 
  でアプリの追加や更新を行う。詳しくは[こちら](https://github.com/dynamis/firefoxos/wiki/simulator)
 ### シミュレータでのデバッグ
-Console にチェックを入れます。
+シミュレータを起動する前に Dashboard の Console にチェックを入れると、シミュレータを一緒にコンソール画面も表示されます。
 
 ----------------------------------------
 ### 実機でのアプリ開発
