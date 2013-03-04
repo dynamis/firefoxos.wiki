@@ -19,6 +19,7 @@ http://r.dynamis.jp/fxoseventsurvey
 * [はじめての Firefox OS](https://github.com/dynamis/firefoxos/wiki/intro) - とりあえず。
 * [Firefox OS シミュレータ](https://github.com/dynamis/firefoxos/wiki/simulator) - クリック1つでインストールして使えます
 * [Firefox OS アプリ開発](https://github.com/dynamis/firefoxos/wiki/apps) - アプリ作成手順
+  * [アプリ公開](https://github.com/dynamis/firefoxos/wiki/publish) - Marketplace でのアプリ公開手順
 * [Firefox OS のカスタマイズ](https://github.com/dynamis/firefoxos/wiki/hacks) - 標準アプリの書き換えなど
 * [Firefox OS のビルド](https://github.com/dynamis/firefoxos/wiki/build) - 自分でビルドしたい人はこちら
   * [ビルド関連での FAQ](https://github.com/dynamis/firefoxos/wiki/build-faq)
