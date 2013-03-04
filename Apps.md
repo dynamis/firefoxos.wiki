@@ -51,7 +51,7 @@ adb logcat | grep GeckoConsole
 ```
 
 ----------------------------------------
-See also [アプリを公開する](https://github.com/dynamis/firefoxos/wiki/Publishing)
+See also [アプリを公開する](https://github.com/dynamis/firefoxos/wiki/Publish)
 
 ----------------------------------------
 
