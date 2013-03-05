@@ -19,7 +19,7 @@ todo: [過去のメモ](https://dynamis.etherpad.mozilla.org/osawarifx20121115) 
   "default_locale": "en"
 }
 ```
-`"launch_path"` は絶対パス(ルートパス)
+`"launch_path"` や `"icons"` は相対絶対パス(そのディレクトリがルート扱いになる。)
 
 CSS は相対パスでも平気。JavaScript は jQuery が使用できる。
 ### デザインテンプレートの使用
