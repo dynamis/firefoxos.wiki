@@ -39,8 +39,23 @@ img/icon256.png
 ```
 という風に記述すればローカルにキャッシュされる。
 See also [アプリをオフラインでも使えるようにする](https://developer.mozilla.org/ja/docs/Apps/Using_apps_offline) 
+
 ### Packaged App の場合
-https://developer.mozilla.org/ja/docs/Apps/Packaged_apps
+Marketplace にて Packaged の場合は Firefox OS のみ対応。
+
+Hosted App の中身を zip に格納する。
+
+`package.manifest` というミニマニフェストファイルが必要になる。
+```
+{
+  "name": "My App",
+  "package_path": "http://<server-ip>/package.zip",
+  "version": "1.0"
+}
+```
+自サバでの公開の場合 ContentType の変更が必要かと思われるが、ドキュメントに言及箇所が見つからず。
+
+MDN の記事 https://developer.mozilla.org/ja/docs/Apps/Packaged_apps
 
 ## Marketplace を使わない場合
 JavaScript のお話。
