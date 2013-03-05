@@ -47,7 +47,7 @@ Simulator Dashboard - Firefox OS resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/d
 #### How to install ADB
 [Get the Android SDK](http://developer.android.com/sdk/index.html) より Android SDK をダウンロードし、解凍。
 
-Windows ｍｐ場合、C ドライブのルートディレクトリに 置くのがよいかと。環境変数に `C:\android-sdk\sdk\platform-tools` を追加して、コマンドプロンプトで`adb`を実行すると、コマンド一覧が出力されます。 
+Windows の場合、C ドライブのルートディレクトリに 置くのがよいかと。環境変数に `C:\android-sdk\sdk\platform-tools` を追加して、コマンドプロンプトで`adb`を実行すると、コマンド一覧が出力されます。 
 使用法は以下の通り、
 ```
 adb logcat
