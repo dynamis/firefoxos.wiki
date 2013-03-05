@@ -21,14 +21,14 @@ todo: [過去のメモ](https://dynamis.etherpad.mozilla.org/osawarifx20121115) 
 ```
 `"launch_path"` は絶対パス(ルートパス)
 
-CSS は相対パスでも平気。JavaScript はjQuery が使用できる。
+CSS は相対パスでも平気。JavaScript は jQuery が使用できる。
 ### デザインテンプレートの使用
 [ mozilla-b2g / Gaia-UI-Building-Blocks ](https://github.com/mozilla-b2g/Gaia-UI-Building-Blocks) を git clone か zip でダウンロード。
 
 [Building Blocks](http://buildingfirefoxos.com/) にあるものから必要なものを自分のアプリのディレクトリへコピー。
 
 ### 使用可能なAPI
-[WebAPI](https://wiki.mozilla.org/WebAPI#APIs)で確認することが可能。ものによってはデスクトップ版でも使用可能。
+[WebAPI](https://wiki.mozilla.org/WebAPI#APIs) で確認することが可能。ものによってはデスクトップ版でも使用可能。
 
 
 ----------------------------------------
@@ -47,7 +47,7 @@ Simulator Dashboard - Firefox OS resource://r2d2b2g-at-mozilla-dot-org/r2d2b2g/d
 #### How to install ADB
 [Get the Android SDK](http://developer.android.com/sdk/index.html) より Android SDK をダウンロードし、解凍。
 
-Windows の場合、C ドライブのルートディレクトリに 置くのがよいかと。環境変数に `C:\android-sdk\sdk\platform-tools` を追加して、コマンドプロンプトで`adb`を実行すると、コマンド一覧が出力されます。 
+Windows の場合、C ドライブのルートディレクトリに 置くのがよいかと。環境変数に `C:\android-sdk\sdk\platform-tools` を追加して、コマンドプロンプトで `adb` を実行すると、コマンド一覧が出力されます。 
 使用法は以下の通り、
 ```
 adb logcat
