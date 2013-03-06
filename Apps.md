@@ -1,6 +1,8 @@
 todo: [過去のメモ](https://dynamis.etherpad.mozilla.org/osawarifx20121115) とか最近試した結果をまとめる形でFirefox OS のアプリ開発手順を書く。
 
 ### manifest.webapp の作成
+Web ブラウザがアプリとやりとりするのに必要な情報として、マニフェストファイルが必要となります。
+
 詳しいものは[アプリマニフェスト](https://developer.mozilla.org/ja/docs/Apps/Manifest)を参照されたし
 
 これは最低限のもの
