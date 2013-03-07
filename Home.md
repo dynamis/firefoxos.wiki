@@ -36,7 +36,8 @@ http://r.dynamis.jp/fxoseventsurvey
   * [ビルドとポーティング](https://github.com/dynamis/firefoxos/wiki/docs#wiki-build)
   * [公開 ROM](https://github.com/dynamis/firefoxos/wiki/Docs#wiki-rom)
 * [関連記事リンク集](https://github.com/dynamis/firefoxos/wiki/article)
-  * [連載記事](https://github.com/dynamis/firefoxos/wiki/article#wiki-series)
+  * [連載・特集](https://github.com/dynamis/firefoxos/wiki/article#wiki-series)
+  * [プレゼンテーション](https://github.com/dynamis/firefoxos/wiki/article#wiki-presen)
   * [イベントレポート](https://github.com/dynamis/firefoxos/wiki/article#wiki-event)
   * 解説記事
      * [**イントロ・チュートリアル**](https://github.com/dynamis/firefoxos/wiki/article#wiki-intro)
