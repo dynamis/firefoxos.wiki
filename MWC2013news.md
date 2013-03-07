@@ -1,6 +1,14 @@
-
 * MWC 2013 に関して掲載された一般ニュース記事:
+  * [第3のモバイルOS狙うFirefox OSとTizen、何が違う？](http://itpro.nikkeibp.co.jp/article/Watcher/20130305/460782/)
+  * [第3のスマホ向けOS、Tizen／Firefox OS へ高まる期待 － MWC2013を振り返る](http://www.phileweb.com/review/column/201303/06/275.html)
+  * [Tizen、Firefox OS……モバイルOSで新勢力が登場する背景にあるもの](http://trendy.nikkeibp.co.jp/article/column/20130304/1047862/)
+  * [AppleとGoogleに逆襲開始？　MWCで注目の新OSをまとめた](http://ascii.jp/elem/000/000/769/769669/)
+  * [ソニー、来期スマホ販売計画上積み－「ファイアフォックスＯＳ」で技術協業も](http://www.nikkan.co.jp/news/nkx0320130305bjan.html)
+  * [Facebookからニュースアプリまで〜ひと足早い「Firefox OSのアプリレビュー」](http://news.mynavi.jp/c_cobs/news/lifehacker/2013/03/facebookfirefox-os.html)
+  * [アイコンから飛び出し躍動し始めたFirefox OSのキツネ](http://www.advertimes.com/adobata/article/13976/www.mif-design.com/blog/2013/03/06-080040.php/)
+  * [iOS、Androidに続く「第3のモバイルOS」の行方](http://gendai.ismedia.jp/articles/-/35065)
   * [webOS，Tizen，Bada，Firefox OS - モバイルプラットフォームの最新ニュース](http://www.infoq.com/jp/news/2013/03/webOS-Tizen-Bada-Firefox-OS)
+  * [［MWC2013］展示会場にFirefox OS搭載端末が多数登場](http://itpro.nikkeibp.co.jp/article/NEWS/20130304/460341/)
   * [勝者は？MWCで見えた「第3のモバイルOS」の行方](http://trendy.nikkeibp.co.jp/article/pickup/20130228/1047764/)
   * [ZTE、5.7インチディスプレイ搭載スマホ「ZTE Grand Memo」とFirefox OS搭載スマホ「ZTE Open」を発表](http://getnews.jp/archives/294304)
   * [世界初のファイアフォックス・スマートフォンを発売へ＝ＺＴＥ〔ＢＷ〕](http://www.jiji.com/jc/c?g=int_30&k=2013030100441)
