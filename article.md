@@ -99,6 +99,8 @@ Firefox OS　についての主な記事リストです
   * [Firefox OSを試した！](http://blog.goo.ne.jp/sanktakato/e/006b4f10cb4513c31e5b2f8e06aa48df)
 * by masap
   * [**Firefox OS 開発環境構築手順**](http://masap.sakura.ne.jp/firefoxos/build.html)
+* by 高橋 秀和＝日経Linux
+  * [Firefox OSとUbuntu Touch、話題のスマホ/タブレット向けOSを実機で試す](http://itpro.nikkeibp.co.jp/article/COLUMN/20130306/461402/?ST=oss&P=2)
 * by adamrocker
   * [FirefoxOSをビルドしてNexusSにインストールする方法](http://www.adamrocker.com/blog/333/build-and-install-firefox-os.html)
 * by mkato
