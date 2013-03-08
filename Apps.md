@@ -1,11 +1,11 @@
 todo: [過去のメモ](https://dynamis.etherpad.mozilla.org/osawarifx20121115) とか最近試した結果をまとめる形でFirefox OS のアプリ開発手順を書く。
 
+基本的に Web技術 のみを使ってアプリを作成することができる。
+
 ### manifest.webapp の作成
 Web ブラウザがアプリとやりとりするのに必要な情報として、マニフェストファイルが必要となります。
 
-詳しいものは[アプリマニフェスト](https://developer.mozilla.org/ja/docs/Apps/Manifest)を参照されたし
-
-これは最低限のもの
+これは最低限のもの。文字コードは UTF-8 without BOM を推奨。
 ```
 {
   "name": "My App",
@@ -21,13 +21,21 @@ Web ブラウザがアプリとやりとりするのに必要な情報として�
   "default_locale": "en"
 }
 ```
-`"launch_path"` や `"icons"` は相対絶対パス(そのディレクトリがルート扱いになる。)
+[MDN のアプリマニフェスト](https://developer.mozilla.org/ja/docs/Apps/Manifest)にマニフェストファイルの項目が他にも載っています。
 
-CSS は相対パスでも平気。JavaScript は jQuery が使用できる。
+`"launch_path"` や `"icons"` はルート相対パス： `/index.html` のようにスラッシュから始める形にしてください。
+
+CSS や JavaScript の参照 `<link ～>`、`<script ～>` は相対パスで書くのをオススメ。
+
+JavaScript は jQuery などのライブラリのファイルを入れることも可能。
+
 ### デザインテンプレートの使用
-[ mozilla-b2g / Gaia-UI-Building-Blocks ](https://github.com/mozilla-b2g/Gaia-UI-Building-Blocks) を git clone か zip でダウンロード。
+[mozilla-b2g / gaia](https://github.com/mozilla-b2g/gaia) を `git clone` か zip でダウンロード。
 
-[Building Blocks](http://buildingfirefoxos.com/) にあるものから必要なものを自分のアプリのディレクトリへコピー。
+この中の Shared ディレクトリを使用します。
+
+[Building Blocks](http://buildingfirefoxos.com/) に CSS Link と HTML Code があるので、それぞれを自分のアプリのコードに追加します。
+ダウンロードした Shared ディレクトリから必要な(関連する) CSS ファイルとディレクトリを自分のアプリのディレクトリにコピーします。
 
 ### 使用可能なAPI
 [WebAPI](https://wiki.mozilla.org/WebAPI#APIs) で確認することが可能。ものによってはデスクトップ版でも使用可能。
