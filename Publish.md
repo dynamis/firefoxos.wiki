@@ -58,7 +58,19 @@ Hosted App の中身を zip に格納する。
 MDN の記事 https://developer.mozilla.org/ja/docs/Apps/Packaged_apps
 
 ## Marketplace を使わない場合
-JavaScript のお話。
+### Hosted App の場合
+基本的には、`navigator.mozApps.install('http://example.org/manifest.webapp');` を使用する。
 
+例えば
+```
+var install = navigator.mozApps.install('http://example.org/manifest.webapp');
+install.addEventListener('success', function() {
+    alert('インストールに成功しました。');
+}, false);
+install.addEventListener('error', function() {
+    alert('インストールに失敗しました。' + install.error.name);
+}, false);
+```
+など。
 ## アプリの更新
 https://developer.mozilla.org/ja/docs/Apps/Updating_apps
