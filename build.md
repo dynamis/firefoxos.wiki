@@ -33,6 +33,9 @@
 ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"
 # 
 curl -fsSL https://raw.github.com/mozilla-b2g/B2G/master/scripts/bootstrap-mac.sh | bash
+```
+HomeBrew でインストールしようとしてもサーバダウンしててできない時などは個別のリポジトリからインストールすることもできる。例えば yasm がインストールできなかった時には次のようにして乗り切った:
+```
 # install yasm from github when the server is down:
 brew install --HEAD yasm
 ```
