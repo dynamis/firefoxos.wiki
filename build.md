@@ -8,7 +8,7 @@
 
 ### XCode (Mac)
 * Command Line Tools をインストール
-* XCode 4.3.x の MacOSX10.7.sdk を最新の XCode 配下にコピー
+* XCode 4.3.x の MacOSX10.6.sdk を最新の XCode 配下にコピー
 * /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.6.sdk
 * XCode 更新時に消えるので注意
 
