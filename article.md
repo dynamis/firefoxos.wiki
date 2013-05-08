@@ -91,6 +91,9 @@ Firefox OS　についての主な記事リストです
 
 ### <a id="build" href="#build">ビルド</a>
 * by sola - [記事リスト](http://blog.sola-dolphin-1.net/archives/cat_148062.html)
+  * [Peak 向けに Firefox OS をビルドしてみる](http://blog.sola-dolphin-1.net/archives/4450979.html)
+  * [Keon 向けに Firefox OS をビルドしてみる](http://blog.sola-dolphin-1.net/archives/4450977.html)
+  * [Keon と Peak が届かないので、Nexus S を Firefox OS 端末にしてみた](http://blog.sola-dolphin-1.net/archives/4450956.html)
   * [FirefoxOS の日本語フォントを変更する](http://blog.sola-dolphin-1.net/archives/4389315.html)
   * [**FirefoxOS の日本語化**](http://blog.sola-dolphin-1.net/archives/4389313.html)
   * [FirefoxOS のスクリーンキャプチャを修正する](http://blog.sola-dolphin-1.net/archives/4387012.html)
