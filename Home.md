@@ -4,20 +4,19 @@ dynamis ([@dynamitter](https://twitter.com/dynamitter)) が Firefox OS に関す
 * MWC 2013: [パートナー紹介など特設ページ (2013/02)](http://www.mozilla.org/ja/firefox/partners/)
 * はじめに: [Firefox OS の概要説明講演スライド (2013/03)](http://www.slideshare.net/dynamis/blaze-your-own-path)
 * 開発者端末: [ZTE Open SIM フリー版](http://www.ebay.com/itm/331031989534)
-* 勉強会資料: [Firefox OS 資料置き場](https://sites.google.com/site/mcreatorjp/home/materials/firefox-os)
+* 勉強会資料: [Firefox OS 勉強会の資料置き場](https://sites.google.com/site/mcreatorjp/home/materials/firefox-os)
 * ハッシュタグ: [#fxos](https://twitter.com/search?q=%23fxos%20lang%3Aja%20lang%3Aja)
 
 ## コミュニティ
 * [FxOS.org](http://fxos.org/)
-  * こちらのサイトができたのでこの Wiki の役割を終えさせるなりマージするなりしたいと思ってます。どんな形でまとめるかちょい検討中。m(_ _)m
+  * コミュニティサイトができているのでこの Wiki の役割を終えさせるなりマージするなりしたいと思ってます。どんな形でまとめるかちょい検討中。m(_ _)m
+* [Firefox OS コードリーディング](https://www.facebook.com/groups/fxos.code.reading/)
+  * Firefox OS のソースコードを読んで何かしら言い合ったり発信しあったりするグループで、主に木曜夜チャットとか VoIP 通話でやっていて、時々 Mozilla オフィスなどでミートアップをします。
 * [ML (Google Group)](https://groups.google.com/group/firefoxos)
   * Firefox OS に関することであれば記事やイベントの宣伝でも質問や分かったことの共有でも何でもありです。気軽にどうぞ。
 
-## イベント
-Firefox OS に関する勉強会・セミナー・ハッカソンなどは開催が決まり次第 [Google Group](https://groups.google.com/group/firefoxos) や [Mozilla Developer Street](http://dev.mozilla.jp/) でご案内しています。
-
-イベントで扱う内容、開催日、時間帯、地域などについてアンケートを実施しています。回答にご協力ください:  
-http://r.dynamis.jp/fxoseventsurvey
+## イベント・ミートアップ
+Firefox OS に関する勉強会・セミナー・ハッカソン・ミートアップなどは開催が決まり次第 [Google Group](https://groups.google.com/group/firefoxos) でご案内しています。その他、Mozilla に関わるイベントのご案内は [Mozilla Japan ブログ](http://www.mozilla.jp/blog/)の [イベントカテゴリ](http://www.mozilla.jp/blog/category/events/) などをご覧ください。
 
 ## メモ
 この Wiki 独自のドキュメントです:
