@@ -1,8 +1,10 @@
 dynamis ([@dynamitter](https://twitter.com/dynamitter)) が Firefox OS に関するメモを書き残しています。間違いや新しい情報があったら皆さんどんどん書き換えてください(GitHub アカウントがあれば誰でも編集可能です)。勝手に新しいページ作って頂いてももちろん OK です。
 
-* MWC 2013: [パートナー紹介など特設ページ](http://www.mozilla.org/ja/firefox/partners/)
-* はじめに: [Firefox OS の概要説明講演スライド](http://www.slideshare.net/dynamis/blaze-your-own-path)
-* 開発プレビュー端末: [Keon/Peak by Geeksphone](http://www.geeksphone.com/)
+* 公式ページ: [Firefox OS](http://www.mozilla.org/ja/firefox/partners/)
+* MWC 2013: [パートナー紹介など特設ページ (2013/02)](http://www.mozilla.org/ja/firefox/partners/)
+* はじめに: [Firefox OS の概要説明講演スライド (2013/03)](http://www.slideshare.net/dynamis/blaze-your-own-path)
+* 開発者端末: [ZTE Open SIM フリー版](http://www.ebay.com/itm/331031989534)
+* 勉強会資料: [Firefox OS 資料置き場](https://sites.google.com/site/mcreatorjp/home/materials/firefox-os)
 
 ## Google Group
 Firefox OS に関することであれば記事やイベントの宣伝でも質問や分かったことの共有でも何でもありです。気軽にどうぞ。
