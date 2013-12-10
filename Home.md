@@ -19,7 +19,7 @@ dynamis ([@dynamitter](https://twitter.com/dynamitter)) が Firefox OS に関す
 Firefox OS に関する勉強会・セミナー・ハッカソン・ミートアップなどは開催が決まり次第 [Google Group](https://groups.google.com/group/firefoxos) でご案内しています。その他、Mozilla に関わるイベントのご案内は [Mozilla Japan ブログ](http://www.mozilla.jp/blog/)の [イベントカテゴリ](http://www.mozilla.jp/blog/category/events/) などをご覧ください。
 
 ## メモ
-この Wiki 独自のドキュメントです:
+情報不足の初期を過ぎてからあまり更新されていないので、公式ドキュメントとか昔のドキュメントに辿るヒントぐらいに思ってください:
 * [はじめての Firefox OS](https://github.com/dynamis/firefoxos/wiki/intro) - とりあえず。
 * [Firefox OS シミュレータ](https://github.com/dynamis/firefoxos/wiki/simulator) - クリック1つでインストールして使えます
 * [Firefox OS アプリ開発](https://github.com/dynamis/firefoxos/wiki/apps) - アプリ作成手順
