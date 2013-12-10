@@ -1,5 +1,7 @@
 dynamis ([@dynamitter](https://twitter.com/dynamitter)) が Firefox OS に関するメモを書き残しています。間違いや新しい情報があったら皆さんどんどん書き換えてください(GitHub アカウントがあれば誰でも編集可能です)。勝手に新しいページ作って頂いてももちろん OK です。
 
+note: コミュニティサイトができているのでこの Wiki の役割を終えさせるなりマージするなりしたいと思ってます。どんな形でまとめるかちょい検討中。m(_ _)m
+
 * 公式ページ: [Firefox OS](http://www.mozilla.org/ja/firefox/partners/)
 * MWC 2013: [パートナー紹介など特設ページ (2013/02)](http://www.mozilla.org/ja/firefox/partners/)
 * はじめに: [Firefox OS の概要説明講演スライド (2013/03)](http://www.slideshare.net/dynamis/blaze-your-own-path)
@@ -9,7 +11,9 @@ dynamis ([@dynamitter](https://twitter.com/dynamitter)) が Firefox OS に関す
 
 ## コミュニティ
 * [FxOS.org](http://fxos.org/)
-  * コミュニティサイトができているのでこの Wiki の役割を終えさせるなりマージするなりしたいと思ってます。どんな形でまとめるかちょい検討中。m(_ _)m
+  * [ユーザ向けドキュメントリンク](http://fxos.org/docs/)
+  * [アプリ開発者向けドキュメントリンク](http://fxos.org/apps/)
+  * [本体のカスタマイズ向けドキュメントリンク](http://fxos.org/hacks/)
 * [Firefox OS コードリーディング](https://www.facebook.com/groups/fxos.code.reading/)
   * Firefox OS のソースコードを読んで何かしら言い合ったり発信しあったりするグループで、主に木曜夜チャットとか VoIP 通話でやっていて、時々 Mozilla オフィスなどでミートアップをします。
 * [ML (Google Group)](https://groups.google.com/group/firefoxos)
@@ -19,7 +23,7 @@ dynamis ([@dynamitter](https://twitter.com/dynamitter)) が Firefox OS に関す
 Firefox OS に関する勉強会・セミナー・ハッカソン・ミートアップなどは開催が決まり次第 [Google Group](https://groups.google.com/group/firefoxos) でご案内しています。その他、Mozilla に関わるイベントのご案内は [Mozilla Japan ブログ](http://www.mozilla.jp/blog/)の [イベントカテゴリ](http://www.mozilla.jp/blog/category/events/) などをご覧ください。
 
 ## メモ
-情報不足の初期を過ぎてからあまり更新されていないので、公式ドキュメントとか昔のドキュメントに辿るヒントぐらいに思ってください:
+情報不足の初期を過ぎてからあまり更新されていません。今後整理するときは [コミュニティサイト](http://fxos.org/) を触ると思いますので、公式ドキュメントとか昔のドキュメントに辿るヒントぐらいに思ってください:
 * [はじめての Firefox OS](https://github.com/dynamis/firefoxos/wiki/intro) - とりあえず。
 * [Firefox OS シミュレータ](https://github.com/dynamis/firefoxos/wiki/simulator) - クリック1つでインストールして使えます
 * [Firefox OS アプリ開発](https://github.com/dynamis/firefoxos/wiki/apps) - アプリ作成手順
