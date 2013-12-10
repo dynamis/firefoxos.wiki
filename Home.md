@@ -5,10 +5,13 @@ dynamis ([@dynamitter](https://twitter.com/dynamitter)) が Firefox OS に関す
 * はじめに: [Firefox OS の概要説明講演スライド (2013/03)](http://www.slideshare.net/dynamis/blaze-your-own-path)
 * 開発者端末: [ZTE Open SIM フリー版](http://www.ebay.com/itm/331031989534)
 * 勉強会資料: [Firefox OS 資料置き場](https://sites.google.com/site/mcreatorjp/home/materials/firefox-os)
+* ハッシュタグ: [#fxos](https://twitter.com/search?q=%23fxos%20lang%3Aja%20lang%3Aja)
 
-## Google Group
-Firefox OS に関することであれば記事やイベントの宣伝でも質問や分かったことの共有でも何でもありです。気軽にどうぞ。
-* https://groups.google.com/group/firefoxos
+## コミュニティ
+* [FxOS.org](http://fxos.org/)
+  * こちらのサイトができたのでこの Wiki の役割を終えさせるなりマージするなりしたいと思ってます。どんな形でまとめるかちょい検討中。m(_ _)m
+* [ML (Google Group)](https://groups.google.com/group/firefoxos)
+  * Firefox OS に関することであれば記事やイベントの宣伝でも質問や分かったことの共有でも何でもありです。気軽にどうぞ。
 
 ## イベント
 Firefox OS に関する勉強会・セミナー・ハッカソンなどは開催が決まり次第 [Google Group](https://groups.google.com/group/firefoxos) や [Mozilla Developer Street](http://dev.mozilla.jp/) でご案内しています。
